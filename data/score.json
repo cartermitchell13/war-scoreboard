@@ -1,27 +1,28 @@
 {
-  "generated_at": "2026-11-28T17:37:31.080652+00:00",
+  "generated_at": "2026-11-28T23:44:00.892547+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 78,
+  "event_count_window": 70,
   "totals": {
     "usa": 15,
-    "iran": 12,
-    "lead": 3,
-    "lead_side": "USA"
+    "iran": 18,
+    "lead": -3,
+    "lead_side": "Iran"
   },
   "momentum": {
     "usa": 12,
-    "iran": 8,
-    "delta": 4
+    "iran": 15,
+    "delta": -3
   },
   "confidence": {
-    "score": 64.2,
+    "score": 65.4,
     "label": "Medium"
   },
   "event_types": {
-    "other": 44,
-    "attack": 30,
+    "attack": 29,
+    "other": 36,
     "diplomatic": 3,
+    "intercept": 1,
     "material_loss": 1
   },
   "history": [
@@ -93,16 +94,76 @@
     {
       "date": "2026-11-28",
       "usa": 6,
-      "iran": 7
+      "iran": 14
     }
   ],
   "latest_events": [
     {
-      "id": "06a786627e781972",
-      "published_at": "2026-11-28T17:14:56+00:00",
-      "title": "Iran rial falls to near 3 million to US dollar - The New Arab",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IRW5WLTJWMHNHZDJFdFRDNnJFY0d5ZTBRUWREV0pVd2E1V3BYclJrN2NsRmJmekFTZzlyR0xrMzBJaVJzRkx6YS1OdENGWnZFRU41VzhvWVIzMFhWUkFBcjVfaW9qWHFVOVFCaWVUeWwtczM1SERNbNIBfkFVX3lxTFBaSnJWNDRKUXhhSHUyRFVpVVR6YjZPb3hzRkRrR1lBTWZXOEZjNm9RdThXbzdqNDhYRkN3UmhxeFptcHRlSTA4eUdDRWN1WjdETFlSaXI3ZmlQT1ctZ3F6LWE2ZXhCeWNzT1U5TjQtaFQ0WjNENUlvbVpUd2FfUQ?oc=5",
-      "source_name": "The New Arab",
+      "id": "4d756b32a7f885d0",
+      "published_at": "2026-11-28T23:25:57+00:00",
+      "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUdvUnhrUk1zTTdvQnZqUHdSNGhVbzNJbGdxWTRRZHFDd2FxbEg1RC1aUTNORTZTSXpjVlNxWEVfWHNoV01QSzZFWWhrc2dCSFNXeVNreVVrNTR2SmFYckZFV1FmN1V5eXJzWlJyYVRHS3NkeEHSAXtBVV95cUxOSmpSakJxN3NycFNDc0hQc2dEU2N1WGluM1NrcVc2UlU4SnE2S0htMy11QVlmYkl1WWZkVUI2eUpLMlp5dEZEZV9COFBZblcxVlM5bnZEYm5QZ1gtbGxCdmhQc3RGenpOY1pVbTU1V1doT3RMbHZWS0MyWlk?oc=5",
+      "source_name": "CNBC",
+      "event_type": "attack",
+      "actor": "iran",
+      "target": "usa",
+      "points": {
+        "usa": 0,
+        "iran": 3
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "cbc0a05dc8e12507",
+      "published_at": "2026-11-28T22:40:56+00:00",
+      "title": "Iran reportedly used Musk\u2019s Starlink system in attacks on US forces - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakhJWWx4ZlJwZU5rcmxhUGpuZERPOUg0ZC02QzVqYWgwMFBENWpfc3dlaGRKUFFNU1FaTnJaNjZTUDJ0R01QNUxNa05nVXNEbkZlWkc2X2ZBVmhMRFNUcWNQd1ptRXJsRHZkR09uSzJXRF9aN3ZZa1RQSFRPdExRUktZcVFEZHdLSWNtTGNHS1FrOFlkcHNGQXRnYUFuc0JrM0RiRzdCanV4VW5VYzdsQlZR?oc=5",
+      "source_name": "The Times of Israel",
+      "event_type": "attack",
+      "actor": "iran",
+      "target": "usa",
+      "points": {
+        "usa": 0,
+        "iran": 3
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "9dbb4fc3604202cc",
+      "published_at": "2026-11-28T22:32:13+00:00",
+      "title": "Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
+      "source_name": "The Washington Post",
+      "event_type": "attack",
+      "actor": "iran",
+      "target": "usa",
+      "points": {
+        "usa": 0,
+        "iran": 3
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "5f2857b1d927a5aa",
+      "published_at": "2026-11-28T19:09:00+00:00",
+      "title": "Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
+      "source_name": "CBS News",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "e630152a1a20bf8d",
+      "published_at": "2026-11-28T18:13:56+00:00",
+      "title": "US disables ship in Gulf of Oman under Iran blockade - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUWtINzR3WjFVSnplSDEtRnRPLXMwZzVyWnEyTWdrRjV3UkVJTlYtZlNfTVJNa2lRQUk2U3JzOUNDd3lBMUh4MU9NSy02NVBRVjg3RjBGeXBRdk1fNk1waWpKQU1fTGl3eURodGxnVllrMTB2UHpXVEFiXzVBWU8xUkRDR3V4Z2tJTTBSMGxR0gGOAUFVX3lxTE5WSzlZVEN4UGNiUmZ0ZXpLOXZHb05tQ0NRd05GUGJVd3R1YzVjazlIbEtUWWc2VDBncmN3aExiZDdtTjFNdVRaVVZ1VVR4YXMzN0EtcVFCVXpIRXlvUzBxWnoxTFpKaENQR0wxTDdudVdhOWVmcVJUUkdWN0ZiR1ZyS25ZdnFEWERvOXhRcFE?oc=5",
+      "source_name": "DW.com",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -111,6 +172,81 @@
         "iran": 0
       },
       "confidence": 0.55
+    },
+    {
+      "id": "1a1b3210512a97ae",
+      "published_at": "2026-11-28T18:11:56+00:00",
+      "title": "Iran points to Europe\u2019s war role after Italians killed in Kuwait strike - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
+      "source_name": "Al Jazeera",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "d8bdac63026c0dfb",
+      "published_at": "2026-11-28T17:30:58+00:00",
+      "title": "Iranian Leaders Vow To Break U.S. Naval Blockade After CENTCOM Disables Pacific Archer: 7 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU09DajJOZUhIbDI2Z29sVXpvRTJGN05aaUNMNG1yNmI3TDROR2JaZHJRR1FnaTNBNzRUUHB3MDNhMXVUVllNdHJVZzFwd2t1dW9ORWhZcHpoUU0yaFBqSEtwVXp1dHNWNVRyRWFMQlZEUFJpX2pMWEx2ZXNLbU9lWEs1UzFQN3ozbXZueXJxX3dvREpuMmQ3REdtYy1BdmQ5QzI4d2NuSFViMklVZmY3NGI4VmpqU1QwSnFaMUJKeWNKaThadDdHYkNsa3JfcFFiTTVkY2hzREtLSjlV?oc=5",
+      "source_name": "NewsCord",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "3b5af55e4d90fbae",
+      "published_at": "2026-11-28T17:25:46+00:00",
+      "title": "Fuel Prices Surge Amid US-Israeli Conflict - GV Wire",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdExycEJUd3J2c0JKa2JNdDZBRUt2QlRySVI5eVI4Zlk3LUNDYVR2Qy1NaDc2WXNGeXU3eFZweVlPZy1MZ3dfNy1qOEJaWW9GQkxZTm9fdDBFbzBWcll1MDNhZXpaRzVwQUR2VkJrZ3dLWmVkTnNBMkRlYm9pMDRmV1M1RQ?oc=5",
+      "source_name": "GV Wire",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "5e67b9db570e500d",
+      "published_at": "2026-11-28T17:14:56+00:00",
+      "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - The New Arab",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IRW5WLTJWMHNHZDJFdFRDNnJFY0d5ZTBRUWREV0pVd2E1V3BYclJrN2NsRmJmekFTZzlyR0xrMzBJaVJzRkx6YS1OdENGWnZFRU41VzhvWVIzMFhWUkFBcjVfaW9qWHFVOVFCaWVUeWwtczM1SERNbA?oc=5",
+      "source_name": "The New Arab",
+      "event_type": "diplomatic",
+      "actor": "iran",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 1
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "527863983a1191e3",
+      "published_at": "2026-11-28T17:06:31+00:00",
+      "title": "Are Australian sheep & cattle \"winning\" the U.S. & Israel vs. Iran war? - Animals 24-7",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3h6V2FZc3A4TVh1aU5YM3p0RVg1el9hblp1cmxVdzdkNVJYWUNkNGNhN0R2MFlNNUVpeGI4dkVNNnJXSmZTdXdkRVdhSDl4Nkc2N0kzdFNpMWZ2LTZPRkRiOVdvYU1UWWhyekRvdmJOeTFwemN0RVlXZjNlTDBpckxLWFdfZTgwMU9lZXAyUjdrb2ZUNFlFVWF3ZUtoRXhucGxDYQ?oc=5",
+      "source_name": "Animals 24-7",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
     },
     {
       "id": "cd57cd744bc48474",
@@ -143,19 +279,19 @@
       "confidence": 0.8
     },
     {
-      "id": "629d28edbc8fec15",
-      "published_at": "2026-11-28T14:07:51+00:00",
-      "title": "pakistan-played-key-role-credible-mediator-us-iran-conflict-ambassador-rizwan-saeed-sheikh Archives - TV ONE USA",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGtyNWVnWUo2S3FHMUZlSU5mTURXMWpxT2MtdGdsTUhjdFktX2w4S0lfc0VrZ29KemdtcXJrcFZhX0duZUJuMHJXWlBFaHFVRzlISDJFdldjcWNrbmdBOGphT2l1S2tFNTVRM2F2WEkwbVlWcDl0ZFo2NnhoOWNsSlY3NVp4d3ZnWjk1YUx5a0p1ZHpvbk0yb1p4VWlLcjBoNE5DMUtuZFo0Uk1wemZVWVV1YVFoQWs?oc=5",
-      "source_name": "TV ONE USA",
-      "event_type": "other",
+      "id": "dd82386c0ce96fb9",
+      "published_at": "2026-11-28T16:28:24+00:00",
+      "title": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq - The National",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5",
+      "source_name": "The National",
+      "event_type": "intercept",
       "actor": "unknown",
       "target": "unknown",
       "points": {
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.55
+      "confidence": 0.7
     },
     {
       "id": "0ce8df5c973c85f0",
@@ -171,21 +307,6 @@
         "iran": 0
       },
       "confidence": 0.8
-    },
-    {
-      "id": "1a1b3210512a97ae",
-      "published_at": "2026-11-28T13:59:01+00:00",
-      "title": "Iran points to Europe\u2019s war role after Italians killed in Kuwait strike - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
-      "source_name": "Al Jazeera",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.7
     },
     {
       "id": "15d216ba2908a396",
@@ -248,9 +369,9 @@
       "confidence": 0.65
     },
     {
-      "id": "61f2c8610e646ca5",
+      "id": "02098b263ea523cb",
       "published_at": "2026-11-28T12:43:12+00:00",
-      "title": "IDF on high alert for potential Iranian surprise attack, strengthening coordination with US - The Jerusalem Post",
+      "title": "IDF on high alert for Iranian attack amid CENTCOM coordination - The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VdmNoaFRTYk04S2N0andBc1dTMFFuMXE4bGlHMnVjdTNEbFpOX2YwRkx1ZkV6RndYUVlaVjdPcVdoU0VJejJ1UlNmT1RZSjh2XzRwd0xpUXRuTFd6YXdYRDdTQlNDOUFsMnN4bWdR?oc=5",
       "source_name": "The Jerusalem Post",
       "event_type": "attack",
@@ -263,9 +384,9 @@
       "confidence": 0.65
     },
     {
-      "id": "c5df8ea8931460af",
+      "id": "631a3ba4870f0e72",
       "published_at": "2026-11-28T12:36:01+00:00",
-      "title": "Pompeo says US Iran blockade will spark escalation with Israel, new US strikes - The Jerusalem Post",
+      "title": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel, US strikes on regime - The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52dkVtZENUcnVDa1h2b0o0YkkzZXowWGVxV1FOWEhHYl9mUl9oVG9rVXRVMHY5eVJkWFYzVmlJTkdTdHBoT1VyZFl3TmRWQ2dwN0VSUFJRNUl2aEprN3UyLVJCbXQ?oc=5",
       "source_name": "The Jerusalem Post",
       "event_type": "attack",
@@ -276,126 +397,6 @@
         "iran": 0
       },
       "confidence": 0.65
-    },
-    {
-      "id": "9fcc10ff167799a0",
-      "published_at": "2026-11-28T08:00:13+00:00",
-      "title": "The Bolduc Brief: Reassessing the Iran Conflict Ahead of a New Congress - SOFREP",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXdLLWVTOGdMRHU4Ni1jZGhKaGdjcGt5YUZKUHlSdTlwX1RHMkVNWUpjNzlvZTRKV0dLSHI0NTlkaFlFdzNBcFNHME9TWXN1N1ZvRFVaTTlCWTVaaG4zNHRRVldmQVVNV0ZxSkdjSnRRdEtlRzBVOGs2bW9wVHFMdjBtMTE?oc=5",
-      "source_name": "SOFREP",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "abe6acf5faa5a3dc",
-      "published_at": "2026-11-28T07:58:23+00:00",
-      "title": "US Strikes Bulk Carrier Pacific Archer Attempting to Breach Iran\u2019s Naval Blockade - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUxaX1hvcmNsNEFpTlZJSmJkS1JrN2s2Sy1NSDBkb01wcUllUHljOXFwSlpTcHBObmtZdGlfeGpPS3d2Z2NleVpURTlBc1ZEelZWMktPeVVGVXFnN0huTU1tQWlMcWhnLTdGLVJuYUdHYnBZZXYtTkFXQ002SkI3RXplUlB3bHA3Ukw2a0V5dERhWURxS1l0aTJFMTg3ZnI2TXdURjBLb2dTTkdtYlVNeEJGRQ?oc=5",
-      "source_name": "\u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "67e14a8bb1f8e173",
-      "published_at": "2026-11-28T06:29:18+00:00",
-      "title": "Iran Firestorm Razes US 5th Fleet; Missile Strikes Destroy American Navy Stronghold In Bahrain - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWVpTY2ZqWnJDeHFYYkhPa2h3MzNSMjZrZHg0Z3hLOVU0S3ozYlRZQUJGSERnUnlOSlRJNGQ3a1ZRclBfTnNnRWx3cldZbTNnLXVEbTFuV3ZTTHhvX2lUY0VFQ2lRT3RlMGlndFB2ZkQ1VzVjSXhGRnhKWDI4VGhBa0tIajNKOEdzTFRnelRoVHNRdFhzX0ZBR3kwbE1veFJXU2hibzAtTTBTQnJEaHdBelFZYW1FeHNVM3RCM0QtZXpFdWpNVFBERmhUd09JaldydWVXMHhFNjUyM3VUM0ozOWc0YmJ4MjAyc2JxeW13ZmtFS1RQTk5ud2NMem1SX2ZJX0pyQ9IBigJBVV95cUxOU081MXMxRE02aEwyanE1STQ1V2hiVVJFN01UNVMtemxpM3JuNkF6Mi12a1hvYjh2ZnZDOVAxM3JRQW1Dd2tENzlnOHVCMnUxOU1jblNhN00tX2RyVGpYenJpV2gzeTBsZ1Zvem5aeU4tZC1JcWNIOFQ3Vzk1RVdrNTdfRWJxWFpfVUVZMnFyZWFzVWoxUVBFanhsMGNlTW1MNHB1X1FYRzFrRkt2QnpmYWxuaDIwc0RhQkJZVmozZ1dYdlpRT0UxMnNTd1hGUGRwcFhrYnd2SUl1VEc0dXBDa014VmxYZ1pNT3h0VnFTcUJ1NkhCLUlPazItRnZqOHRzOGw2QWZ0a2dvQQ?oc=5",
-      "source_name": "The Times of India",
-      "event_type": "attack",
-      "actor": "iran",
-      "target": "usa",
-      "points": {
-        "usa": 0,
-        "iran": 3
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "bb11ebf81e67d3c7",
-      "published_at": "2026-11-28T06:15:51+00:00",
-      "title": "US dismisses Iran\u2019s Hormuz claims as \u2018fabricated lies\u2019 - The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfMTJpcVhzMVU4VzRwUWFSNlJoTGMzcTRrTVIybVpIUUxNdWY2QllpejdDcTB4ZEs2MmxrRER2N2wzNEdJU216UndBMA?oc=5",
-      "source_name": "The New Region",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "a5e79b2e8a348a35",
-      "published_at": "2026-11-28T06:11:28+00:00",
-      "title": "Xi To Enter Iran War? US Navy Strikes Chinese-Owned Vessel In Hormuz; 'Trump Crosses Red Line' - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS2F4UzU5TjZnMEt3U1FMTDV6RXlfUGJmWndFeHdOel9VU2N1VjZhTmMzNy1BVGhiQWRiNW1xa3V4X2M2X3FSY3dSVlFqaDl6aDRuQTB4TTFOQzROMEpwUklGZmxkaVJjM0l5d0trVDRibXA3TDJrZUZiR09QYngxWW9GV1dobGJvUXB1NE1LaHlTYW56Mmo0bHZybTAzLU5ERlpPa1AxdTZIMWJsZXlSaVJWRXJJLUJjNXh3eVZjX050R3JCbDhuZ1lUemgzdmtrV0UzQkRUdGxaVkZ4cUYtQ1RTYTgzenB2UkFLbDdtYVQzRlpTRFp1Ymc2Ql96X0hw0gGGAkFVX3lxTFBwY1hCQnhvS012OXBGdDFCY3UwT2xuRGVMbzk0R0taMlhRaHJrMDRkZXZBSG43NWQyeWJybW4zUERyaXVHWXdULWxnRl9GUnlqbVpwa1dtb290RVZTN0Zab21fQ2NON1BUVEN6aGxSYXRFVDFBUktDRFVqYTNYTXVQbTl2OThfeFZkSFp1TnZhRDVtXzlIekk0dHMzU1c3amp0a0dUeDFWMV9NbVktTnY3Y1FQc3BZenM0QVFsQ0xRRzBtUUtyMllyM3BTa0NaRlNXRFN2QUJUbUlTRG1pSjlxc3k3Rnd4Ums5MF9jS2g2NWR5UlFyZ0FUWW45dkdYNnVlU25DWHc?oc=5",
-      "source_name": "The Times of India",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "cc07f2f0f9aefae1",
-      "published_at": "2026-11-28T05:42:09+00:00",
-      "title": "US Senator Calls for Cutting War Funding Against Iran - 8AM Media",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDd0N5QjU4MHRGb2ZVRWRLTEt2aGhBbk5sQk1JOVMwVnQwZmZnd3U3ajlDRW9TLUEyNndWbGpOSjVmRlN5MGVyNzZzWk81NkYyUTh3Z3ZUOU5leHZkeW5VVXN4Qm9wUUVXd1FES1RJUzk?oc=5",
-      "source_name": "8AM Media",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "07e8c1a73a8f1a19",
-      "published_at": "2026-11-28T04:59:11+00:00",
-      "title": "US strikes ship over attempted breach of Iran blockade - thenationalnews.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQREVqWjgtSU8tS3IzblBqMWZEZ2c1emEyOFI3Z0ZOcEFINVM2RHV1SFYwTHJQV0pDMGZ3ZUh4cWRmLUtqeE1xQzFDRFdPNXU0ZFNXaE9FQnU0ZDJIcVJCOEl5d3ZERFRYSG1rRDF1MkNXLWhYc2NkUFVyZFBJVWg3SV9TWUdpUG42TElZQ09ES3B5NmY0amE3NkdJUWUtblhHVU42Mw?oc=5",
-      "source_name": "thenationalnews.com",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "626810a3f99c754f",
-      "published_at": "2026-11-28T04:52:21+00:00",
-      "title": "Iran Update, November 27, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWp4TXJLZ1puOXhGOU8zUTNhX3dSZXhRMTQ0SzI3aTJjRUV5cFJ1RVJkQVJsUHVhSTh3OExHeEdLSGl6NFZLa1RiNDdrTDU2SkhrdUtJQUxmcm5WLWVwMS1feVIxdE9DMmFDMmpSM05tc2tIa2J4dy1uazJjUjRPNVBXRk50QQ?oc=5",
-      "source_name": "Institute for the Study of War",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.6
     }
   ]
 }
