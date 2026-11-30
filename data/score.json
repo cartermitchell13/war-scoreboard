@@ -1,43 +1,38 @@
 {
-  "generated_at": "2026-11-29T17:56:48.273937+00:00",
+  "generated_at": "2026-11-30T00:24:50.551799+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 92,
+  "event_count_window": 95,
   "totals": {
-    "usa": 18,
-    "iran": 28,
-    "lead": -10,
+    "usa": 21,
+    "iran": 27,
+    "lead": -6,
     "lead_side": "Iran"
   },
   "momentum": {
-    "usa": 9,
-    "iran": 24,
+    "usa": 6,
+    "iran": 21,
     "delta": -15
   },
   "confidence": {
-    "score": 65.8,
+    "score": 66.3,
     "label": "Medium"
   },
   "event_types": {
-    "attack": 48,
-    "other": 42,
-    "material_loss": 1,
+    "other": 39,
+    "attack": 54,
+    "intercept": 1,
     "diplomatic": 1
   },
   "history": [
     {
-      "date": "2026-11-16",
-      "usa": 0,
-      "iran": 0
-    },
-    {
       "date": "2026-11-17",
-      "usa": 0,
+      "usa": 3,
       "iran": 3
     },
     {
       "date": "2026-11-18",
-      "usa": 0,
+      "usa": 3,
       "iran": 0
     },
     {
@@ -82,27 +77,77 @@
     },
     {
       "date": "2026-11-27",
-      "usa": 6,
+      "usa": 3,
       "iran": 0
     },
     {
       "date": "2026-11-28",
       "usa": 0,
-      "iran": 9
+      "iran": 3
     },
     {
       "date": "2026-11-29",
       "usa": 3,
-      "iran": 15
+      "iran": 18
+    },
+    {
+      "date": "2026-11-30",
+      "usa": 0,
+      "iran": 0
     }
   ],
   "latest_events": [
     {
-      "id": "95a7a69a1773178d",
-      "published_at": "2026-11-29T17:40:09+00:00",
-      "title": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false' - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOXZSUFdjS0pRcDZKUEw4OEwzRXZfNllRTW82eW1QYnp2bjBpanFYOXlaMW0tb3Jnd0tJdlVSdUNxZ2owX1RfZVE0M1g0V3l4UHdvRE9YTUh6M0diQU5QV0UydFhURFBDM21xU3pBdUxEMTZfMGZrbXZTdC1EUk95NmdfOURnalk?oc=5",
-      "source_name": "Yahoo",
+      "id": "bc758faf497b6f35",
+      "published_at": "2026-11-30T00:03:00+00:00",
+      "title": "US lawmaker presses SpaceX over reports Iran used Starlink during war - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQ18ya0dtUUdzdWJNcHdsWmRXd1ZZVGZHTENINnNSODd4Q1I5bkYzWGlkRzZVSXVIWFpiSEd3cVZvbDFySnZrVE8wR3R6c0pqeVE?oc=5",
+      "source_name": "Iran International",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "1d58683ad9671f25",
+      "published_at": "2026-11-29T23:39:00+00:00",
+      "title": "Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
+      "source_name": "CBS News",
+      "event_type": "attack",
+      "actor": "iran",
+      "target": "usa",
+      "points": {
+        "usa": 0,
+        "iran": 3
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "f0c5dcbe99c60f23",
+      "published_at": "2026-11-29T23:28:17+00:00",
+      "title": "Ghalibaf claims Iran ready for another war, was victorious over Israel, US - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GM1ZDNWVIakVUc1FjUFhuazFiVUx6WElZQ2RhWUc3aTJLVXNkNVN4dGlYNXJSNG5pek1PX2hZejNVZ1lCcXJ5Um5IVnN6d1RWZUctR19ZLXNQbGV0WW1sREp0Rng5MDJiVHc?oc=5",
+      "source_name": "The Jerusalem Post",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "2ddc9fbbd778b841",
+      "published_at": "2026-11-29T21:14:42+00:00",
+      "title": "\u2018Patently false\u2019: SpaceX denies claims that Iran used Starlink to attack US - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjgzTGV5ZzMzOGtGajd1MUlDVHREUko0dTVMbmtoUWNCSjB6ZHFBTnNMZGhDUk5vNjVWY3BPanQtX3VwckZMSHdZN1hsYkpxZklKSFBSUVh4NFg0aXNyOUIwbmhYRmRtSlZKSTMwaVlDZUF5MjU5QXpIck5zRWZra3ZzR0ozZFRGR1g3ZnY2dTVnWGxXZWxqZGdfLXhtNDgwWmRGdG9Oc21KcmdTdlNqOWJ6S1_SAboBQVVfeXFMUFBQckF3WnNZc29lM1FyWnFDYmtFMTlTVHU1LW42cUROSy1HMDF3Y0FIbzJRcE9GTWRDV1ozTlMtcDFsTkVfT0Z4YzdZRlhBREtqUm1KXzhDNkx2eTJfdmI4ZFVWOS15UjNLSWpQUXVtU2txckFpRDhiTW1LZmpWNG5HeDNKYlBJWmk2T1A0UkE5dnk1bGxUMmZQYnBWNzF3c2ZIUHdBZG1jN3A0Y19oT1p3OFYwSndNaVJR?oc=5",
+      "source_name": "Al Jazeera",
       "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
@@ -110,7 +155,127 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.8
+      "confidence": 0.65
+    },
+    {
+      "id": "90a796a11e195a0e",
+      "published_at": "2026-11-29T20:49:00+00:00",
+      "title": "Iran War Day 275: Starlink Denies Iranian Use for Strikes - The American Conservative",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRkpwbG5nUFduc3E4eDI4T3JHcHV2UGYtMUNHVjBBRld3el9kcEpLX3U1MzEyOW96MGYxZmdqelpmMHl0LWJQMUlRVXEzaDNLRlVLOG11Qk5WSXpPNW9CZUZadnBldVo4WTg2dnRkNzRaWEktZUhMSkE0Snd3VEpBY2EzVEVGMFNhYzRqOFEyWEJGbDF1Vm1PWEVwdXZQUQ?oc=5",
+      "source_name": "The American Conservative",
+      "event_type": "attack",
+      "actor": "iran",
+      "target": "usa",
+      "points": {
+        "usa": 0,
+        "iran": 3
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "cec93ee9567d3c7a",
+      "published_at": "2026-11-29T20:28:00+00:00",
+      "title": "SpaceX labels report of Iran using Starlink to attack US \u2018patently false\u2019 - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR3pHMVc5WVFRaF9qRlB5V0FucWxBS1JDWVRCb0dzeUlZWjZBZlFWUndQay0tNnFfcFJtdlA0YVMwRkdCZ01mS3Z5SEdFVW9KNGhLcDd3Mzd1NFBwemRKNF9vR3pUS0lKWDVZMHNoN0RxZGRxaWxHYnVIUDRKaXJ1R3Jad3RTOWh3NVNnUmZ6UFV3MF9CSFlhQnBGdzAwdGVEcTNwRnpoaHBPN0RJNS0zcWFGZ09GTEU1elHSAb8BQVVfeXFMT2o0X3pvLU9Ua2c5dHV6amtyallSQm85c2VRVTNLekVSejdkd19TNFRDTzBJVFRnUHRId0xYcmdRMU5tclF4bnFoaFpHRVVNb1F4LUR4NktkMmJCeFF6X1VHZjVyRmNfbmM5LVFjbGdjVDhVSERSSXU0NGJTbm00VlRFSUxkelNDczhTSkpXY0ZNYzJuLW5uUU5jOXVnMEtZM3NZYWhrTG1aNHZBMnBQWFBwX3lxXzVPc21jeVBsbWM?oc=5",
+      "source_name": "The Hill",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "41ae0c283112f5aa",
+      "published_at": "2026-11-29T19:28:40+00:00",
+      "title": "How Eisenkot's potential rise to power could reshape Israel's approach to striking Iran - analysis - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yQmdsSl9XcmdfUGJnZEktUzJ0eWNLQ09KUndKRE45Y3FJUkdvSjhDMXJEVTlVUUV2bnZCaTJJZXltRFllSkdEQXdFQ1RMVmkzNlhQZ3NfaVJuLThxMkVuLTFFMHVmbW13LWY3MFVn?oc=5",
+      "source_name": "The Jerusalem Post",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "8b95414e1704ddc6",
+      "published_at": "2026-11-29T19:24:20+00:00",
+      "title": "US Senator: End the Illegal War Against Iran - ABNA English",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMDNqaUIxWHlydFg2dkZWVkpDQk94YUlzbDFwaUhRQkhmOURYQ0NlenE4b0VrMnI4NVBUTEVTWDBmZ09wV1k3ei1GWE5LR2dOdzBsSmNidnN2Z0JycjZpVll4MHhwVjd5LXZhdzdOMGFRbWlOTE1JRGFpQ0FNNEI0bFFuSjY?oc=5",
+      "source_name": "ABNA English",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "4b5e3349c4db14e3",
+      "published_at": "2026-11-29T19:23:30+00:00",
+      "title": "SpaceX denies Iran used Starlink during war with US - The New Region",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBydVFPVzc4TnJGRGRrbUlPV1Q2THk2UU1aSTJLTzU5TGV6Z0tVUGhXUkF5bnh5TERqQUI2RGNZbVhadDhLcnN6YU1tVQ?oc=5",
+      "source_name": "The New Region",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "427514998edd9b83",
+      "published_at": "2026-11-29T19:14:00+00:00",
+      "title": "Iran conflict helps stir Gulf demand for bunkers and safe rooms - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUTkxQ1U0dHhhSDRQOW1HeF9SYmhFc0FpNG5QbVU1QmVlODltcFdrQkcyUldtMnBpLW5PYWRiVGlBWHBGVzZYY3RPekNLX1BjZnp4cndIOHZQdHo4Ql9nM0owQ1ZyRTREMDNpUHdVbmJ2eVl1aXMwNzJ3a0M5aW5zTkdzZ01iaThpcTJwRTRDdFNXSDk2b1JJQlR6bGFyaWRtTDMtcXhlY3pxTHcySzl2bVMyZC1XWUJaR1J5OVpCZy1DNzdtZldVT1NhenFNYTMtWld2aXlSeGdfVWpCdW1mT2FlYVFBUWkwaVlPOHpSSTdRMmZyNFpYb1c2NWxEcWpQa1VTSkdYR0FTbHNYU2U1eW5JRXJhOF9OZzhhc29oeGlFRmg4YjhWRHN4Y9IB4AFBVV95cUxOWjZJQjhNSUltWmVBQVh3RFhBR05icnlyU1FrYmJ2ZTd5bWF5cmNHcXFvRGRrNW1CSTBWZUNXSnFUWWJxUTNhN2xtY2J2RmU5VGM2SDE1RF90NVphLXdJT3ljT1hGcklqdHdwdmkyYkpzQkJnbDJaeGpaVVFXZldPMEtYWThodGVmR1dWODhweFhxQmpwNGYyMV9heFk1RlRYd3huMGQwVkhJbW40bTZuWnBzQ2gxaWlUUWNzRUFMRFNRQU84Q1FwVElyUWVpekxXcXdQRXRUMXF1cXVnMEtYUg?oc=5",
+      "source_name": "The Times of India",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "6d08278a356f0706",
+      "published_at": "2026-11-29T18:55:53+00:00",
+      "title": "SpaceX denies Iran used Starlink in attacks on US forces - JNS",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmx1dU9wR2JqWjA1XzhkU0l6aTh6Z3Z4NWhmSDZWekZpdGJfMThJREwzSTJKTVFBQ1ZRa1VENU9lRXJXSEJmVXJWWDBwQlliVnNIQ18tWjFLLXR6NU5QNzlzRDdOQzQ5MF8xVVFvamNPdF8tNGx0ZXpDMEdITVg3N3dHd253dTBSVGdkYlJqb3I3NmNq?oc=5",
+      "source_name": "JNS",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fe8ff68d1ad00bd1",
+      "published_at": "2026-11-29T18:46:35+00:00",
+      "title": "Iran: IAEA must condemn US, Israeli strikes before inspecting nuclear sites - JNS",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM3lhV2MwSlhLeVlrQzhkUnhKOXBlS3laNTFTNWRxWlZaTTlRcXZHdkZtcC1KalJZRldPdndtWFR4alNyWksxelU0bU5lc3J4QjN2WTZsY3RnTVpOSlFycmlZZzZSUE1SUFYxdVNSLVNaSnF5cFMtLXdKY1JDd1NzVzFPUm96UmZWa1gzdWJfWDFvQUx2VElNZHFPVHpBMTFXck5zSm1WSQ?oc=5",
+      "source_name": "JNS",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
     },
     {
       "id": "38c0e1c3955b4325",
@@ -128,19 +293,19 @@
       "confidence": 0.65
     },
     {
-      "id": "ca02ae6c712392ef",
-      "published_at": "2026-11-29T17:20:42+00:00",
-      "title": "Netanyahu's Iran doctrine differs from Eisenkot's in timing - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yQmdsSl9XcmdfUGJnZEktUzJ0eWNLQ09KUndKRE45Y3FJUkdvSjhDMXJEVTlVUUV2bnZCaTJJZXltRFllSkdEQXdFQ1RMVmkzNlhQZ3NfaVJuLThxMkVuLTFFMHVmbW13LWY3MFVn?oc=5",
-      "source_name": "The Jerusalem Post",
-      "event_type": "other",
+      "id": "de81721326ea4734",
+      "published_at": "2026-11-29T16:32:55+00:00",
+      "title": "Iran says IAEA cannot demand inspections without condemning US-Israeli attacks - The New Region",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nYm9ZQlM1SUQ4TjZzeWp1cjJMRjdsdmd4ZXZsekQwYXpjQ0ppMHBRd0JsR2xEYkw0VmRyQV90Sklqam5jbFlWdWFzYw?oc=5",
+      "source_name": "The New Region",
+      "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
       "points": {
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.55
+      "confidence": 0.65
     },
     {
       "id": "c0feef1a34642408",
@@ -158,34 +323,19 @@
       "confidence": 0.55
     },
     {
-      "id": "f1ac998ca5b01af7",
+      "id": "8492eeaaf833530c",
       "published_at": "2026-11-29T13:52:14+00:00",
-      "title": "Iran\u2019s currency hits grim new milestone of 3 million rials to the dollar - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUV5SHVqTkd5WmZyakgxOVFpQ21HdndRVVc0NGtwSDhzaGxXWG1vUkEtV0dKSG91WDlPRm9odHRQenFLQUJHYnBuTEt6T2VXaHgwa3VMX0N4cm1SNHpJbmZTMV9TRXhzTHc1VHlyZTZITFpFWUdlbVNLaWdxRGJ3NVZXbTJ5S05obzZmd3RxZDI0NGdRaGFnQXdhNUZSX19KUWhwYjNwY1FJSXZEZVFRam56Ylplb0HSAbwBQVVfeXFMUHJ2b0lacmFTNWJrQXotWkdSVlVrVUxlZkRLZkxxOEtoSldqZlNnSlZ2YVN0MjBmN2ZUZWs4bmlMa2xBYkpiLTg2TU00cHczdjV5cUJUYmhwbmNCT1pzSjl1MkVHa2MyaEJSblBJd2ZEdTBGMkZsN2pIeTNvRmN4eXJYZVpfbHJIU0J5NGN6U2tQV3hNTVZuSndKTHpidnkzd3RVeGNXV2tOSmN5OGhacExkbFJkSzFScmZCRzE?oc=5",
+      "title": "\u2018War can end tomorrow\u2019: Saudi-led coalition urges Houthis to join UN plan - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0VKSzJGQThhMHI4b0VpYUJtNk0tTzIyd2JEV1U5NlBoNGhhWC1XY285ZzF0M0JmT3lQSXNEc01WN296ODAtbEZmbTVaWlNYazlFckhsVGlseWN3cXRrbjBOQzBuQXpTOWEyVk5TZHhOak1IOGpTTWs3eHF6bTRIVmdWZGpaanlOQU92N1hiTlNNeG1zRDdLSjZ5QjJvSjBoYWQ5WWFyRXFJazFyZUV6ZkJR0gG3AUFVX3lxTE9OQ2hCQWdyU2RTRUsycHgySFBMRi1BMHBSaUNfOTNaWVhCM2dFbjAtV2pZakpreTVYckNkWlRNRnBfV3JuOEczd1V5dHJrOHFPcXdzd24wRWh6QWJOTm9YcHZDXzlSVHBycXBiRDhFUUlPaHpNM1hpdXRaWGtfSUxxSDQ4Y3dBWjJNYTYtWW44R3pScDdiaXAtTDRZQVJORFM0eVNuU0ZaRnZPWE9CRVJXNDNOUm5yZw?oc=5",
       "source_name": "Al Jazeera",
-      "event_type": "attack",
+      "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
       "points": {
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.65
-    },
-    {
-      "id": "1b2f70717147855b",
-      "published_at": "2026-11-29T13:48:00+00:00",
-      "title": "Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
-      "source_name": "CBS News",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.7
+      "confidence": 0.55
     },
     {
       "id": "ecb699f6b12608dc",
@@ -203,19 +353,19 @@
       "confidence": 0.6
     },
     {
-      "id": "3555f08ebee8f070",
-      "published_at": "2026-11-29T13:30:28+00:00",
-      "title": "Iran used Starlink against US forces in February; Musk enraged: Report - The Federal",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEFxMzNOOTRmcEVIb3d1RndQbWFaY21Zd0ZJakdjX3VEbUROQXRnOTFFV3JjYkYtalBSdHhEU0hUNE5URm5Lajc3N0J0ZkxaN3hkQVNaSEx5MVRJd1VoQ2IzWWxkclpWUEk5cWlBUWhnMGpBRXFHaXNwcnVOUGh1TWt1U3ZsNzk2d3Vzd1NWakp0aDdYdHNmT2JCZ2VfR0QyVzhPWm5uLVFUQXRGeXFaNDZKX1pLTXVsN2FUYkM2RV82UFNrbFdyaVJEbFE?oc=5",
-      "source_name": "The Federal",
-      "event_type": "other",
+      "id": "ee364af23564bbc8",
+      "published_at": "2026-11-29T13:36:33+00:00",
+      "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeE9ETXhlQk53OWQ4ZUw1MmN1V3A4TGdraDBQZHlPcEZlQVFVcm05dFhfZFJ2eTZTWnJTa3plcGRBYkdTSm52WDRWVko3NDNLVEI5SFZ0ZElCeS1iLWpWRkNWeVNRckhtTDRDZlBtMnM3UmNibmNNSzhvSkJ6dHR1eFRyd3LSAYoBQVVfeXFMT0ZRdW5hU0dRdHJsWHNaN1FkOWY2UnY5akR6dW1mWFlYaUllNGF6VVNLdzIwaXhrRE1KZXBFNWJCUUdfWTZfQ3NXbmtaVFloMm8zeDdval9GY2ZIM3JqMDM3M0F4S3dsZ1h2WWJfVzMwdGo0NWdmT1R4NXltTTZYdGp4U216TEtqSW13?oc=5",
+      "source_name": "CNBC",
+      "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
       "points": {
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.55
+      "confidence": 0.65
     },
     {
       "id": "4940ce9bc361ee38",
@@ -233,161 +383,11 @@
       "confidence": 0.8
     },
     {
-      "id": "165ef81b6c4d6dc5",
+      "id": "23bad7d785998335",
       "published_at": "2026-11-29T12:46:12+00:00",
-      "title": "Iran war live: Tankers hit mines in Hormuz; Yemen\u2019s capital targeted - Al Jazeera",
+      "title": "Iran war updates: IRGC claims third \u2018violating\u2019 tanker hit mine near Hormuz - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueNIBwgFBVV95cUxPLWFDMUlqZDJfaTV3Y2RmWlQwT0JZQ1ctUVgwelhQODRLSVlYa1dycjROUEE5VjlYemdHTHZJa1YzUWwwWE1fN0c0ZFJkYl92WUs5QkZrMmR6T1VyR3JTa3ZqN3c2YjhNSkE1Zmd3bDNibFkwSmhvX0J4UHpHcmFCbE1WbjBvck16SXZpclJRSXlvZ2djUWJKNVRXVjNiRFJyZ05HUFhzU2VlM0RpR3NXeENPUE8xVEdDbkVaVFlCR2RIUQ?oc=5",
       "source_name": "Al Jazeera",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.6
-    },
-    {
-      "id": "4a2fd6ff621ec33d",
-      "published_at": "2026-11-29T12:36:05+00:00",
-      "title": "Iran says UN nuclear watchdog must condemn strikes before inspections - Al Arabiya English",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3VGdFB3UUtiMmxnZDU1THdfMXhKRTJGZnozZ1kyd2tYUC1tUEhZcXhhRzJ3UVlTSnNBX2pEajY3Y2JzTG95eGFuRWs0U3VCOFp0SFhuNno2c1JLeVpMVXFFc0g2b0FWNHJ6NDZrNXh4Y05fbnUtUkFkNjVZUllfZXhzUXhwMHY1SlEwVzNJb3lQVE9EVVZWM3VwNnU2WWlzQ2w1S0tZcGxMZjNBM0lwcG1IdkFxT05pMnpsdWNfOGYzZ0VHT2fSAcsBQVVfeXFMTXRHdHJYSmtPOERIUDZuQ3BtS3JuOW1DbUV4azFFcDlJUDFFczcxNFJoZ1UyNkYyQl8yVzBObjBuQkN5TUxRVE9menVDZG1nN2ZsYVhwWEptMHdGV2s0VXNiazVXanAzNlVpZ2FiWF8xcWFtUWVPM2RLZWR6bmdPZlpaM1ZCUVBOcERJNHlycF9nTEpNOGl2bDNDc3JCNUZET0xfNkR4VkJhRTExeGxtUW9uVGo1OEJlR041bGdFWVR4WVdvbU5hVEJDVzQ?oc=5",
-      "source_name": "Al Arabiya English",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "18e296dab5b0b6f0",
-      "published_at": "2026-11-29T12:09:53+00:00",
-      "title": "Did Iran use Musk\u2019s Starlink in attacks against US forces? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWhYVDFRMDUtN1Z1eTJNZzRReHJhdjFwa3BRbE02dkNxM2RMZ0tmNEhmMDFQamJUaS02S2NBRFhHSGY2bmNtaFBaMHRUbzFoT0N5TEF4ODB3NGpEdmt2VGlEQTNsajBHaTVObE9BMWVjTTZIRHd3THdsX1JrdmpNNmdseWtxcjlRZ1NTM010Zmd2REFJOFFLeEFiOUpvN3fSAaQBQVVfeXFMTTh2dmp2UXFHbHNHejlwU3hmME9LcXVlb3V5ZGlkLU0teVEwSnRld1F5OTdoeHFiOXNtWU04LWRWaHhSbkZGN0lmaHhuRXR3b2otTjNtMXdHSnFHWm9ISTJ2eUZEbGFsRDdzRk4yalR1ekwtMlN6OVd0ajR2N1ZtZjJkWkVBY0I4aEZUQmViZDNPQUFWZ1p4OGRhcTUzak5obWduUUQ?oc=5",
-      "source_name": "Al Jazeera",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "aae197c9d25e5a40",
-      "published_at": "2026-11-29T10:17:50+00:00",
-      "title": "Washington Post: Iran Exploited Starlink Network in Attacks on US Military Personnel - Modern Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVF3N1VxcjFhTGVkNzZyUzFEdlI2YkdPUjVSR2ZmdU1aQWh0Mmw1Zm1QdkgxSEh2djlwV3ZLc3VtbTZSMzZ0SkdHbV8wVjQtQ0Q0dnkxSVlxX2FOdHo3X3JzV1pHVThhOFRUd2RyTGJuaFQzaElpeXB2SnRodm96SVhybVdqcDBXLVhoTUZnSnlCSTliUjB4RWt4UjhMTlg2VTlFamR4ZmpDTjR3ZTNwMXVvc1A3TFBjZ3FZc1U0OA?oc=5",
-      "source_name": "Modern Diplomacy",
-      "event_type": "attack",
-      "actor": "iran",
-      "target": "usa",
-      "points": {
-        "usa": 0,
-        "iran": 3
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "92068317dda3e31d",
-      "published_at": "2026-11-29T10:00:42+00:00",
-      "title": "Iran reels from \u2018silent war\u2019 as Trump\u2019s blockade hits hard - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFlJa09MQzUzcTZWbEZQb0NZWXFSTlUyUk85cWpyNGlSSDdDQU1DdkpoRDNtSndjY0hMc3JEMUItM0hFbHpUSV9fU05TQ1RrMXFtUG1NYzBMN2hkdHBmaWFFbUFFUkRXbC0wVk44c3FpclBfV1RZamEwYzhjN2V4U0l2YW5IT1BhMzE4NnZqcXJKQzlqVzlDYQ?oc=5",
-      "source_name": "NBC News",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "73116575a0845363",
-      "published_at": "2026-11-29T10:00:15+00:00",
-      "title": "Israeli Reserve Colonel Warns More US Strikes on Iran Could Make Tehran Want the Bomb Even More - Military.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVRZU3ZRYUk2QXRrckxhb2tWOC1CQ0hGWV9RdmYzbFNRT2p6SVo2bnlxc2lOVmdrdnQza256X1NPR0hWa2dDdElZbjJkUGxLdU83dWRQcktlWXlHbDl4RnM5MmVVNmpiZkswZEpQU0RxcFBYeXJ6Q0dvQWZ2cVIwVEduekJqVHZTaVNhdnZmekZPbTYwWVQzMWtMMl96enliUXk0?oc=5",
-      "source_name": "Military.com",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "05fc6a6e29250495",
-      "published_at": "2026-11-29T09:10:00+00:00",
-      "title": "Iran used Starlink for attacks on U.S. troops; SpaceX fired two top executives following scandal \u2014 WP - \u0426\u0435\u043d\u0437\u043e\u0440.\u041d\u0415\u0422",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWUhVY25IUTdWamJiTGdvWWhzSzdUaWhLZkR0Z3FUNHlWYmNVS28yTDJVb3BlLWhUZkZPRDZQajlpOVhMblRxVWhLU3gwSGRyN1Z4Wl9vRWlUWWlFUk5aaDlWSk1GcEFpQWxWVFBnYS1oLUdxQmltVTV4Y3NndWxUUjJwNXZ6NGVFcVRoNTBPbVUxOU14N294OGpnOGRyeEFNbXQ5dlc4NXZBMk5KZDA2bUVoY3RlZGI4dGpwTjZ1V3pabFZmUU9zMTFfSW8?oc=5",
-      "source_name": "\u0426\u0435\u043d\u0437\u043e\u0440.\u041d\u0415\u0422",
-      "event_type": "attack",
-      "actor": "iran",
-      "target": "usa",
-      "points": {
-        "usa": 0,
-        "iran": 3
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "ad8a810ef7cc3814",
-      "published_at": "2026-11-29T08:36:53+00:00",
-      "title": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeEw2dGFVTWpfdllMdnNfU1lHVlI4T3VkZXNMWUZsNnBLelBPREl3OE1ROFJsZWQycW85RGdCMFBDR0FGa3pKdUdJTlEyM0ZlbVVZQkNyYmVXcERtclRMbEozMDF0MmIxVngweVQyUGoxdG9DYVV0aEVMalBFcjEyRnR6VXpXaTZLYkFMVm1WUnR0R1g1bUlLMEFhYk9UazZ0TElRUy05NmxMQTFDV0hYNmFMc2pPYWh0dmVfNkxTYmJIVVFaSjcwTmx1VVFxS1lwRWc0akNkNzjSAeABQVVfeXFMTzZaSndscEZJZ3c0VFI3dXpEenFfR2tWQzhWM0piZXBoaVVnX0R6bkU1WUZqZ2hDRDFmdWZMRC00U3lySHRBd3hxbjR6QzA0U01oVHVkRm1GbGdrbUZPSnhlS3Jva1JHWWNoa2FHMXRmWmRFc3hSNXFqU09uMTRpUmJ6ZVRBUVRyRzR4U254WUpsQlo0Vy1iTGMwMFFIeUhNUFE2N2VsTjI5WkJnenZsczdrOEE5Z0RscWlvUmZGeDBEb0Z3LTVaaVl1Sk91Y0cwYk9JVWNVTjk2RXJucHlyYzk?oc=5",
-      "source_name": "NDTV",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "73007c42b363c329",
-      "published_at": "2026-11-29T08:30:49+00:00",
-      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWtKVFFPNDNGVjllcFFuWTdQTExHMUZsYVk0S2lQa0R4X25LYUpmWjR1OTZpYmtYOFBmRmkwLTFwWHlPTVpqRC1vZkRyUVFBUUFHTUZ6VzNfbndWRkZ0dmZJRHZKeHVzSFVMbURrOU1BTTZsckE3NFNIMVBhY1MyaTF2V3RtOVo1T2xyd1Fkd3l1c2pUajRwbHctZUptTHpYeVVHOTlCQy1GV3BmcWtLTtIBtgFBVV95cUxQcDd6dGlMc3QyZXFjX2JCWkhTUDh3VjNiOGxRNHhMbVV0amlGT2N2UG11WlpsOHU1ZzlDN3VnbWJiTXVoMFR4SGhZUUNlcUhkM0hDdFNjWDNadVZ4VlMwVC1TT1R2X3dyTXVNNjVXS2gtbXZBTFpyajFDYlFweHo5SnROMUswd09kb1VSeDVxdGpJMHpMVndwWmd1ajA5UUZWa3NxWGVRTExadlpUOWdseFF4amVFQQ?oc=5",
-      "source_name": "ABC News - Breaking News, Latest News and Videos",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "1fe69228a674a3cc",
-      "published_at": "2026-11-29T07:55:48+00:00",
-      "title": "Iran Allegedly Utilises Starlink Against US Forces, Provoking Reaction from Elon Musk - India News Network",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX29Ob2tyb3ppZzlTM0hNU2QtbklqSGUtdktiUTlheVVyVVVKODk1NkM3T1BwWW5fdll2d3AteElRWkozU2xoRW9iZHlDVXBUU1MwLUVTX01IMVFUUVlOeUxBMEo4b3YtanBiVWdicHpNUGxKd1VLQ0t6RGZCeGpSVVFfbTB4VkJtM3NPeGlWWnM0N0Y1LXNmVUtxeGVZYTJfQVcwZjJUWE55OGd0a1ZjbXZVM1AxNFBQdDlkemhuQjhqQQ?oc=5",
-      "source_name": "India News Network",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "c5ecc943f914f13e",
-      "published_at": "2026-11-29T07:26:03+00:00",
-      "title": "Iran says US drone struck vessel in Strait of Hormuz - The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lRm1rMGhiN01WSGZwaWtmU3h5bC1QS01tcGRFMENncFRJQ1pQZEV6bTFIemJDbDRoLVhNcjRiNXpMR0ktdGdNbUVQQQ?oc=5",
-      "source_name": "The New Region",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
