@@ -1,35 +1,31 @@
 {
-  "generated_at": "2026-12-03T02:33:36.829754+00:00",
+  "generated_at": "2026-12-04T04:29:24.767290+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 91,
+  "event_count_window": 93,
   "totals": {
-    "usa": 25,
-    "iran": 41,
-    "lead": -16,
+    "usa": 13,
+    "iran": 36,
+    "lead": -23,
     "lead_side": "Iran"
   },
   "momentum": {
-    "usa": 19,
-    "iran": 18,
-    "delta": 1
+    "usa": 10,
+    "iran": 16,
+    "delta": -6
   },
   "confidence": {
-    "score": 64.8,
+    "score": 64.4,
     "label": "Medium"
   },
   "event_types": {
-    "other": 43,
-    "attack": 42,
-    "diplomatic": 4,
-    "material_loss": 2
+    "intercept": 2,
+    "other": 56,
+    "attack": 29,
+    "material_loss": 4,
+    "diplomatic": 2
   },
   "history": [
-    {
-      "date": "2026-11-20",
-      "usa": 0,
-      "iran": 0
-    },
     {
       "date": "2026-11-21",
       "usa": 0,
@@ -43,7 +39,7 @@
     {
       "date": "2026-11-23",
       "usa": 0,
-      "iran": 3
+      "iran": 0
     },
     {
       "date": "2026-11-24",
@@ -62,7 +58,7 @@
     },
     {
       "date": "2026-11-27",
-      "usa": 3,
+      "usa": 0,
       "iran": 0
     },
     {
@@ -73,36 +69,56 @@
     {
       "date": "2026-11-29",
       "usa": 0,
-      "iran": 3
+      "iran": 0
     },
     {
       "date": "2026-11-30",
-      "usa": 9,
+      "usa": 0,
       "iran": 6
     },
     {
       "date": "2026-12-01",
-      "usa": 0,
+      "usa": 3,
       "iran": 1
     },
     {
       "date": "2026-12-02",
       "usa": 4,
-      "iran": 8
+      "iran": 0
     },
     {
       "date": "2026-12-03",
       "usa": 3,
-      "iran": 0
+      "iran": 6
+    },
+    {
+      "date": "2026-12-04",
+      "usa": 0,
+      "iran": 3
     }
   ],
   "latest_events": [
     {
-      "id": "90c0b836fa159a24",
-      "published_at": "2026-12-03T01:20:42+00:00",
-      "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
-      "source_name": "The New York Times",
+      "id": "f3412f7a5e9713cb",
+      "published_at": "2026-12-04T04:10:52+00:00",
+      "title": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5",
+      "source_name": "Al Jazeera",
+      "event_type": "intercept",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "9e97205564098912",
+      "published_at": "2026-12-04T03:33:45+00:00",
+      "title": "Live - Iran reportedly sends team to help Hezbollah, Lebanon PM defends action against group - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRllyeVpYc2Nwa0dOamg2Tng0bWVvS2ZCam4zSHdpbDVjZWs1RHM0MUJNRWRJNGlmWlAyNjNtUmw1bjViUUNnbDByaHRjZ3djSWhIdy1QSnVTaWRKT2c?oc=5",
+      "source_name": "Iran International",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -113,86 +129,11 @@
       "confidence": 0.55
     },
     {
-      "id": "131099a355ef01ae",
-      "published_at": "2026-12-03T00:44:57+00:00",
-      "title": "Tankers attacked in Gulf as US-Iran talks uncertain - The New Arab",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DUXVwbTBCTC1xeEFjaEVtSWhrdWd1ZjNPLU5NWUplWkFaakJobmJLVGpscTAzX0FCSWVrRV9mcE1vTXpsd2Fnc1BnZ2dHbmNydWM4M2lwNWZSaU9lWGxfV05ISnBpeGx5SG5Hc1JwbWgyWTlSNW9LQUpfN0NkVzjSAYQBQVVfeXFMTmUtVmFyRVBUVk9PTWd2UVhfR181by1sUlFjcWJEZGNFRXB2a3F4RFI4YjFZcktwOEV0VnkwT3dnWWlVdzRlNHVqX1MxV0RsTzZibHcxOGhHbnp4ZnUwaGItRnJjbzE2U2NvT1A1NkpidTRhc2tIdk5Ba3lkb2tBOVFoMjNP?oc=5",
-      "source_name": "The New Arab",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "b4874df479759256",
-      "published_at": "2026-12-03T00:13:23+00:00",
-      "title": "Americans' confidence in US military hits record low amid Iran war, survey finds - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWXdlZTlwb0VYbzdsSk1qSmh4eG5KZmFkU1A1aTZVckFvaVBaNXRLVFhvOUVDR0xWZU1fTUNCck9USjVIUGhGdDZPem1SM3VpTk1GLVJNeXZWa0NRT2pJckZzN2NhcHpTa0lHdEgtajhuemFka09XWkJVbzRFRlVOclNKYUJOWGRBRVc2a0tqR080U2pCZUZ0MmFZclRJbVRlREs5aDRpTTVtMHVJ0gGyAUFVX3lxTE9xVVc4dDUxdVNJT2lWV0pTRjg4VjBkQzlyNlgteGgzeUVqYTdoM1VaUzZDZUFYMlppb1NVNk9lVjA1bFE2M1lLaFZuTmpXbTZQbHRPcEkzTm5fV0NEdkJIYWV6Z1pDRnZCY1ptbDlMalEyRjBWcU5BTERUdi1KR3Q5NHdiUmRuckZKM2RMcVNqMDhDbF9RZG80eHVpbkVYNFpiR2FzQ2JFeGZfRy1BWTBuenc?oc=5",
-      "source_name": "Fox News",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "ec37384e8ee92877",
-      "published_at": "2026-12-02T23:23:00+00:00",
-      "title": "Iran Update, December 2, 2026 - Critical Threats",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kY2dSZm9IRmY1aWRZY281TEhMZnJFRV91QllQMVU3X2NFR3dLQXhMdmxqS3JxUUFyTko2cHpCLWc1ajd4ektlcWwzLUpEYzl1bEl5LWx6aU1qMGV2UXYyTGt0QVlTYXU2WV9rUGZRUGRpMV9wSjZj?oc=5",
-      "source_name": "Critical Threats",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.6
-    },
-    {
-      "id": "028eb87d77ff2afd",
-      "published_at": "2026-12-02T23:09:48+00:00",
-      "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0t5dUhyeWwxZHdmX2NsbzRIZ1pid25HNUFGdnl4emdOc0tlVmR4d3hHdHFqV2ZuQU1Na09MWjZtVzNXU2pxU2VwZlNpdzl4ZGVXNDdDREdtTzdoQ2NHaWp1YzJMbk4yMG5GYXRtLWxaOTF4YlJVRWNhcHF4cmRndXV4ZnYtOVRUT29MTkRUeDNxM1JhdVpiX3JlQjVhaFF5ODJTLVNWR01wWFNLeVVB?oc=5",
-      "source_name": "Bloomberg.com",
-      "event_type": "diplomatic",
-      "actor": "iran",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 1
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "1a6279f6e3dfdecd",
-      "published_at": "2026-12-02T22:47:50+00:00",
-      "title": "Trump delays strikes on Iran, citing hostilities talks - Ticker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNnExeU9Uc0h0N0VwenVvY29hTmd0dFNzNWNENmlwUTJWV1dqU05pRlAtYlVMU0QzNlJ2WFozWkJVWVUwQ0U0cEFMYUZkTWtlYks4ckhmdFZNb3U0cVJMTDJMLW5GTGc4UVA5eDJ0OWJ4NTJodHU0bUtfTlA2aUhXU0hR?oc=5",
-      "source_name": "Ticker News",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "8442a8bc64c18138",
-      "published_at": "2026-12-02T22:34:40+00:00",
-      "title": "Iranian Use of Starlink Is the Tip of the Iceberg in U.S. Foreign Policy Blowback: News Article - Independent Institute",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVlhQMThnVXhvM0pSQWpDUTBxYjhERmdSSGNKdDZkMWFtanlIQUhKcmRfSGtBMGVZZDkxZlh0eHJzSG5LUWljN2tqZ1F5djluYVVKXzEzSW1TZ3p4SWd5Y0g4d2EzX0czbHJXWURoTzZUbjJ0ZDA0Q2lZaWxBZDJ3RVJ6eXVTcHg1a0J6SURYcGlzZ1NxTHJNUHZ1eXR4dXBlUTJaTldiX291Yk1qTHhF?oc=5",
-      "source_name": "Independent Institute",
+      "id": "c15ce6147e42ee59",
+      "published_at": "2026-12-04T01:07:00+00:00",
+      "title": "Trump says US \u2018kicking the hell out of Iran\u2019: Could Washington end the war quickly? - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOWJodGZSbFNlZTM2NTlvUXN2OUpGZG5pZk43M1M5WVhkaFFTaUw2bjZZSS1QblJWVXZiaWNGQWU0YkNTd2l0bkxqVVZJcGJ1bUwyVEo5SnpfTVpWODVUbkJKMHVSdFVkYV9samRJRWJpcXpHSlFYR1RYamI3aUFHanlqbFhWdEZPWlpHNzY3UnU5Yy11WmVVa1BEVzh6UnNhaXF1YVBJUm83UnMxNTBOX0xmT3pPaGR5UXVpbUxCeHTSAdMBQVVfeXFMUGFpRmZZc2N5RzNwLTJQQWlsZ2pqSllCM05ILWtHUjFCemdrSmFBSHdBeEdDZTl5bnpiSkx0dUh1T2dOczU2eDU5VmJKZHNGQzNlalpnNVRUd3RQMkFHRXNaSDNpUGdyWU9zS2NkVU9ZLU43aTJSNHN6bHBuUHhybUhWMXdBVmJEcFM3b1psRE5MRmFiUmxPUFhKalhPWHZ1OGh4SDFGZ3BiazNWRVU1bHZlRDZNMDgxY19NbEpBTWt5alhoZ2ZGMVVBVHpiNXdWU1lvZw?oc=5",
+      "source_name": "Gulf News",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -203,12 +144,132 @@
       "confidence": 0.7
     },
     {
-      "id": "e10c33bf32f227a9",
-      "published_at": "2026-12-02T22:28:00+00:00",
-      "title": "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUpESkJmNEVrOFRtaWFVTkVsZkNnZmRtbmUtRzdqVEhPNTR5d1hVQ19PTFNkQmdOWDIydzlhZGZidzk3QmxaTVM2VndKZTRiMnpDb2Q0MURiWl81RHJ3UWhyYVVMSnQtcFhaamhsSmt5ZFg5cnE4X0dBYnVsYzZrN2gwTGlLeWhTTmthUjJwQWZ4YW1UcEJGeg?oc=5",
+      "id": "977ffd56cfb3936d",
+      "published_at": "2026-12-04T00:37:03+00:00",
+      "title": "Researcher: Power and deterrence at heart of US-Iran confrontation - ANHA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlAxbXE3UWh0aTA0SHRxeTUyZ2s5ZUM3eDF3Q29tWWtpc0hXdHRkM2xTSWdOVEJfeV9CbmNBOW1oUUNmNDVJZUs3QkdrTnQ1MGtkQlZnbTdEQ0VkeTlHSWNrdG1ySEpSOG9VRHVMeDlrLS1kdkg1MklkZFVfQTV4RXZvWWVYVHZMSlUwSU9qMExTWjNw?oc=5",
+      "source_name": "ANHA",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "15c272f7a942e151",
+      "published_at": "2026-12-04T00:17:00+00:00",
+      "title": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
       "source_name": "CBS News",
+      "event_type": "other",
+      "actor": "iran",
+      "target": "usa",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "6aa62dda920ba2b2",
+      "published_at": "2026-12-04T00:17:00+00:00",
+      "title": "US Soldiers' Accounts Contradict Army's Finding That It Made 'Every Effort' to Deter Iranian Strike - U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTl1QXcyNFgzWWpyaEcyYy1FeDNIQVhRTkJJV2Jza2xTNXI5TTM2OEF1MThJMWdpdGIzR1paUGd5YWZ6RmRTT2VybUgyY3dYZU14d19keWIycnhXYTBiVktjV1dMV2MxLVViWVZid05EVWlvblFhNW42OG9Xa0M4NXhMUHB4SHJydXVKZHhPRVl4aTFRUEUtc0tBaWxzMU9zTkVmci1ueWQzOTI4SGxzU2NRYTBwZnZfSmlkcFRRdmdNeEpoOElINnJpZEJ4elV2dmJmMjI1QmVVcEtLQVFIR05ORTZZY2s?oc=5",
+      "source_name": "U.S. News & World Report",
       "event_type": "attack",
+      "actor": "iran",
+      "target": "usa",
+      "points": {
+        "usa": 0,
+        "iran": 3
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "37a94502c4c4b317",
+      "published_at": "2026-12-04T00:16:32+00:00",
+      "title": "US lawmakers see path to avert shutdown, curb Iran war - The Arab Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdVFWWEM0U3gwRmhuMklvdTVRUmphQ1QzM0wwOHczc0c3dXNZVDlDeXdHWFFJUFVNMjNoNmEtMlhpeWNxMXdRTlFEQkZ2MVVCWmVyY0g3cktwb3lnZUxPQk5nWXhhTXNTanZYdnh5TGtVOG9sRllzSHFaTlRNd3duanBB?oc=5",
+      "source_name": "The Arab Weekly",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "84be5f05d40d3180",
+      "published_at": "2026-12-03T23:16:05+00:00",
+      "title": "We Must Stop Funding Trump\u2019s War in Iran - Time Magazine",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbnB6U1VBc0RQUjA2ejAyRWxpQ2c2amJjeUFjSEZtRVB6Yy1QRnUyam9sZVRFY0R5MjlJVVBLa2RuQ0d4Y0l3RmNEVzJaUUN2clJwNkp1RzVBWkJJNWdpUU1YMkdHVkI5Nmhpdlo2Wk5SUVBMQ3FmYmVvaWM2dVhwM0dIdw?oc=5",
+      "source_name": "Time Magazine",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "b08ccbc8e006365b",
+      "published_at": "2026-12-03T23:07:31+00:00",
+      "title": "Stripped of citizenship: Bahrain\u2019s Shia community faces a crackdown after Iran war - The World from PRX",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlQ2Wm9FSE1jMEhkVE9GbkltWXVRdDBCc0pQSWpoeUpRbjB3czBycEFtd0ZFV2IzYzJHanBFR2RfUmluelBJaHNWSlBncktlNHB5TGROZ3k0bXk5Q1QydDVpTjJDQ0lIVVk4U3kyU3BWSC1lbFAtY2U5RWcwT1NBajdUbWdrd2ZQSGw2NGU1SVFUYVlwNzl1a0VOWV9wU2R2UlNTS0sxODB4U3U5eDFkM1hFTzZLMXdXal9pYw?oc=5",
+      "source_name": "The World from PRX",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "ac08ef1464735cb7",
+      "published_at": "2026-12-03T21:48:00+00:00",
+      "title": "Iran\u2019s Old Ally Is Being Pulled to War in Support of an American Partner - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2VRc0JINlpka19Ja2pNY2JEVllrVG5yY2puZEx1UjgzWTJCbzd2Q08xUTFEUzROdGhBRHBuRHNyN0J1SFVHak9XS2xuZXJCNko1bm1WRS1GeHdDeGNHTnJWdzd0bm55SnFnQWx5UnhGc3YxVWFMckxnVVRmRFhsblFvUGtKMHNGR01Zck9nMlBhX0MwdEJBVG5ZbjJIY0VZN0gwZm41ckg?oc=5",
+      "source_name": "Newsweek",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "6b65fe679818a4ea",
+      "published_at": "2026-12-03T21:29:00+00:00",
+      "title": "US lost much more in war on Iran than what Pentagon reports - Mehr News Agency",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2hEcVNiX19aS01NZFNlSld1SS1KMEU4NVMzUFZRcnZ4emJWbzhJNlU3SjNzX3A3dUFEWGZucllMVXV4MlZVRF95emxkZ2NkLTNvVlJwX0VYRVllNmF3ZVhkOWd3WmljX3VmSDJ4UV9oNU9JSURBVTg4WFJrbGJLZUM0LUY4RlJiUGdUWWE4cU15WmtyY2xj?oc=5",
+      "source_name": "Mehr News Agency",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "dd786a5bf66b9ca4",
+      "published_at": "2026-12-03T19:38:00+00:00",
+      "title": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower - The National",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
+      "source_name": "The National",
+      "event_type": "intercept",
       "actor": "unknown",
       "target": "unknown",
       "points": {
@@ -218,11 +279,56 @@
       "confidence": 0.65
     },
     {
-      "id": "7afbd3103d71d116",
-      "published_at": "2026-12-02T22:12:23+00:00",
-      "title": "Pakistani ambassador to VOA: Diplomacy key to ending Middle East conflict - VOA - Voice of America English News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxpNktKQ3duQldtRGpsaC1nQWZJaXNCaG1nM00xMHZJbXJnNmYtY0d1UE5FUVY4dWlBNUk3Q09FNmp3aU5VQk9ibU9mYkVKWHMxNXJnb3l6QmxxXzQ5LUFRY2VIMkVlME1RbTQ5NGpQM2RyaURTLVJuSFUtckhyS0JUbUJEZHdpdHB2eVI4QVV3b3J3Sml4OWVYQ19hWGVXX3NPTVBsYTV5eV9NU0hlUNIBswFBVV95cUxNcUpYdDhsY20yLVZFN3h6VkcwT3Nhd09aNHhMdXVNZFJBSFVhUDhjTGJKNVBzQzkxNk9adVhLc0RMeG1fQmJEaEdWdHM3d0NCYTY2RWdvMkV4cXFHTHgwc28zM0ZhbnJIbGczMUVHMk13Q1A3RExieVUzOWo1Y282cmJiZjFWX0ZCVEtIaHFiWmRDOHdBV0prQlNQTWxYX21FZnZEOXJyZnI2dGZENWFHNkstWQ?oc=5",
-      "source_name": "VOA - Voice of America English News",
+      "id": "71a815908218cc43",
+      "published_at": "2026-12-03T19:23:55+00:00",
+      "title": "When will the Iran war end? - Center for International Policy",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XTjRqOWNCcjZZWEVzWFpJaWZuQUFWV1U0UXE4UDlkNm9nNVlQeENlUkR5UlowOGlhTjBuVmRuR2I4anpZTVZ0TWlpc0l3SmJ0NHhHVFRSMlc0dVE5VTNqcFZFUTRLZXk1MXFvNjd5cTJwSEg0VUJNYy1RRVM?oc=5",
+      "source_name": "Center for International Policy",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "f271458536f8d94d",
+      "published_at": "2026-12-03T19:05:12+00:00",
+      "title": "Iran is testing the limits of Trump\u2019s blockade, but struggling to break through - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcGE1LXJsUUFmOTZ5amM2Z0RtM3VLTnZUdnN6ZUlxZTJkZXlnLV9CSVZzTU82VUFJQUZPeVRqcmsxU0g0cW9sTHhYYUxGRXN6REM4UC1SUTVhZ285c21oQloyVVBITkFLbml2RFphb2VZemxIQlAyMC1xbmZ3RWVfc3ZLX1dWZFpyRkJkTXZJZzV1Y3BaNWNkUWpCUlZjcXZoX1M0WFp0dW5kQVY3NjdVMjJB?oc=5",
+      "source_name": "The Washington Post",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "05e669363ea7e6f6",
+      "published_at": "2026-12-03T18:50:00+00:00",
+      "title": "Confidence In U.S. Military Declines Amid Iran Conflict - 1310 WIBA - Madison's News/Talk Station",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOG91WDBpWDgwbXh6WHZlNDYwekNuVGpibjVaNG5aN3F3ZUVOSkNCYXBPYTBYTDZiaG9jQVlMaDRCR091NzlQamJVVE9KdkJKaC0xX3JLZjJGY3kwOEFGdGc1NVoyNklxNjh3c3dDVFozdlhlM19ZMXJBWlFTT2RqQ1lWTW9jRDF4LWRCYnROQVZnNUdtUFBJMVpOTHRqdw?oc=5",
+      "source_name": "1310 WIBA - Madison's News/Talk Station",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "13b8e92bd2689c60",
+      "published_at": "2026-12-03T18:40:52+00:00",
+      "title": "Iran Has Shot Down Over $1 Billion Worth of US Drones Amid War, Report Finds - Truthout",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHNYQXgwUmJRekxWTDR2ZmI2Q01lWGI5ZGNzOVpmcy12Y05KQUlzNUR0aGJWckJzcHo3cGlIY1NHNERtckg3UDd6dlZsVk10X3NlRl9YVWdiMzdsbGV2ekRjUmxpSTV4akJjQ19YM0ctc3hsUUhGMU4wU1hOX2k3TXNZQ3liVWFqQTNCb3ZYdDBBY0dISDEyMFFYc2dteTdWSTJpdjRSNzQ?oc=5",
+      "source_name": "Truthout",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -233,11 +339,26 @@
       "confidence": 0.55
     },
     {
-      "id": "ade310f777a233eb",
-      "published_at": "2026-12-02T22:00:15+00:00",
-      "title": "Inside Iran\u2019s front line in the battle for the Strait of Hormuz - CNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKRHVvaDZtbFVEa0NaZFE0XzNpTGRJc3o0R1lIQU42ZnVvanhRa1g1WWRES2R5NGg2SDRQTzM1OU9TYU5IM0xHQVdmbTZFOFJwYWZOZUlVa2lnWUV6YmpFSXFLd3FGYXdLSlpteGhmNEdUQWVJV0x6XzgwVDU?oc=5",
-      "source_name": "CNN",
+      "id": "4ba453c6665def0a",
+      "published_at": "2026-12-03T18:14:33+00:00",
+      "title": "US suffers heavier losses in Iran war than Pentagon says: report - The New Arab",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFBpRmp3WXVxdEVWaTh5bkdqYUU1S2s1WDdWRDBhYnpBdkFvQWVCWnZscEpZSG1DYzFMdkdMbDdwaGdEQUFpZ0g0RnUxY1dkRzZKeWtYb2pDbUd2bHlKVEh4TXhPNEl3anFXUFZhZE5wbmlNZ3pFcWpIT1ZXYmg1RzJCM2tyLXN2Ri02WtIBkgFBVV95cUxOSXZHblJOVFlnTktvc2Q0Y292Njk4QXNmWGVoNnBCcUhmMzFGaGxjcVVCVV9feTR3MElxYWtEYkdkOEJrZTZ2dU5WQ0NvVDNQUkluMmVMMk0zLTVvbXYzLTJVc0kwTHpreVJNbVJ2SHlDZkNSR2xNNndRNkdtSVhhVXptOTk5WjZDd2FPN01QSWF4QQ?oc=5",
+      "source_name": "The New Arab",
+      "event_type": "material_loss",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "daafc5c97585e207",
+      "published_at": "2026-12-03T17:37:46+00:00",
+      "title": "Americans\u2019 Confidence in Military Slumps amid Iran War: Survey - Air & Space Forces Magazine",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbE45ejctVmZJWlIxRUhYc3ZBWTh2dno1YlN0VkRvTFNxRlNDcjh5azRCVGNGWXowb0o5b21JWWc2dEJTMUVmYXVEdFh6dEl3TmFJSmpDY3FabmR5bVVvWHpTS2cxMnhqSXVTMEk0enVEY1VtVy1xbGRJQWxqNnhFTVZvQQ?oc=5",
+      "source_name": "Air & Space Forces Magazine",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -245,11 +366,11 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.55
+      "confidence": 0.7
     },
     {
-      "id": "ab4673ae9564ae6f",
-      "published_at": "2026-12-02T21:42:18+00:00",
+      "id": "c99f815200cc5372",
+      "published_at": "2026-12-03T17:19:00+00:00",
       "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
       "source_name": "The New York Times",
@@ -263,56 +384,11 @@
       "confidence": 0.85
     },
     {
-      "id": "e700326ed26e186d",
-      "published_at": "2026-12-02T21:36:14+00:00",
-      "title": "Iranian strikes batter ships, U.S. drones in Hormuz - report (ITA:BATS) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzlqYldKQ05QWmhUdkQ5S0FSV3pSUjFYWDNTc1A5TkxldXpfWnFRNldwTF9Cb2tUZU12SGRIeTNSZ3k5OTNiVzBFdWJWQjhvcURhR0lkeEdlemdIZ1Y1VFdpS2FXa3FLYV9HNThzQ2Y5aTRpaXlDVVlHX3ZjNmk5UUdyamVPQ19NMlR3QzJzWUxwa3U3QkRHU0NB?oc=5",
-      "source_name": "Seeking Alpha",
-      "event_type": "attack",
-      "actor": "iran",
-      "target": "usa",
-      "points": {
-        "usa": 0,
-        "iran": 3
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "9196b5538f416509",
-      "published_at": "2026-12-02T21:16:31+00:00",
-      "title": "Trump Rules Out an Iran Deal: Can a War Legally End Without Peace? - Diplomacy and Law",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GeFZMZmlWTDhmdHBySkx1MzVvV0o2c0tvVWFPbHRwSGpjZ2FZRlg2RXBaZ29MSU1iMGg0X0tKMFUtU01VdDIwWG9FZXpUV2I0eENvdnl3cG1Oa00?oc=5",
-      "source_name": "Diplomacy and Law",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "b4758ad946e82a6f",
-      "published_at": "2026-12-02T20:59:00+00:00",
-      "title": "Iran\u2019s leaders vow to break US naval blockade as government braces for protests - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzZuaU9oR0s0bU5Gb2pSSEdPd1ZldV94U0FGZjdkM2Zydm9yRnJQbVhvaXgyWXhJUUlQYm14NWVNeFpYenRfTUcwRjJhUkhiQnZMdkVqRlVab0VNZnpWelJLNm1vNDZkc1BrV2Z4TnhYaG9aZXdvY2YyYVJrTVN1WHlReC1SdzVFTk53UVRXVFVKbmxEdnI4aTh3RlpBVnVORUYwNTE5WQ?oc=5",
-      "source_name": "The Guardian",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "557a4a33f50444ee",
-      "published_at": "2026-12-02T20:48:54+00:00",
-      "title": "Trump says U.S. doesn't need a deal with Iran to end the war - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZElPU0xZUzc3T2hTdlFaNWJla01GTS1GbmpsU2tCX2JHS3VidlhlWWdGejZiLXdZeDlWS19kTGhZZDhjUV9ha2FveVFtc2R2VUJrcEtaZjhKWGF6U04zLVdfa0UwRVVzNlNfdHFIdzRHemJtVm9wUFhDMk5DZUI2ME9WZmFqeVM4TVZPMQ?oc=5",
-      "source_name": "Yahoo",
+      "id": "2ed227d77ace27dd",
+      "published_at": "2026-12-03T16:47:00+00:00",
+      "title": "Confidence in US military slips amid Iran war: Survey - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEpmVW8zbktBWnlkdzlaelZQS1VWT0lxbWo3QjJUQXR1YUJBcVk5ajRkTGg1d3dTbEkyUTM4RC1jRTJQS2ZuWVYtaDM3Mjh5SmoxZWJGZF9RYTZsaTlZRlY3NW1tVWszSHhEN01YSzhpbl8zT0lTNlRRcXAyX1pYMNIBhgFBVV95cUxNcXdCSEhjQVhlY3VHbXNxZUdsMU9tWjI2N0dDbmlIVkZsSzhRWkxrUVpjTW9TTkxPUWoxeHlCRWJyc05jQk1yQTZNajYxOUhYMEZJNjc5OURDM3ZCU09HUmp2MC0xX0NOLWk2aVM4VS1HVzI1M1ZtdlpBQ0pKZGwxbjQ5WFBOQQ?oc=5",
+      "source_name": "The Hill",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -321,81 +397,6 @@
         "iran": 0
       },
       "confidence": 0.7
-    },
-    {
-      "id": "2723f0247b6fe04d",
-      "published_at": "2026-12-02T20:02:38+00:00",
-      "title": "US and Iran: A Dialogue of the Deaf - WhoWhatWhy",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGU1OWRFY3BxMjIyczJ3UUpLYm1fU29tdTVEekZnNUhWSDl0VXEwalR3eTREdXVJU1lOVzJuWWJHTTFieDdnSHNIVlZRenJDUXlSaHVMdXFMNFVLRGRtaXN3MWs3UFFKeVZ1TkJjbE4xbDBNc3RRSDk4ZUQtMUhaaUdqSQ?oc=5",
-      "source_name": "WhoWhatWhy",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "30fae5c5c75d0f60",
-      "published_at": "2026-12-02T18:50:44+00:00",
-      "title": "Rubio says \u2018no need\u2019 to strike Iran as regime admits it has no money - Colorado Politics",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVm9ORDBZYTI0SHVFV095RllwRjh2YU9BZ001cUNTdGRSX2NpWXQwOEVYNmJSYmJlcS1OdVhsT0JfMllVQVg1LUUwRjRpdnFLcjdhOWNmNWtYbGR5aWFaTmFMSUE2cEdWMjNLZ0JleW4tN1lQYnJkd1cwRkw1UERGQmlyQno2M1hxeGIyU0I3cnJYRVpNX3RoMGZiWGlQaFJGNDJaUFY4VFY5UGtQNGlLVw?oc=5",
-      "source_name": "Colorado Politics",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "ffc2c5e6104393e6",
-      "published_at": "2026-12-02T18:19:41+00:00",
-      "title": "The Iran War Is Weakening Trump\u2019s Top Allies - Foreign Policy",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3NrR2xoS0RDOXBTOWlFWER5c1R3dks3akZKMTBlMW5OdXJvVm9pWUtvRmZ6a0Y3bkNrU3U4c3Vka2pmUlFpRE1INkQ3RzViT1VqaFZDc0NrMko1blkwQkpFYlRUTG84THpNc0oyTGRWVFBSRU5UNXFoeFpyS3BUc0QxYzkzRTMyMUFHR05RT25kcExuYndZVjBB?oc=5",
-      "source_name": "Foreign Policy",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "53747a0622f38544",
-      "published_at": "2026-12-02T16:46:56+00:00",
-      "title": "US-Iranian Conflict Heats the Caspian - Center for European Policy Analysis (CEPA)",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiNzlpT2NxSC01R3V5TzFBMlFzbTNWNFFXR2swYWVRaWxJY2l6dGRYUUF0TktGQmtjMFM3V2loaWwwZ2owbmFnenN0MXdWLW9pTmhmVFI5OHMyYngtM1YyUTZCQTV1YlozVVJxSDc0UUk?oc=5",
-      "source_name": "Center for European Policy Analysis (CEPA)",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "7c7b4d37fc92c53a",
-      "published_at": "2026-12-02T15:13:59+00:00",
-      "title": "US-Iran War: Trump Rules Out Peace Deal, Raising Risks for Agriculture - AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM0wzRC05SGhETHVLdDFncEY0VnJWTFl5Rk9GeU1EQk9odnp1bngtVUdxRjJoeGNJV3R0YUpLQ0NNd3U1S3VhaWtjN0xwdHhTM3hJWENmWnJ2d3JtT2loNndwYTlpdkhtUjRQOE8xRkhaczhVWGRGbE5taFNTalhUdDFDOUJwMUhKSk9DVTZmbldRUjhnZGE2anlLanQtQ0MydFFvSkw0RQ?oc=5",
-      "source_name": "AgroLatam",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
     }
   ]
 }
