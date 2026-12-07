@@ -1,36 +1,31 @@
 {
-  "generated_at": "2026-12-06T17:57:41.911872+00:00",
+  "generated_at": "2026-12-07T00:20:06.764815+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 89,
+  "event_count_window": 88,
   "totals": {
-    "usa": 19,
-    "iran": 29,
-    "lead": -10,
+    "usa": 16,
+    "iran": 24,
+    "lead": -8,
     "lead_side": "Iran"
   },
   "momentum": {
-    "usa": 10,
-    "iran": 9,
-    "delta": 1
+    "usa": 7,
+    "iran": 4,
+    "delta": 3
   },
   "confidence": {
-    "score": 63.5,
+    "score": 63.6,
     "label": "Medium"
   },
   "event_types": {
-    "other": 50,
-    "attack": 29,
-    "material_loss": 5,
+    "attack": 30,
+    "material_loss": 6,
+    "other": 49,
     "intercept": 1,
-    "diplomatic": 4
+    "diplomatic": 2
   },
   "history": [
-    {
-      "date": "2026-11-23",
-      "usa": 0,
-      "iran": 0
-    },
     {
       "date": "2026-11-24",
       "usa": 0,
@@ -64,7 +59,7 @@
     {
       "date": "2026-11-30",
       "usa": 0,
-      "iran": 3
+      "iran": 0
     },
     {
       "date": "2026-12-01",
@@ -84,26 +79,226 @@
     {
       "date": "2026-12-04",
       "usa": 7,
-      "iran": 1
+      "iran": 0
     },
     {
       "date": "2026-12-05",
-      "usa": 3,
+      "usa": 0,
       "iran": 0
     },
     {
       "date": "2026-12-06",
       "usa": 0,
-      "iran": 2
+      "iran": 1
+    },
+    {
+      "date": "2026-12-07",
+      "usa": 0,
+      "iran": 0
     }
   ],
   "latest_events": [
     {
+      "id": "eb6f737027a20eea",
+      "published_at": "2026-12-06T23:45:44+00:00",
+      "title": "US strikes Iran-linked tanker in Gulf of Oman - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zMUR1dUhuRk5vdnZvMFdYeDhjMnFscEIzQUJlQ256aWJlNFlhemVoN01UbS1OMjYwSUFJMkFZTms2OTJmc2d1WXJVUllvOTI2UVRBMHNR?oc=5",
+      "source_name": "Fox News",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "72a846e11fde762b",
+      "published_at": "2026-12-06T23:37:30+00:00",
+      "title": "US says F-16 likely downed by \u2018incorrect targeting\u2019 near Iran - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTVNTVpHNnh2cHpBMDBZYWZ0S3gzSm5aN19UTlR5aF9JeUEzQjZ1RVVBSktlNllmbXh3M3d2V3lTYlAzaU9zOFNrWS1QVHRiWUt3bWxnRGFhM3IzREtBM21YbkhJcXFyTXRTYVBKZ2Q2M3FVQnlKWWF6cHpmb1JTOXRLWlJIR2t0eG5oUDRDTk0ydF8tbUgxcHQxNEtud3RPWFHSAacBQVVfeXFMTkVjbnB6NzhWOTlNWmlTVXVlU0J5bWdpTjEzRjc0alY4X19qQTlxZzdkdjRjdkY2eE5RdmJrQjAyNGt5WERRQnVpUlZxQW1PbFVVMmJMSmpIdXFRNDg1YmFNMHk1RHM1djBjUThEQ1JyRzlZSEVzN3NZblFkbkcwV2RrTTBPRWZyWGZTN1ZVRTBiLTFuRGJsN2lYaE9aRXNoaDJBQ0JLQlk?oc=5",
+      "source_name": "Al Jazeera",
+      "event_type": "material_loss",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "7c70ef5b5d13bdc1",
+      "published_at": "2026-12-06T23:35:53+00:00",
+      "title": "US F-16 jet downed near Iran was due to 'incorrect targeting' by another US aircraft, CENTCOM says - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFQ1aFQtNVdOWEd1U25YVlJpS0JrRGo4TEtsZzlURXUweDNUVjd0TDJVZl8xaGxDS1pqNzNHUVZBT0txOXRQTXEtRS01UzlDR1hrMVFIb00tRENoWm52Wnd1UV9QVVRoSzJkQm5yQlAyWjlhT2JxV0JjZDhlZVFOUmQ4elAycW90cDE5VGY0ZW9sbl9JZHdzRF82S1dfVEFFM3fSAaIBQVVfeXFMTUhqLTh4OFNQNjFzMWZuRUtBMU9CVGNEb1FzaDVtM2JrcFdEZkd4ZjFocU5MSjFTR09HZWl3QjJySmc3dDhnSTJ2X2tKUERNMmtRaThQalhuY0F6eHBsOGd2TGR5Q08zSnIxVkozdGlzcnJBNndaWl92YUZOSzdxVnZ1aThoeGRSX1dHVEZRb1JTTTllMzBsNzcxTndsVFVwU0lR?oc=5",
+      "source_name": "DW.com",
+      "event_type": "material_loss",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "86f0913c56cf2b85",
+      "published_at": "2026-12-06T23:17:39+00:00",
+      "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGV6UmV6WG1ZSTM0TER2VHRlSDU0NDk2eV9IRHgwZ3M2MzNreEdFanJiS1BiSnlpdmdYV3hjZ0VheUV0bWFUUV9wdlNlRHRpeE9BbUYwMUNSUVRxUjZjeW5jbmh4VjM1OGZyYkdaTVM2eUZDTUNOXzR5c3VTdDQtZlh1ZUJqUUY0QnVRTEV5WVBtOG9xN3dfQlctSHh4YUlGZVQ4akVrSC1QX09tYUJPRtIBtgFBVV95cUxOLWloMzRqN05jb2xHaU1Mb3A0VXZEaFY2cWNIUTNSV01rRm1IVVZEbWlkTUR4SktMY1NGUm0walZFZmJyV280bVdjdy1mNUNvelJJemowY1ZWN21fS0lSdnlBdkctTlBsZDU5QXYtQ2R3M0R3UTdZMkhYeGZZaVpjMGwzSm1fVzdwWlN2c1hJWl9qYVpGUVBOUW1GTlFvUlZCZno2Nnd1ak5LVzR6ZTdrRnJmMXhkdw?oc=5",
+      "source_name": "Fox News",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "06a6975db1ce5080",
+      "published_at": "2026-12-06T22:25:00+00:00",
+      "title": "U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFJvLXJWM1RmWUZrTm44NWRwUklULTlSc0stNlRabTFPRTEtUGNmdHctbGU0WkNGR0t5QURIMDlqNE9JV3JlR2FmbjBmbnI5Rl9JcW9McWZ3MGVjUjdzV2ZXaU45Z3JFSXhiTkJIM2FqN3RjckhJY3JHNjdUU3NVREF2bkJta1ZPcy1OOW53c25lY3ExaGxCdF8ySTBfWENlNE5OdDItTENFMWMwU2Y0cWg0bjVXTVdmR0dTa2xoTHk?oc=5",
+      "source_name": "WSJ",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "c1be2c520e794944",
+      "published_at": "2026-12-06T21:36:33+00:00",
+      "title": "Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42TGVWMjBzTThhT0FuMnVuOVB5R1p2NVAtUFF5a2FCbEk2YU82UWJJanpnOE9zSWJPeXVxVXF1SzJzSGpzbWE5UUptVmRaV0d5VERNN3A1SVhua1QzRUN0WWRNMDFSbk1qXzlVX1VRLWY?oc=5",
+      "source_name": "MS NOW",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "ffb88dae04da8d09",
+      "published_at": "2026-12-06T21:11:00+00:00",
+      "title": "Iran live updates: CENTCOM says it disabled commercial tanker 'trying to violate the naval blockade against Iran' - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNXYzVmtLMmhwNjljUmtMejBPOTRVVnJySmxHdXJHZnhINWxQcGZjcVlmWld5cG95LVNCdE1wYTlmalg4RG5xbXpPRElEcG43ekM1RWlLOVh6Y251ZU5sal9ucTRJYlRlNTNycHk2VjB2WllnZjZCeHVKZWR6dTd1YUY1MVNCZ0lVVWkxbmY5M3k3UWdmX25BV3pxTlRfZzhSemtVOTE0SWE5aHdrWF92cEoyOGxybEFXN1Q00gHAAUFVX3lxTE5STGJDRVp2RGRWcWcxSm9JczVqaEZISmUxOE1seXRIOFplTnFGNk5JQUZYU0N0NEtBUlV4X3NGdzMzX01JOTI1NmE2dmRTOURvZXJNaENuS01RYlNrNEpQTEhkNGthd3gtOU9idmtCNFBWaGhDUEQ5UFlHVGw0SDRRcGpvNTVIOWcwRHk3bTJJeURvckFhYnNTbUpmRm5QRXpQM2ZPMmdVck5WRE1MVHlPbDJneU04cFJ6TDN2T2VIaA?oc=5",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "17faf5ce9f7c464a",
+      "published_at": "2026-12-06T20:51:57+00:00",
+      "title": "Iran threatens Gulf states with attacks beyond US bases: Lawmaker - The New Region",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54QVNPelZObklBWktyTzd0Skd2U3VZXy12cTNRbUtWT1g5WHhpRFR4ZnVzWUZlOGJUakxsdkEtbFh5UWhEVGNLVE5HQQ?oc=5",
+      "source_name": "The New Region",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "5e8efba065bc3881",
+      "published_at": "2026-12-06T20:45:00+00:00",
+      "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanJTUHVsSXpBTHBRYXhab1g1T2tMTFZKTTMwX0U4MzFFNTNLQnRfaXJjd1RVMTJKY2hsdDVuSVBpRGZrM0NtYk1NdWR4QVV3NnJkNkRFMHd4b0JnY2NnVm1aUXJ2aGNIVE51S0QtTzE2d0tfdUdOejJFUXNyVGlFS2REdHB1WDNXdVItb0pyOA?oc=5",
+      "source_name": "CBS News",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "4efeeeb374d42179",
+      "published_at": "2026-12-06T20:27:41+00:00",
+      "title": "Military doctors\u2019 report reveals details on Iran war casualties - Task & Purpose",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xQlhSUzkwbW9FNzZGYUxOMmdvc1lONVpIX3JyYy1McWJRMjN4b3JZMUg5TnhxbnozdE5qNXNxc1AyV29MSW5TSjRBT0NkRF9fUTNwY0xzdW82NlBva3ZXMHZGWmtKajN5RF9tRzNEWWJqeWdkcHJIMg?oc=5",
+      "source_name": "Task & Purpose",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "af00b58960ef47a8",
+      "published_at": "2026-12-06T20:19:00+00:00",
+      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGJzaWFhaW9oOEhiOVFGZHFWQS1RZ0tIRVRldU5yMGxkLWdvakExb0VkLXBNZkNTU1dOajVWMFRHdGxqU2pyVUFpOHVHZWNGOFVrbWFQLU04UVFUZjRzWG9pUzZ0YlhlNFdBWHduSUthd0FJcFlJLUk0VzZGNEFUSUR3SFk5Uy1ESGl1TXk3WjY?oc=5",
+      "source_name": "The Guardian",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "441c42fc4f4cda62",
+      "published_at": "2026-12-06T20:17:00+00:00",
+      "title": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
+      "source_name": "CBS News",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.6
+    },
+    {
       "id": "b51d2fe5b6be3844",
-      "published_at": "2026-12-06T17:32:35+00:00",
+      "published_at": "2026-12-06T18:23:05+00:00",
       "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz - The National",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRklsTVpDNFNBWDZ3bDFqeVZBVXV2M1NkRi1vcWRKRUQ5VFlyOEgyekxyeWdWLTN3TDdmZDJ1ZktqZC1RYzQ1RDhqUUJzNHJNRGdXRXp5aWY5TWlFWDRSejJKQkhWUHVMb0xsc0NkYlNscUFxMkpVeTE1NlkxTTVrdzBMNzdjeW14dEk0UWIwMjg?oc=5",
       "source_name": "The National",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "1179ace4901c9453",
+      "published_at": "2026-12-06T18:04:29+00:00",
+      "title": "Hillary Clinton urges Gulf states to push US to end Iran war - The New Arab",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUhLWGZ6UHZ6T29yUGp4TEhxelRMMVU5dE1xaE9yUktaMTVnWUluaHdaVVk5WVN5M21CbkRhNk5vT2dWZW9GOWpxQzdJa3N3MGdmWi1OdHB4aUpqZDBGLUh3WC1EMkxuRzFUTE1GMFVZWVdJUkVnbXk3RGh5MVVISjdrdkZnWk5rdlRV0gGQAUFVX3lxTE01TVdZUkRqR04zakdzdE5iME9fZS1LN2FhNV9vdDZaXzV0V0hjbVpVdzRqbWwxZUxtZkZRTnEtTkRJTGpodVlMLWprZmJ4WU85LWJfLV85SE9GQ1hUTW9adnBsVDROcDlGaE8ydXBLWmMtTElROHZNWjZ5TDVScVMweWtvZlRsMzFGQnFVWWthVw?oc=5",
+      "source_name": "The New Arab",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -129,21 +324,6 @@
       "confidence": 0.55
     },
     {
-      "id": "78043dfcafe1ef57",
-      "published_at": "2026-12-06T17:09:07+00:00",
-      "title": "Turkish foreign minister warns of risk of renewed US-Iran war, wider regional escalation - Anadolu Ajans\u0131",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzU3YzctdjFIUDF3VmQ3RlRpX0ZiTmJhdEt4Qm5Hb1g3RlJmZU9neW05ejAtamlwMHYwVnJkcE9WUDNfTkxsX2VOMlFtR3N5Y2huM0trMjFCQlRoME5wTjB1V0NfWnQ5RXlsVjN3N2xQYlpJblpyS2hJdUVodTRSR29lNGtCalNIMkxWSnNXdlN6UFFqZFpzcEMydXAxR04yMDkxS1RUUGF1dENGQXJKdjl4MTNiNWZibjlONEE2SnZ2aFJNV2xz?oc=5",
-      "source_name": "Anadolu Ajans\u0131",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
       "id": "2cfb3dfc3cf8dcad",
       "published_at": "2026-12-06T16:37:17+00:00",
       "title": "Qatar\u2019s PM says partnership with US can\u2019t justify Iranian attacks - Al Jazeera",
@@ -159,26 +339,11 @@
       "confidence": 0.65
     },
     {
-      "id": "af00b58960ef47a8",
-      "published_at": "2026-12-06T16:21:00+00:00",
-      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGJzaWFhaW9oOEhiOVFGZHFWQS1RZ0tIRVRldU5yMGxkLWdvakExb0VkLXBNZkNTU1dOajVWMFRHdGxqU2pyVUFpOHVHZWNGOFVrbWFQLU04UVFUZjRzWG9pUzZ0YlhlNFdBWHduSUthd0FJcFlJLUk0VzZGNEFUSUR3SFk5Uy1ESGl1TXk3WjY?oc=5",
-      "source_name": "The Guardian",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "441c42fc4f4cda62",
-      "published_at": "2026-12-06T15:10:00+00:00",
-      "title": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
-      "source_name": "CBS News",
+      "id": "b02ee63f7b0f8577",
+      "published_at": "2026-12-06T13:46:30+00:00",
+      "title": "Tehran is still bustling, but the cost of war is everywhere - CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43RFlhUU43aVZWdjZid3hNVmVJSm9HUFNRbmJQeE9DUi1ZcUg4VklhMmFCWUV1cUE4NjZqMlpvWUtKYm1YUHh0UEN6cFh0M09WVnFkMEJvUkJJdHVjcUNzNGNKcUNCQUhGb3Q4Wmdfakdyc05OY0t6bzhYTQ?oc=5",
+      "source_name": "CNN",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -189,71 +354,11 @@
       "confidence": 0.6
     },
     {
-      "id": "e2e34043ecdb81ce",
-      "published_at": "2026-12-06T14:15:05+00:00",
-      "title": "Iran Update, December 5, 2026 - Critical Threats",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00N05EbmlraXROWFNuWlZFRWZ4XzN1UllrMlItemtqNy1KWnVYSHY4dWNyM1ZDbHpLdTM5X0pXcTdIRzZlVlZSN0UwRUhJMXdiV3ZvVklySldDZ2cxcUJxSk5OaHc2Z0ZobHB5dWxjM2Z2emFvN0Iw?oc=5",
-      "source_name": "Critical Threats",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "565a06d6ab135319",
-      "published_at": "2026-12-06T14:03:00+00:00",
-      "title": "Upcoming R4+E4 summit to focus on regional conflicts, particularly US-Iran war: Top German diplomat - Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVJyaUVBLUswMVBVdjNFcmZkVzMtZ1hRdndMLWNaVmtJZFNra3JPNnd4N2VFN08zQzc0LWJQVmJfejJIc3Q0aHpZV0RlVHA0N3FaTjVDNHJSRzU0aEtDSU5DZHVYblJLNkJvNTdXcnB2TnNwUTgxS3BPUFNQWE5lUEtsODVzOGRrMDd5cDZjRUk2dDd3UEhHWlNuNE1wdEhNT041d0otRXNKbWJTLUJrWEpZUS1XeE80UExybDJfbjZYNXpmb0F2c1d5YTVnS0JwamtON1QzMNIB3AFBVV95cUxQY0NfYTUteDAwNVNOLXZKMDlyS1lIWmg5c2psX1RLUEpwbllScFBfd1c2b0I5V2d3MTFyTW1wbHF4am8yTFVYdkxmQWFkUmJpSi1hM1ZXaS1wbFZlbE5uVEVNMk5ta1gyQUt3Sm0tWUxNOHU0clpFcDhGclJqdUJPclc3LUpPOHFoWE5tbTZOVzlyT0c2YzZwdXR1c25jT0c4YXY5MGRhMUpONktmdWxBWHR4ZEhzbXM0ZENIQmhRRnUwbnctb3V4aU9hMzVmZDZTLUdITTlXT3JsVFMx?oc=5",
-      "source_name": "Middle East Monitor",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "88a30cb40048e4bd",
-      "published_at": "2026-12-06T13:51:57+00:00",
-      "title": "Live - Pezeshkian labels January protests a plot to topple system as IRGC widens threats - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E?oc=5",
-      "source_name": "Iran International",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
       "id": "36b5a727c674a6af",
       "published_at": "2026-12-06T13:45:17+00:00",
       "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire? - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYktJWFJ3aHN4OFU4OTJLT0tHT0U2dTFYWUNEcE5uWW5lV01nTUxjanNNR1BMYjg4NWNPYkpRUjdTcVRKb0xPdGxoYkJPZThlQXFOZGRLUE04enlEZG5aSUZfck5uUnBXQVc0SHdvUlhtWUtJR1RxMVFHdTE5TExKX1QzaHFRb3BKOXgySDlyY2F0U2NRM0NuRTF6cWZHYTg0bmdfd1Iya9IBrAFBVV95cUxQN3VGejRhOHc4a0tPRF9wRDE3cEstRk9JYklYYlpwTXJYenNyQnFFVUNrQkFObUZXTkVvMWl2S3Y1WDFBQVgyVkN4ZklpNHRjZTFSTFBnX0NrSFNnUVM0U2pxS1Y5LXZJeU1PTi1jbkJDUWNpWjRfYkNhZm00NjFSQzNtcmJDT0NBNXFhSkJ4S3NyTE9mdUhaSmJmZ3NOcFliUGwzQXVCSGd4WG5w?oc=5",
       "source_name": "Al Jazeera",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "9ef132c1b9ee681a",
-      "published_at": "2026-12-06T12:32:04+00:00",
-      "title": "Iran Escalates Hostilities and Its Rhetoric - Middle East Forum",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXhKbzlfOEU3ZWtncTFJODByU2hjN2xQQVFKNzdmRjNzZG9Ya2xxNEFOTlN2RHdmVGxWRGJsOE5tbGMyU2hEMlBrbjJxY0dXUncyazE2MnlGR3dEWndrdS1SZWtMdjdkYXFWSkNoQWVzTU9sVVRUYlB0ZnRESy1JYkVZek1leFk?oc=5",
-      "source_name": "Middle East Forum",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -284,111 +389,6 @@
       "title": "US Senate Democrats Push to Curb Iran War Funding Ahead of Dec. 11 Shutdown Deadline - Kyiv Post",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02RFBjY21TS0N2Rm01R2FDQkNUUUZLSlJxQWMxOXhlandwejI4ajFNc3dqNHRiUGJpclp6U2stR2VRVkg3SnR2eF9XQQ?oc=5",
       "source_name": "Kyiv Post",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "e3bbb80168b4d9c2",
-      "published_at": "2026-12-06T12:06:55+00:00",
-      "title": "Doha Forum lays bare uncertainty over how to end US-Iran war - The Arab Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkhoTDZZZGRuc0p6RmRhS1VtZDYybjROZjRzWWEzQjVFUVRQc2RGV2hyOWJBUlZjYXFTV2s4a1FMTmFvUHBOTmpoZWRJckpwdGlkbjRWUnlUbDZnUU1XV3d5Vm1zVjBfcWp4RW5VYVVKb1VJQ1dxdGcxZTR6X3FzOHZ3dFhSMEFERUZF?oc=5",
-      "source_name": "The Arab Weekly",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "46d4503c4039b719",
-      "published_at": "2026-12-06T11:23:00+00:00",
-      "title": "US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel integration debate - Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZUgzN21wTlVGTDh5amlsN0FONnNsYWE3YlJuaFNZa3Bkb2g4cW9RTVRVY2o1bEJDY2N0QWR5c3l1cDJ5bm4zS09MalM4QWRkc1FXU21CM2ExbDBGV3h6OU9ZTmdLQjJmYUV2blphM1dtV1djM19jMjVURXF3RFJNQ3l6blpEeVdqbHFSQXNEUFRjbFltTUc5al8zNW1EMXRCRVN2UmpCUVpFOTJUSFU1dmVabm52bzBjVmFDdDN2aWVhOENJa2hJc0pYMnB3LWphbWVISTkxX3FJOVpHNnk4cllR0gHnAUFVX3lxTE1kS1phYl9FMUI4cE1la2pBaUw1Qnp2X2N0TVZ5STdveDdfeUN1TzdLV1doMHVub0tPT05FZWVBTlRwMjRkOGFSb25odjdleVNsdW13V1d0Q1E3dVpTV25kQzE3Ym1ScDhtaTFiX245aE9nNXdSY0Iwc0swYUowMV9QaTJBOE9UNEZFZTZEU0d0Z3JZWUI3UndwTWpCVi0zSENmcGRWZkV0d0xSZmFGRDNpQl9SNU1BcjdVdlZpRW1IaGFkcUJEalNFcFhveFJ5REVRZVB2UDNFcHdvdE9fTzdnNUtHZVNiUQ?oc=5",
-      "source_name": "Middle East Monitor",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "be21707f732bee68",
-      "published_at": "2026-12-06T11:00:15+00:00",
-      "title": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
-      "source_name": "CNN",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "fd772b57988cedc8",
-      "published_at": "2026-12-06T10:49:37+00:00",
-      "title": "Iran says it seized US sea drone that rescued downed F-16 pilot - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1o5M2JSSjF2Z1pIV1hBTHh5YktfcGo0aTJuU2JCUnJ3ZlpUYXg1SnF2ZE03bEpQdHcwX0VmYlNORHFUVkFNOW1MQzYwMV9SOGRweVVFdzI1Vk1oWUlHVno2R0hCaHYtd0duMnVDWE4tTUZkcXNSQTcyc2Y2MUdXemNLWDI0UlhuVmxQaGk3d1dDdG5pT1h0Mm95Z3llNUU2bVJlQWdpeTZvMVlvU2RjVFk0WkXSAboBQVVfeXFMTUpMLUNNczV6SzRETWtqeGhqMlZVX0pRLUZFM25PSHR1eDJwTHc2SmttTUxHWFVLTXlfS0czNEZuem96SHhIMmh3T1NSTHcxVTZYYzN5b2VSSlhZXzFIaEI5ZGtWaDktaVhEUFJ4OWZzTnNnSzRQM3V4YjdMRUg4LW5WUV9kS2RkcEN5WlB3NzZ3MlI2emJMblhZT0pJYWNCMjltX01vVkZUX25rM2E5TXlURVJyZ29GVEFn?oc=5",
-      "source_name": "Al Jazeera",
-      "event_type": "material_loss",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "bb3fca2e766f8089",
-      "published_at": "2026-12-06T09:21:29+00:00",
-      "title": "Iran says war with US remains volatile as leaders attend Doha Forum - France 24",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUw5U1l3ajI3ZXdTVmg0MG5wMGM0VGdPRjVWQ1QtOFBiWFJ4RzdyNzBuVFBYSlR3MVI0dmItbE1adzZZc0JXdEdINUdSanJ2N0F2UTdlc3BfdE5UNzNjVVNvM1hmRFIwaUpYOEN1Y1l4dXY1OG90SEVtTmpCMWdncWJUOUEtdHpqOXRKdzFtSVlKclVLeE55RVNLdw?oc=5",
-      "source_name": "France 24",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "597890488822cd1a",
-      "published_at": "2026-12-06T09:03:00+00:00",
-      "title": "Intercepted conversations show Iran\u2019s reaction to US F-16 crash near Strait of Hormuz - The Week",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN3VmUk96WGNtbmkyV3cwam1FVUlSS3Y1czlLTGh1SDVMa0U0OVFOdzlLTjVPVkJXNFpac3A2M0xMcXZXMlRzWTZIWmxBeGs2WXNTUnZVTFFrRF9ROF9GM0dhWi1xam9PdFJVVkx1a1ZXZXZldmIxZTY3cFhyb3ozTjJabkxES2phRlI2WTJqVzl6YWhYZ3ZYQW5Id3pROTBmQTFFalhRUFZYbGZ5S25KMFo2MVB0b3lIMGlVRGR0VG5mbVdUdFFLWjQ2WDFiY1pISWFTWXRMRdIB3AFBVV95cUxOSlY2NkxadUc3Tl9EbTdCeFFjUC04MndYNXoxOGxyTFczZkhpU2pCQTVMWHpZa0JlUW9qUkxLaVJxMk1FTWlsdnJnWXJwRVBiSlRjUHBiM1pqMkcwaUZ1bWtHaVhtZllkLURhRjg5YmJpUlREOUZoM0lqb3VlZVUweW9GamJoOW9zeUNaeXEtc282RGhlMWp0WEpvck92SFJJRWluSDQ0cjVHX3l3TFloZEx5cGxzQmFxVjlvMEZoZ2FPRS1JZW9MRTBqOWxfaWlzeTByak1fZTk1TnQy?oc=5",
-      "source_name": "The Week",
-      "event_type": "intercept",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "76c96b8608e08fe8",
-      "published_at": "2026-12-06T07:34:00+00:00",
-      "title": "Middle East conflict: Iran seeks end to hostilities in Lebanon as part of interim deal with US - VOV World",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV05ZNXc5MUxyNk5telFvOWlzdGxma2l2TVY0b2dITEFDQkV6VGRNTk1Lb25wU3h6YllXYUFOYlJyenBzS3E2Q0FCVzhtbWhkcnBkN0tBdGRDTU44Z0lzSlV0dXRfQ1QwMzNFMnhXck40WVowYTZEeUlxa1Y1c2JQZTBxMjR6SE9uV3d1M2otWHdMTkdNRnFJdFo3SzBMSzNDYlBjUHMxWUN6QVBaR1ZWY1Y1WFozR0F2N1dsN0lESlpwaVdoYS00Y2h0Yw?oc=5",
-      "source_name": "VOV World",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
