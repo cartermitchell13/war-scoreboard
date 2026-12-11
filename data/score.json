@@ -1,34 +1,29 @@
 {
-  "generated_at": "2026-12-10T09:47:09.540974+00:00",
+  "generated_at": "2026-12-11T05:56:59.007207+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 88,
+  "event_count_window": 85,
   "totals": {
-    "usa": 18,
-    "iran": 18,
-    "lead": 0,
-    "lead_side": "Tied"
+    "usa": 7,
+    "iran": 16,
+    "lead": -9,
+    "lead_side": "Iran"
   },
   "momentum": {
-    "usa": 9,
-    "iran": 6,
-    "delta": 3
+    "usa": 1,
+    "iran": 7,
+    "delta": -6
   },
   "confidence": {
-    "score": 64.1,
+    "score": 62.5,
     "label": "Medium"
   },
   "event_types": {
-    "attack": 33,
-    "other": 49,
-    "diplomatic": 6
+    "other": 50,
+    "attack": 27,
+    "diplomatic": 8
   },
   "history": [
-    {
-      "date": "2026-11-27",
-      "usa": 3,
-      "iran": 0
-    },
     {
       "date": "2026-11-28",
       "usa": 0,
@@ -76,181 +71,36 @@
     },
     {
       "date": "2026-12-07",
-      "usa": 6,
+      "usa": 0,
       "iran": 0
     },
     {
       "date": "2026-12-08",
-      "usa": 1,
+      "usa": 0,
       "iran": 1
     },
     {
       "date": "2026-12-09",
-      "usa": 2,
-      "iran": 5
+      "usa": 1,
+      "iran": 0
     },
     {
       "date": "2026-12-10",
       "usa": 0,
-      "iran": 0
+      "iran": 5
+    },
+    {
+      "date": "2026-12-11",
+      "usa": 0,
+      "iran": 1
     }
   ],
   "latest_events": [
     {
-      "id": "8a37ed7f9b4be23c",
-      "published_at": "2026-12-10T09:44:14+00:00",
-      "title": "Middle East latest: Saudi Arabia releases images of damaged Kingdom Tower after Houthi strikes - The National",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlRQRk1fSi11LWMwdzZpZ2p3SXlHYnJla3ZjMkM5cC13TXJwdmdaSnNlU2dGZWoxYkJzU1oySlVMcUo0VldZTU15U21mOEV0czUwZWtmZ0ZyLUtITTN4SUdiOEl4MnFpa2Y2WlhqbTExTklrUDBnb1VZSUdaVnk1ZDhraGhpbTlmbnRlMS1UMGN0VlFTWnpablZzenJuRTBHTDNmcDhHcVNycUxwX3BIUm9VaEpJYlVMNG5yWg?oc=5",
-      "source_name": "The National",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "c560c556475455df",
-      "published_at": "2026-12-10T09:16:25+00:00",
-      "title": "Iran war live: Trump says US is \u2018winning\u2019, cannot \u2018quit\u2019 war with Iran - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
-      "source_name": "Al Jazeera",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "ecfdeb5e46513743",
-      "published_at": "2026-12-10T09:05:05+00:00",
-      "title": "Secret US memo exposed early concerns over Iran war\u2019s endgame - The Arab Weekly",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSHczR0MxOGZzTWRZSkRFNXcycDZ6OC1uOWRNNmdrdi1hNGJSVVgzVXVnZXdmUU9od0V6V2lqc3E3dlhSMF91a2I0UWMtajktMGh3X3dJOGkzenJaQkRyMHNJZzZrSUVOcldUUlJDZEZoY1pSSFF5cE5hMGxIeEtrVnB2MW9sNURUcWd5Y2RhWQ?oc=5",
-      "source_name": "The Arab Weekly",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "aff7ef56e5927061",
-      "published_at": "2026-12-10T09:04:00+00:00",
-      "title": "Top US commander warned Trump Iran war lacked sufficient planning - The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTlB5NS1sYnRGN2N3MklGSHEwQ1hZZm01T0dfclJfdTB2a3pVM0VpZDRTLVVENzJYRi1jN21adHg4elV0QWQ5Q25mMmo0S0wtS2xHZUhwYmYwRVZvMTNuX01aWldCWXlfSFFlSHRQdjlpb0pjVy1xX3pfZDgycVFYQy1zVEFZSTd2UjZaTDhTbVV2a3lmMmZrY2h0ak9JU0I3Y19yVU1NeUFjSS1Mb0dz?oc=5",
-      "source_name": "The Telegraph",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "1c0d3b372eb0dd15",
-      "published_at": "2026-12-10T06:21:59+00:00",
-      "title": "Top US commander warned Trump aides of 'Israeli-touted' Iran war plan - Israel Hayom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMZmlNeFQ0RUhOTW9oeXo2dTlIZm5lb1JYLVRkS1cxZUhESTJYakZjd2xKX3hUSXBZZzBMQU9PMzB2ZWtLb2pqdnEtMUVQR0cyS3JRMHM4MmVHUWx2SE5IcHE3cmViWmJCalFCMTdiejEyWXZYcFdTZF9xVElSUQ?oc=5",
-      "source_name": "Israel Hayom",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "bf7cc172e09130b6",
-      "published_at": "2026-12-10T05:07:22+00:00",
-      "title": "\u2018Half country\u2019: Iran-Azerbaijan ties sour following Aliyev\u2019s US visit - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFlHcktwenZ3VjVidnY0TmJuc0FidW1jOWNrSm5RX0RMNVJlTzdpY2tCUmw5OGozaWY1dE0zVlVHbU1hb3dfdm5scDFYcUV0dTkyYXBkYXhMbzlHMF82MERTUEVmemZpUjBYRmlmZ2Vrai1TSjhWNFlUcnFBRHBHRFViOWtwcUwxSFl6NHc0ZThYcjJoLUloaWswOF9oMmp1VGhac1JaTWhkb25hUVM3NkdLUC1uQmfSAbwBQVVfeXFMUHpjV1czSkU4djFDRXIydGdydl9oMEZjS2w0WFhkVzZxTXN2em15OHZvdlkyR3Q5Sm02SFI2b1RTX2hObl81a2IwTzFlYUxzaWhmMmo0MXZRcS1zV0ZOdkNBV0pfV0U4MHFITmpuQVJOX0RqbGpSVTItQ0ZaYlQwdXpoWHI5WHIza2loUVhBUnpJWkVlNGxhSlBaZHZiRngtRWNrZWFPc1dKbDZqOVlVTDlKbXBuS3NIQTJUbFQ?oc=5",
-      "source_name": "Al Jazeera",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "7cfbdebdea8e20d6",
-      "published_at": "2026-12-10T05:01:10+00:00",
-      "title": "The U.S.\u2019s Economic War Is Driving a Medical Care Crisis in Iran - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
-      "source_name": "The New York Times",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.7
-    },
-    {
-      "id": "8542bae5d862c146",
-      "published_at": "2026-12-10T04:31:00+00:00",
-      "title": "Trump Hints At Possible Iran Strike At White House Hanukkah Reception - i24NEWS",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHlkeVdlclc1S1B3MUlrM0JYd0xhTk1TclZoTHc1QkxFYlpfcVpYaGk0VlpSVFBubnh0ZUhfSFl0YkZmSTBaeTNDTmZVSWpqRlhvSUhkQUM0TG1lcHJCOGJBQWdqelJ0T1NTWmhkbzBYZ2RNTDBjQldzTHd6U25rcVBWNFJEaTJYdUpzdHU4ZUx2aDJ0Rm85R2dIZWFGSU9ReDhQaHBHYTY5OHY1ZG9aRkJXNW9iZUc5Y3NKREFPY3lWNThFUWxV?oc=5",
-      "source_name": "i24NEWS",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "ffb088659deb7e0c",
-      "published_at": "2026-12-10T03:50:00+00:00",
-      "title": "Trump rejects calls to take troops out of Iran conflict - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHk3bVh0U1k4dVNqa2U4X20tTS1WTElVZXgybHJweVRHM2huX3VndFdhMkstVVhrbGdGMkJ6bHR0SEM3aXk2UFNjM0V1d2FDMmx0RVVhLThZYVdXVHkySTU3YS14a1hZbElwSFQwa095NWo1enhOb1F1U21SWWFiclhmY0d5Uk9MbGhFQzVFRXBTQdIBlwFBVV95cUxOZDQzckducmVJTjVUY3VFRWIzbjNQdFpWRWZOS0EtTElqWloyMFA2X1hjMGVsYnJocHVwTUoybFpyakxrNEpyRmlKVkJIZDNKZm80NkttUDJrYlN4eHZNazM5ZFRFVTl3OG5CUzhNUHB1cUxMblJfU1dlWmF6akhNZFktV3c1cERjZnhvZFE5eG9ualNXVU40?oc=5",
-      "source_name": "The Hill",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "624e2d6db6d52fd3",
-      "published_at": "2026-12-10T03:24:24+00:00",
-      "title": "US Democrats divided over push to cut Iran war funding as shutdown looms - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BajVUdXhoLUZNRnB1NUFVZnNFc0RhWjRSSG01bXhITkx1dUhtc3BpWlhKNjItcWU4b25nZTR4M3czSlZGR2lNaHAwOXdfX19jclE?oc=5",
-      "source_name": "Iran International",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "54573d29480f2290",
-      "published_at": "2026-12-10T03:21:00+00:00",
-      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA?oc=5",
+      "id": "66bf7f9d2746a5d4",
+      "published_at": "2026-12-11T04:22:00+00:00",
+      "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
       "source_name": "CNBC",
       "event_type": "other",
       "actor": "unknown",
@@ -262,11 +112,11 @@
       "confidence": 0.7
     },
     {
-      "id": "686c04864b92325a",
-      "published_at": "2026-12-10T02:51:23+00:00",
-      "title": "Israel predicted Iran\u2019s regime would fall, CENTCOM chief warned of a more extreme regime - Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZnVuSGFGdkp5eG1CcFhqVDUyTC1JTkFkMGd2OEVQcENqSXFPYzd1b1NZYTFSWEZYR0lIVGhoR05Mb09qVXFUa3p1VDlpLV9qM1VhdjhrYw?oc=5",
-      "source_name": "Ynetnews",
+      "id": "2d4362a1e5ff2a52",
+      "published_at": "2026-12-11T04:18:45+00:00",
+      "title": "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAboBQVVfeXFMTUdqSWZWenh0WnAtVktwa3I0RWhWLVJOd3VuOHJpUXlIZDVXdWl1ZThIaVJucE0zdWZwbnZfQUl2OVZhNUNmb1ptUjhEZEdWdDBxa3M5YjFnemp0UEQ4Ni1KN2Q1amRnRXNjaTUybV92Y2VJTHU0cFBmVE9WRDV0SWpUZlZFdEdVQzMtc0U0dzctOGViQjdXSmdMLVVKRlBwQkUzbUZoSXdYUlRlUEZtdXJJUTFOX3l0clhR?oc=5",
+      "source_name": "Al Jazeera",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -277,55 +127,10 @@
       "confidence": 0.55
     },
     {
-      "id": "b00e9ca73e8821dc",
-      "published_at": "2026-12-10T02:19:37+00:00",
-      "title": "CENTCOM chief warned of inadequate planning before Iran war - NYT - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aMlZEYW5nX3VKNF9aTmJlclg2UXh6VnptRktUU3JtTVFZakRTMkZvdW90cWtEb2Y3OEIzRzlSWFctd3BRNW9xbTdRX2NyMk9RNEE?oc=5",
-      "source_name": "Iran International",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "c0ff304fc6341397",
-      "published_at": "2026-12-10T01:07:00+00:00",
-      "title": "Trump says US 'in the process' of winning Iran war - Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMVhNVUM3Y09mWldtelJsWUx4dlp2b1B2d0ZvRWdTRlBmRXEzMXdnOEF1SEc3dkNFZTRnUjVvd2lKWVFUUlR3d2VMVFd0TVNkdnVBeTVKaEpUaWc4OFZFLW9lTmc0NURHNzdYTWJmWWt5TUxHN1FFYkZRVWs4VURyVXlxY3F0dHdkbTVRNGlyM2Y1anpyRm1Ra2s3QQ?oc=5",
-      "source_name": "Breakingthenews.net",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "c7b9f7d7051ea096",
-      "published_at": "2026-12-10T00:56:03+00:00",
-      "title": "Iran Update, December 9, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazhQTFJwdEx5NGtORjJaWUtqdVM2eUFWOEZkdEI4My02V2hjekxPSi11Q3FOSThSVnRHR0hPZktGeEp2ZGdPaUhrLWE3QXVzRnFBYWxOZkNIcWluWEszbTZiWnc2RmIxdnhwN3RyYjJCcmZlYzk4bnk1cUVzVm1qTno5cjI?oc=5",
-      "source_name": "Institute for the Study of War",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "dab8b856e13aef77",
-      "published_at": "2026-12-10T00:55:32+00:00",
-      "title": "US Democrats vowed to end the Iran war. Is now their time? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1ZaakVnWGZ1TEdIbjZTaGx1d08yaUo3WDg2WUhhbThnUVNXNG9yOHRwLWx4RjFneHRIY0VMSHIzT1VmV3pEMmFtRXFPUnU3VHN3STFWWk11SlBQSGlrSkRqbGgzc25ybXNROFV0RkJpVGhJY3NCSldZM1lITEE5X0hod2lxZlZqUXRNellzWVdDX2l2TU9oOUZNc3NXM0s2NWUyRG91bFc?oc=5",
+      "id": "a307de0b1dded2a7",
+      "published_at": "2026-12-11T04:07:15+00:00",
+      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
       "source_name": "Reuters",
       "event_type": "other",
       "actor": "unknown",
@@ -337,11 +142,26 @@
       "confidence": 0.55
     },
     {
-      "id": "f609a65543e68768",
-      "published_at": "2026-12-09T23:52:00+00:00",
-      "title": "US Democrats Vowed to End the Iran War. Is Now Their Time? - U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd25YQTZ4VEVXakQ4TEN6MVFQY04wMXBTOVBDRzhnVzF0WFRVTEw1ZmVLUHdtbGVsQXU5SGtkb01nUk9GZTZKd0NUalZCMHhlQzR3dWswbHBhWFZ2MW1PTGVKalpGZ2pBVUlsc1lWTk5hUEVoTVpVcTdIOF9YN1FpOXFZdWtvLVVNTk9PMWVXNUdIZW1TVjJheTk4cktwR1U4U0l4NGd2WkQ0UDVHbWFr?oc=5",
-      "source_name": "U.S. News & World Report",
+      "id": "c41c9ef397c9aa05",
+      "published_at": "2026-12-11T02:50:20+00:00",
+      "title": "Iran's Army spokesman says possibility of new US attack cannot be ruled out - chinadailyhk",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RNTAwb2pZdHozMzRJZHgtY2ItZ2tZNVk1b0h2aERXTlVxMThieFlxNXFQSmhrODBCd3BlLXJYVGViRGFXQ2xUYm10b19ORUxwVy04b1VwWjI?oc=5",
+      "source_name": "chinadailyhk",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "15d1af0a06e24cab",
+      "published_at": "2026-12-11T02:10:00+00:00",
+      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HdlhJREVzSDJOcXVVaUtjSTlQUzRXZmF5aHFkTUdQTVZxNU16NzY3eGFNR01UdGNBLV91UGU1RUhWM2NkLVpjLUUwZGt6bEtrU2lXM2dUMnI5WHFaU2p2dkd5WTRpT3hiMHYtb1FKREN2OWl0c3dFTF9CUG0?oc=5",
+      "source_name": "Yahoo! Finance Canada",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -349,13 +169,13 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.7
+      "confidence": 0.55
     },
     {
-      "id": "73107d5f18233bc2",
-      "published_at": "2026-12-09T23:04:01+00:00",
-      "title": "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
+      "id": "14ef555aaeb6bf69",
+      "published_at": "2026-12-11T01:00:07+00:00",
+      "title": "Head of Nuclear Watchdog Calls War With Iran a \u2018Waste of Time\u2019 - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXBnRGNvOC1oRERGNGR4VXplbEFDbGtULVpnSjZmbHUxc2paa21iU1k1cWhfTGU1eDRmbU1Zc3JMVllobUhiT19zNzhLSlpZVG1DQlozZzQ1YzhUSUc1QkZhQVRWT1NrUUZTcl9SYkNsajNfZG5CTnJTYmI2cXFSczFkOVpOT1hmSzl4MDk5dUZNVVRo?oc=5",
       "source_name": "The New York Times",
       "event_type": "other",
       "actor": "unknown",
@@ -364,29 +184,14 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.6
+      "confidence": 0.55
     },
     {
-      "id": "da6c37bbf1e36d06",
-      "published_at": "2026-12-09T22:39:16+00:00",
-      "title": "Trump teases US attack on Iran's Pickaxe Mountain nuclear site at White House Hanukkah party - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTGg3SFNqSnhjdHVFU0JKUS1wejd4eUc4RklyaVJJNVl4djlnMWhDUFhvbUdEbktlWGxhWndHd3J3TXZCNzZnSlR4M1hMN1ZacF9GdDJwcHI5TVNyOF9iRm91a2t2d0oxcDBwV010Uk1hXzJ4Q1NzWm9QN1E5Z2pBZl82LW9vc1FGUWZOUy01WFNQY0NJeEtpWE1lUHB3V3FrQzdHTkFIOFQwQnpEdWpUZVhLaFo0WVU5aTRSNmkxVmNsZ0VmTUdaT3JqSjBUYXpSTnZJ?oc=5",
+      "id": "378344b599189932",
+      "published_at": "2026-12-11T00:31:57+00:00",
+      "title": "US House demands end to Iran war in fresh, symbolic rebuke to Trump - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2JocW85cm1mZGtOWTEtYVMxZ3FpbWppLTRQNXlSakhwTWlyaUZaQVhYZlVPc19tbHV0RlNkYk1xd3BjdGVYaXhfcTh5ZHBzZTk1OUZ0QTIxZWloY1F0aWtFQU0wLUI2b1ItQnpFRXc0dzRUdnhDaERCZUdVcWlTWml4OWpsZGNKblZNSWRSMUpEWlRkcGlnSTcwbjRndVphNVVMcE5nLUVWT0pSTl9MY3RB?oc=5",
       "source_name": "The Times of Israel",
-      "event_type": "attack",
-      "actor": "iran",
-      "target": "usa",
-      "points": {
-        "usa": 0,
-        "iran": 3
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "555d312f0ab8c397",
-      "published_at": "2026-12-09T22:14:00+00:00",
-      "title": "Three Good Reasons Why the War in Iran Might End Soon - Slate",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGRFNW9pbnFoUG9fRWk0MDltTkxGc1NleHd0eFF2cjhpT0tDRDJjaXNHaEFkSXJFbFUxOS1vN3pZN2xQZmVGcUdpU0xnckhoMGYtMF9vNnVzbEk0WXBrOTAwN3RsTGQ0c0lTem02bjZsQUtQbk1mQzhXVHBRdUMtbkt1N3VGWmlpM1FQaVBVVDU4QQ?oc=5",
-      "source_name": "Slate",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -395,6 +200,201 @@
         "iran": 0
       },
       "confidence": 0.6
+    },
+    {
+      "id": "3ef9da2baf69c30f",
+      "published_at": "2026-12-11T00:18:39+00:00",
+      "title": "US House backs resolution seeking to end Iran war - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHg1ZVpZZ3Q2NHFZX3ljQjRBVldfS294ZFdrT0FEZl96TDU2a0todlRjVnpsMGhDZDRIZnhpNzdEbGRPNk12MlVpODd3T1JOX2F6a0NxeGUtSllqS3pqSXctWjZlcWVpMUxBMVZnNlVqX2M4Vkg0QXFNb210c3FzWEdvcXRjSkFibWxmbkJObTZXdUtmZ3BpTVJZNVQ1TFk?oc=5",
+      "source_name": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "event_type": "diplomatic",
+      "actor": "iran",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 1
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "35c898285631e291",
+      "published_at": "2026-12-11T00:10:57+00:00",
+      "title": "Top general grilled by senators about deadly Kuwait attack early in Iran war - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUE1yMXlZQ3R0M09TZjNVYWRkNjA1Y3d0ZE9Yekh2ZmEwVVZXLUpqZ01xNFhqdnBVelVGZWlIakNIRjVfRlhSdE5YQmYyamFEcUw1SWlvNThRYXFNdUlQT3JNRm10dWRkem9OWEdveGNpdVBDWTNTeHRLdUk0WllVVXlVa1ZWVHlZeGtmekxrUm8yTjh3ZDZPT0pzWmp6cGRSTWkxd3VNSmd1UQ?oc=5",
+      "source_name": "CBS News",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "225963d92015ceba",
+      "published_at": "2026-12-11T00:01:00+00:00",
+      "title": "Defense policy bill would block Trump\u2019s \u2018Department of War\u2019 rebranding and push for Iran war details - WTOP News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRHpFOVpRemVoczRzMnhuNEZ0YWxUUWlMNjdCV1JZWUszbDQtV0twWDItV0hkdXJhb1FOUFdGeUJSTm0zMFE3ckdvQVctcUZnbnhYSkIzMEFzYXlMazFTVzcwQ041SkVsREJNVVgzd3dvUExmekZEamNyQXJlYTMwVlVRZUNBdHRhTkxhWUJsaGpZSFRzS3lYZE5DUFAzaGc2UEw3ck1OaVhvakRHbFFiVTIyUS0xTE1veW45SEV2QnI4Rkl5Q2p4ZWg2WjBYVzQt?oc=5",
+      "source_name": "WTOP News",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "525c157e59f0c930",
+      "published_at": "2026-12-10T23:44:00+00:00",
+      "title": "US House passes fourth war powers resolution in effort to end Iran war - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?oc=5",
+      "source_name": "The Guardian",
+      "event_type": "diplomatic",
+      "actor": "iran",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 1
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "7756efec33b0822c",
+      "published_at": "2026-12-10T23:22:15+00:00",
+      "title": "US House backs resolution seeking to end Iran war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+      "source_name": "Reuters",
+      "event_type": "diplomatic",
+      "actor": "iran",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 1
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "212df50f161bbc50",
+      "published_at": "2026-12-10T23:20:00+00:00",
+      "title": "House passes Iran war powers resolution for fourth time - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDQwYUh4aUF1VHpuaFhGN1lDcTl5RG5RWmpFcFVGVVRtWHFOaWxrdGtGWkJub1d2Ml9fLVZDSGtVS1BFbXlzWXJEdFJZaEE2ckszWVpKQjRwWmQteW5WbHlyV2J0dDJ6ekdIcmZFdXlSb1R5VEtjNnV0QWxKd2dGZ1Fja0MwYXl6ZnJCT1MwU0Zyelgx0gGaAUFVX3lxTE1YdkpnUElPUlVURmZmS1QyMmdXVkNTdUxzQTJET0E3dVhqRTcxSUh0SGl2UWN4OHIxT2lqUVowTDVLWWEyTDJWWkFQWnFZQ3VnQjFWMjhZWDN3anlUNlN3VEpzT01XdFdyNXRDYzJqNEZPZmtjektHOWZFWVNkalBmeW9BTHQ4cVd2NFRoVG1pVkgxcF9FS3ZVNEE?oc=5",
+      "source_name": "The Hill",
+      "event_type": "diplomatic",
+      "actor": "iran",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 1
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "f2276f2aa518d8c1",
+      "published_at": "2026-12-10T23:19:00+00:00",
+      "title": "US House backs resolution seeking to end Iran war - Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVB3YnBTR1preVB1V3piU2FpSnRQaHpJdkFEaGZnZFNCeXl6Ti14TGktUnZScEhWQ3lGbmd4OS04bE5JRU9Da0plMnROa0JGNUlCV3RVX2Ffd0NJRlh0RDUxUUtBZXRfUFhqOFlRZU5tS2J4RTRsa3hDVnJRaXh3R0xJQjZxbi12ZUVSOGk5SnE5N3QyTHBjOXlOc05jWGNRMmF4UzR3?oc=5",
+      "source_name": "Middle East Eye",
+      "event_type": "diplomatic",
+      "actor": "iran",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 1
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "d13255b73b00f15f",
+      "published_at": "2026-12-10T23:17:00+00:00",
+      "title": "Israel is not going to stop pursuing regime change in Iran - Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEtDR2VzSGdvZUdjY2V1eXRVRDNSdzBCOTNvdGJocExUMFg5cV96ZnN5TnpTeV8yeWhjdlZWVTJEZ25McEkyNE9acVUwTVJZTVVZNmcxTVQ0Tmk5a0pnOUZoZnNuZS1ObXlKRVVwLV9INng5TXdBczFQZC01OVo4b2JHNFZSZHkwRGJkRW5TQWRKMkc3VmlSSjNiYWl0TXJocW0tR2drbVFYR1F0?oc=5",
+      "source_name": "Atlantic Council",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "a11f995f50da72aa",
+      "published_at": "2026-12-10T23:09:29+00:00",
+      "title": "Four Republicans join Democrats in House vote to rebuke Trump\u2019s war in Iran - CNN",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMNURtVnpaaklENFdRclQ2VmVjc1BpQ0FxSkQxUUVjVUdtRV9HNTZVeVM3OU4wMEFtVWJWUk14ZlgzLXl2Rkk2eFZ1R0JKZjdkZ3VNaDVyTzNqeHAxZmVNYmFTbWExbFpNU3ZwSlFZWnJvWEcwUVo0OQ?oc=5",
+      "source_name": "CNN",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "fb35b30cf53c9e59",
+      "published_at": "2026-12-10T22:57:32+00:00",
+      "title": "US House demands end to Iran war in fresh rebuke to Trump - France 24",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUS1uVmx6Vnp6VFVQb1BiSG95XzctSTFfNW8zME4yY0Z4WlBBQ1o5R3cyRGxOZG14N19Va3NZTGkzaHlhUUlHbkQwcDMwYnNINmVyVlhYVkVFWVZJOUVyZGVRY0l1ckY2OXV6UVlWcWZHdnVuQmRkNC1VNXVEUVZBR0xxZnAxT1c4a08yOTJQZXJKMXV0Ymc3MkRkN0M0SGRxU3VBUHpvOA?oc=5",
+      "source_name": "France 24",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "eb7d740261ddc8bc",
+      "published_at": "2026-12-10T22:56:02+00:00",
+      "title": "House Passes Measure to Limit Trump\u2019s Power to Continue War With Iran - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU0ladWdtRUhmNHBRdGNON0tmVENxWXJYeTdmb2VmSVYwazBWSXcwQUxrZUZueHc1enNuMy1BS1pQY2NKeXdsYnBsWU5HSldtaGYtSU5vc0RrZUtyUmI2STV5OTlOUThvb3RDQzlkaG9oem9mRWw1aTY1RUN6M0VMZlM2UVJ6UQ?oc=5",
+      "source_name": "The New York Times",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "00d2f2058a49f64a",
+      "published_at": "2026-12-10T22:55:14+00:00",
+      "title": "US House demands end to Iran war in fresh rebuke to Trump - Al-Monitor",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYU1uRGV4dHlEdmtmTkJ1eDdXTHdOX1dCWFJseFFsWWVPWWJkd2k2VVk0NFhfck1xYzFiT1FhaDJyRmZGME81bzBqZWpTSWhMVTEweURMM2phUndfS1pHR2VjMkgxbDhhVFdqaFZLTzA3THpvVnhBOUtvYmhMck1wQUJCWUFxODNPcGJxemI3LTB3SzFKSVVUUQ?oc=5",
+      "source_name": "Al-Monitor",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "2503fdcee28d38ab",
+      "published_at": "2026-12-10T22:53:40+00:00",
+      "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUNORmhhWm9odUl5d2w2eGhRYXpqNV9KSDBhUDJuRll3dGdiSzY4Uk00TXhJeE9YUDhsSmxrcDdKb1RhZjdmZmY5V29jak1lakFPUXRYbERRakxMQ0cwaUpjWmN3VHJsa2JpYnBzMS1jOXh1WnpMWUJGbm1mM0xkcUxFOWhaNDVWVlpvZGJ4R2ltbVpxZDZHNmd6VmRvQ29XUnd0cjFkaXVTN01VTlHSAbMBQVVfeXFMT1Jqc2I3V3d3OUprUzlJQ0tVeDBXRWRhQWJPQ3BPMlFCV1FKS0RnOVFBMzAyVmY4M3B6NE9WSkVjamlUYnBpZ3BsdHdGTGFDZnpvYk84dzFhRzE1MVZ1MGRYUllQNjVFS0wtS25neVpSMnhwczNjX2lsRmN6b3VXeUV3VFlPN0FLOFE1STE2X3VuVXVEMFA4b3RneFVnZkJSazl1dXF4dWljaXFuS3FLeWU5Mjg?oc=5",
+      "source_name": "Fox News",
+      "event_type": "diplomatic",
+      "actor": "iran",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 1
+      },
+      "confidence": 0.65
     }
   ]
 }
