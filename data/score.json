@@ -1,35 +1,30 @@
 {
-  "generated_at": "2026-12-16T17:22:26.801498+00:00",
+  "generated_at": "2026-12-17T00:17:34.477094+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 85,
+  "event_count_window": 92,
   "totals": {
-    "usa": 13,
-    "iran": 30,
-    "lead": -17,
+    "usa": 9,
+    "iran": 28,
+    "lead": -19,
     "lead_side": "Iran"
   },
   "momentum": {
-    "usa": 10,
-    "iran": 24,
-    "delta": -14
+    "usa": 6,
+    "iran": 22,
+    "delta": -16
   },
   "confidence": {
-    "score": 64.5,
+    "score": 63.6,
     "label": "Medium"
   },
   "event_types": {
-    "other": 45,
-    "diplomatic": 2,
-    "attack": 35,
-    "material_loss": 3
+    "other": 55,
+    "intercept": 1,
+    "attack": 34,
+    "material_loss": 2
   },
   "history": [
-    {
-      "date": "2026-12-03",
-      "usa": 0,
-      "iran": 0
-    },
     {
       "date": "2026-12-04",
       "usa": 0,
@@ -63,7 +58,7 @@
     {
       "date": "2026-12-10",
       "usa": 0,
-      "iran": 1
+      "iran": 0
     },
     {
       "date": "2026-12-11",
@@ -82,8 +77,8 @@
     },
     {
       "date": "2026-12-14",
-      "usa": 7,
-      "iran": 6
+      "usa": 3,
+      "iran": 9
     },
     {
       "date": "2026-12-15",
@@ -93,16 +88,141 @@
     {
       "date": "2026-12-16",
       "usa": 0,
-      "iran": 10
+      "iran": 6
+    },
+    {
+      "date": "2026-12-17",
+      "usa": 0,
+      "iran": 0
     }
   ],
   "latest_events": [
     {
-      "id": "c2099a92ff50977b",
-      "published_at": "2026-12-16T17:09:34+00:00",
-      "title": "Middle East latest: Tanker hit by projectile off Saudi Arabia, sparking engine room fire - The National",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
-      "source_name": "The National",
+      "id": "87b87e476487591e",
+      "published_at": "2026-12-17T00:02:34+00:00",
+      "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWtBanE3ZVBYbVFQQXNwZFlkNm52YzhOR2hKTEFXTWRtX3B0MkxhdWJNc0FtSDdjeF9Rd3R4d2h1bTlMR2JtY09lSl9FZVAyMll5Z01zM01UZF9MVzhYU2g0MFJEVjgtbnZTbEdORUt1ZFh1cnQzbjMtZjAxQjgzOHJUQU9uTG42OFdMZF81Qy16dkUzN0I3ekhCeDFZZXAwenJOQXRpMTNRWEtMRzFOYWVKMzhkcVl3ejExUExVT2sycVZSWHBYZWhqYWxGZE9z?oc=5",
+      "source_name": "The Washington Post",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "3a306a60df609257",
+      "published_at": "2026-12-17T00:01:00+00:00",
+      "title": "U.S. Military May Have Used Civilians as Human Shields During Iran War - The Intercept",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMThRcE04ZndCbEQ1eTJaaU9CSHpxOTEtT20xMnBHTUdPeVhIeVZ3YVQ5SjZaWi02djFnX1JiS2pYdWw4Y2JHVHpfVFNVVHhHSjRHVnBQOVBhQmpCLW54MlFEY0g4QXA0djFQckd5V3NHazJUeHlsS2tIYVA3Vnd1cG13?oc=5",
+      "source_name": "The Intercept",
+      "event_type": "intercept",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "c53b0a5bc710dbf8",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "title": "The Heat: US-Iran Conflict | Will 2027 bring peace? - Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91WGprWncyNHhzMjRuaUluMWx5cGMtWmlOUjlnMG5HODFCQlNXTE8wX2Z3ZEE1bWo2LTlVelNYdmFmWjEzX044Z0t2eUprSjFKbDNzV1FoLU42alFwWXlwUdIBXEFVX3lxTE11NlhETlZDeXExS2Qwc0lfbVB6Z1RqYlF3cmRYYWNJRWdKRVJFdVljS2E4UmpJM2dpdVUxcURtX1dkeVdBRlFKNXJQeFVpR2c0dGVyZklnS0U3OGxM?oc=5",
+      "source_name": "Modern Ghana",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "da337fb774a67ee0",
+      "published_at": "2026-12-16T22:54:45+00:00",
+      "title": "Iran claims stronger, deadlier missiles as nuclear expertise survives US strikes - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUVGYy1tQ0YyT3lJOEZDdmlBOFlqMFc2d01HMUQ0bTZFQ1RORzl0OFFIeDlnMk1KODVPdVN0cVU0azZFSzJiVVFPZVp6R0Q1RFA0SVJsUzBpbm5ONWl6ejRtWGctZWt1YWhja09ZNW9tNUZ1MHpGbTBXRUFEN3pkZmRUU2xwRmdTVXNQNzZnYk44T3c4MG1EWjFNeVUtREdvd1lybFdjUUVJWjVnWE5ZM1ZiV1UxZm9rSFJlaGJ1aTXSAdMBQVVfeXFMTWZ6V2s1ZG9ON0V3OExqM0RwWllnR1lOamZPZkRGV1lMLUtSYmhLM3dYa0h5Ym0wY05BZ3h6bm9BZEpNTHpLN2dTdTB5eWdwTVhsQjhWeXFFYjlzUUdrTEhLZEgtZFczUTAtRVJiNmRleDdDeXpEVnd2OUYzUzM3ZG9QRHcxYVZoS1FUMVJwNHVQaFJMNmRKdFJQSk14em5MdVUwbVRyVmpJNkUyUUVwTVpMVHpWVld2alZDRFNveUlLeGIwZEQtdEU5ZmNvWGpFeUFpRQ?oc=5",
+      "source_name": "Gulf News",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "ef0ed5b7cdd22195",
+      "published_at": "2026-12-16T21:46:54+00:00",
+      "title": "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
+      "source_name": "The Washington Post",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "446d3adf9ba1554f",
+      "published_at": "2026-12-16T21:20:00+00:00",
+      "title": "Saudi Ally Under Siege Warns of \u2018Catastrophic Crisis\u2019 in Key Iran War Front - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUUxOGNFUDlZVXUzYkVMWm9jS25HMmxic214ckQ0czE1RFB6bGdTdmtMSll5QnZWUUkxN0JpQ0RXZG1jcl9IZ1JBaFZJRE9DZmRKT2g4cjNOWTNCcDVkeHZEaFBkbnBsWVdOaURqUW5jZnJCcUxaT0lLOUh6QWtPRE9nUS1BRlh4VHZtT2JwcVRhY2xTdFRvWkRudmNSYkFCSndtMW84OXNMMVU?oc=5",
+      "source_name": "Newsweek",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "08e03c5d5006bb00",
+      "published_at": "2026-12-16T21:13:10+00:00",
+      "title": "Is Iran an imminent threat? Eisenkot, Netanyahu will continue to clash over Iran - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yai04bVltbGdicTAySVQ4N2pfZGNLZjhLVEtDaElic1NxSk5NVGxISlktcUZSNURmRlZ6dGlMUGhvc2RyZUt2VzFnTDJ3ZThOdjZxZWFnUFAyajE0VWxHRDNtNjFocFItUDNtdFZYN3hOdERvYW5wczJsQQ?oc=5",
+      "source_name": "The Jerusalem Post",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "541e5961ee8fa0bc",
+      "published_at": "2026-12-16T19:50:27+00:00",
+      "title": "Springmann: Iran cannot be isolated, says US security dependence must end - Tehran Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzlOQ3JDc0YwQkROUmhHZnY3R1dSQzBKLUdMelpwX3FPWFc4aDJ4TUs0Y1JxNUxsN24xUHFLVEVReUxXajhJU3RldDRSMEJzTUticXFvUUhXTVl3cEo2dkVrYWVCNHozbFJRMWlzNXQ0X2tqYjcyU0t5U0xjZXBfMk8yQjNfc1lVSVhVVERTNjZ0dDVtemxNZDFLdmNxaTYtSFhCbw?oc=5",
+      "source_name": "Tehran Times",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "4bbae9c862c46634",
+      "published_at": "2026-12-16T18:27:00+00:00",
+      "title": "Air Force officer departs military as conscientious objector over Iran war - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORmFDZk1QN1VfTDFfd1lUQ3hNVXJuaDJ1QkhpSXBSOWJCNW5fdjY4MTFMMklmX0Z1UExsQ2NCMGFETGFuSy14cEk3dVFSSWFxd1pmU09XUlZxekNZN2xlSGgwaUlxUUxnYTRjTnFET25YOW1Wbk0tNmM0bFB0Q3FvOHZwU1ZZSkFHcWpzSGZ0ZVBGVVZPeFBua0FzcHJkSjdHdEZGNWNWVWhGa0tGMFE?oc=5",
+      "source_name": "The Independent",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -143,39 +263,24 @@
       "confidence": 0.55
     },
     {
-      "id": "e2efcdce62ff6290",
-      "published_at": "2026-12-16T16:41:15+00:00",
-      "title": "Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVNEX0dNT01EMFEza093YjZzdng3T3Y1bVBHTnVfMENvZXJpTF9SNnRHN21yZ05yY3ljdmlIZkx4MTJQN1B4UENFUnMwck1qRXR3d3d3b1RkRjVUdDBvOGhPQnN6b0dZWG1BaGgyWUdzOEdUX3doalZlNHFNd1pBS3hZUWdwVXZFTnNrSUl2T2MzTlRsSjZZblQ5akFxZThwM0ZyWA?oc=5",
-      "source_name": "ASHARQ AL-AWSAT English",
-      "event_type": "diplomatic",
-      "actor": "iran",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 1
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "87f8cdcf2a58bb77",
-      "published_at": "2026-12-16T16:40:04+00:00",
-      "title": "Eisenkot, Netanyahu will continue to clash over whether Iran is imminent threat, strike possibility - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yai04bVltbGdicTAySVQ4N2pfZGNLZjhLVEtDaElic1NxSk5NVGxISlktcUZSNURmRlZ6dGlMUGhvc2RyZUt2VzFnTDJ3ZThOdjZxZWFnUFAyajE0VWxHRDNtNjFocFItUDNtdFZYN3hOdERvYW5wczJsQQ?oc=5",
-      "source_name": "The Jerusalem Post",
-      "event_type": "attack",
+      "id": "64306d836c36f6b6",
+      "published_at": "2026-12-16T16:15:24+00:00",
+      "title": "Iran: We will break the blockade with military action \u00b7 Near East News - Yak\u0131n Do\u011fu Haber",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT19HWjRDNXg3WjlNcGQ2V0YwSk1Vd0kxak83VGQtakJ6SUNhRHVLd2g0VlNnZE1zODFrNXdSMHhpZFYta2tWMDlTNTFyZ0I3a2dVTGdsQnFRTC02WEVDZ1lsV09xTDJmN3RmYzNEVGRrUWZDbGFGZ0RLcEp4R3NFMEFZM2dpb0VvVHc?oc=5",
+      "source_name": "Yak\u0131n Do\u011fu Haber",
+      "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
       "points": {
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.65
+      "confidence": 0.55
     },
     {
-      "id": "46497819de45d611",
-      "published_at": "2026-12-16T15:47:06+00:00",
-      "title": "Yashar rejects ex-ministers\u2019 \u2018lies\u2019 after they claim Eisenkot blocked Iran strike - The Times of Israel",
+      "id": "0ccc8256a1f05eb0",
+      "published_at": "2026-12-16T15:35:00+00:00",
+      "title": "Yashar dismisses ex-ministers\u2019 \u2018lies\u2019 after they claim Eisenkot blocked Iran strike - The Times of Israel",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGdTbHhTVFQ5SHpEd1h0RU9lckhXRkZDTEd5SWxZM3FvVFVuOHFQdVBaeTR4LWlkY2N3OV9FdXdUUThOb3Zha19zNDM5aXAzaXVzb1VWbXRfTUpOZ3NGNkhqSTVCaUVEOF9fdmFEN1Q4RFVEc1Z0X09Ic0RwSFdYS3ZvYlo3RTZEd3ZZYTctM0xOQUZmUHhTTXNwVG05ank2NTluc19KVlZBRnEtSEHSAbMBQVVfeXFMT3doUHRpLUswZlZja2VNZ1M5cG05WjdFQks5Qk42SWlIMHlWM3V4OG9UUXN4am9GM29ITzFTaTNJdERfczUtaXBCSDAtbG80WTNxYldkSkU0c2FqVlFoSUxKbWM2RUFkNkMtZEJJRjFJZnR1YWdYWUpGRldkR1MyMS1CUkxOcjZiazFrZU5CQmUwWUdIYXJXN0JfNS12OUl1cG5COHJRY25xWFBnMVhrdGVwVUU?oc=5",
       "source_name": "The Times of Israel",
       "event_type": "attack",
@@ -200,7 +305,22 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.6
+      "confidence": 0.55
+    },
+    {
+      "id": "8ae61678c028d426",
+      "published_at": "2026-12-16T14:54:06+00:00",
+      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZUNTSkVDTC1DbmluUVlUSWVUOVczUHE5OG9DQUd4RExybzFVUVFrMGF5ZUxOWmE5eVhFT0NxRmYwby1fQW5LcWZlWU1KVXJMbjl1MkNnNF9fU3RsRzA1SGJxeUlLbzBocXdWc09wY2IwUnluTFJoYmZWZjhFMWtWQUhjNEdsV00?oc=5",
+      "source_name": "The New York Times",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
     },
     {
       "id": "8c287ee0f1384f90",
@@ -233,34 +353,19 @@
       "confidence": 0.65
     },
     {
-      "id": "c767d7954fc12d03",
-      "published_at": "2026-12-16T13:00:13+00:00",
-      "title": "Misinformers of the year: Fox\u2019s Iran war hawks were dead wrong in 2026 - Media Matters for America",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHV0X0hmM1JrMWNuWkFfWkdZbThKZjZ0VGdwNXl4MXgtS053bjlYTnM0dHJXUThtYnVFcWJvcU42QmFIaEdTRkpYVWVQU0U0RlhCSjlxX0JJMmdxX2lrRE5neFFrbkJUWTUxdGlNNEtTT0Q4cmQxZ3hJTThMRm9tYzdtZ0s4OVltLUR5c0VSREMxSVRqUTlmR0J0YVNhYVF5SWdSQ2k2MA?oc=5",
-      "source_name": "Media Matters for America",
-      "event_type": "other",
+      "id": "2cb0a29ce273366d",
+      "published_at": "2026-12-16T12:43:21+00:00",
+      "title": "Iran vows to break US naval siege by force, warns of \u2018pre-emptive\u2019 strikes - thecradle.co",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLW54QmotRVRvVHFwR3hYNzZzNmRPM3N4WUFTS3UwUnNqdTZXd0MweUQ0MUpuZUhMVktpWTd6Y1pzOXgxZjVVTlVEZ2NiSHpPWlg1Z0Z3cnVEWUxXVVFNTUhtcmZlUXlQSHVsMGI0YTdQNVlObUJiTS12UzBneUhTeWpSU3V1QXZya3Nxb1RPeWMzaTlyNi05SmVOa3FlVllzbXVB?oc=5",
+      "source_name": "thecradle.co",
+      "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
       "points": {
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.55
-    },
-    {
-      "id": "5fc3af43c024dd90",
-      "published_at": "2026-12-16T12:47:00+00:00",
-      "title": "Analysts Examine Gulf Security, Petrodollar Mechanism - Rigzone",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObE9Bbm5HT2Q1dEVqUmdkOGljMUI5cFdQTFVUWU4tSm0wWGhGelhjUWdKTXV3dUlrUVdfTUpVbDNrcERLa0VOWnhtcWdZMVR4VmltZENTQ3VlRTdWcGpndkwxbE8wbmRxQUJhdTZiRmhkVmFUYjFJRlREV2ljd0xVYmxtU1lfeFhlcEc3RDZqclF0ZFpiX3IwR2lUc1lSZHVwbjFiaDZuSmN2MENtcUE?oc=5",
-      "source_name": "Rigzone",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
+      "confidence": 0.65
     },
     {
       "id": "7e8d4dda3d1c5bd7",
@@ -275,12 +380,12 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.55
+      "confidence": 0.6
     },
     {
-      "id": "dbb95cee9e0ed829",
+      "id": "435345297554073a",
       "published_at": "2026-12-16T12:38:13+00:00",
-      "title": "Iran war live: Vessels struck off coasts of Saudi Arabia, Iraq - Al Jazeera",
+      "title": "Iran war updates: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
       "source_name": "Al Jazeera",
       "event_type": "other",
@@ -290,112 +395,7 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.55
-    },
-    {
-      "id": "5e0e8d3b6b1f9a88",
-      "published_at": "2026-12-16T12:35:48+00:00",
-      "title": "Iran Said It is Taking Steps to Break the U.S. Blockade. An Official Threatened With Strikes Against its Vessels. - International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yMHVhb2FxanhFeW9DRC1XUmlRQVA3YlJsZ1NoNF9rb0gxZmQ5bFhGMTlzY1RPN1IwS0pVVDBSUVNucjVIR3d0bG1qZmFEOHFCdGtkLUYxWnpNVzVDZUFWaWJMVFJjQXZNSGVyMExJVU1ieFhyS29OdWdWVQ?oc=5",
-      "source_name": "International Business Times",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "2cb0a29ce273366d",
-      "published_at": "2026-12-16T12:14:11+00:00",
-      "title": "Iran vows to break US naval siege by force, warns of \u2018pre-emptive\u2019 strikes - thecradle.co",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLW54QmotRVRvVHFwR3hYNzZzNmRPM3N4WUFTS3UwUnNqdTZXd0MweUQ0MUpuZUhMVktpWTd6Y1pzOXgxZjVVTlVEZ2NiSHpPWlg1Z0Z3cnVEWUxXVVFNTUhtcmZlUXlQSHVsMGI0YTdQNVlObUJiTS12UzBneUhTeWpSU3V1QXZya3Nxb1RPeWMzaTlyNi05SmVOa3FlVllzbXVB?oc=5",
-      "source_name": "thecradle.co",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "81a5d34a6a5b594f",
-      "published_at": "2026-12-16T11:50:42+00:00",
-      "title": "Iran army officer warns of pre-emptive strikes on US ships in Hormuz - DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ydGZMOHdhV0hSNmw0WUFkVVNET0hpa2RuM01TUmN1clFUODIxUERnYy1QQ3NUX25vbjhjbk5rM0h6QUR4eVRXMUJBNXpnMXJyUUVIeWk5ekpFZkJSWXhWSU42SFhnRGdhMGdTZVZ0UHlrXzZXSlE?oc=5",
-      "source_name": "DNE Africa",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "8f29367e38cccc22",
-      "published_at": "2026-12-16T11:47:42+00:00",
-      "title": "Iran to withhold details of US blockade-breaking operation: official - The New Region",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUNEVXJYQm1seVViUEgtN1FZRUhaeGszTF9adzZ1WVRCZTg1NkRkS3pVTk54bjdsbTluY2Q5R3JRYjhlNnlfU19hRHJ0WGYyNlJMT0ZrY3Qza19RQ09JbkE1R1ZrZ3ZuNkxvSGNpNEo2Tmg3eXRPd2dRZm1XN2NJUkxBOFR4SEZidHJDc20tVUp1YlBPX0ZZNUZwVlEwU3d1N3VwaVd3?oc=5",
-      "source_name": "The New Region",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "c5b8c04737551028",
-      "published_at": "2026-12-16T11:42:19+00:00",
-      "title": "Tanker Hits Mine near Hormuz as Iran Threatens Preemptive Strikes on US Ships - Palestine Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdDlSUUg4cTRhcl9salhCVTlIWXJxdDJFTUJVWEp6RkFxN2ppX1FlOFY4V3cyTjA5WldBOFVyMmxKUkxDODBTelExTTQtbGluZVV5RzNwajhJNWxQUXJONW9iamRONFFyMjgyay1DU2ZkNzI3RUJOOWp5V053MzBGR0VpOWdGSjNoUlc1cy1xMVZhMFpRTGVSZWtMbnB3cy01OWpJREc5T213SVh4ZHZrRk54SQ?oc=5",
-      "source_name": "Palestine Chronicle",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "f3cc8079390d946d",
-      "published_at": "2026-12-16T11:09:02+00:00",
-      "title": "Iran Threatens American Bases In 'Any Country, Near Or Far' If Washington Resumes Full-Fledged Strikes - International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XYy1wUmY0ekx2eUFvX005WTdCSEc0NHYzSmRCOUo5Ym04dlpxRXc5Vkt6TWZVQ195S1dOZUV2MXIwb0hZV0s0ZTRJbkMwMVFCbkdFcHQxSHJUMVFuYTFuNWJWa0RUNkFvaXpyQjhxNk1KaXhLM05qVw?oc=5",
-      "source_name": "International Business Times",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "21bead26639d3f48",
-      "published_at": "2026-12-16T11:00:00+00:00",
-      "title": "Indefensible: Pete Hegseth\u2019s War on America\u2019s Armed Forces - The Atlantic",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkZTOEtGelhzUUhjMkh2N2VheG5YY19rR1IycTZhQnRHVDAxQXpLU202d1Ezc3dyOUxIWS1rRzhzWks0VnJvXy1sQjRVeTJsMF9JczdaYXpMMUdDempQY0M2OGFqLWFhWlVjRHE2bDdPV2JJNFd6ZHdLbFBkVURlemhCcmxFS3VXZ3l1OXVlRkxSQkhFaXc?oc=5",
-      "source_name": "The Atlantic",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
+      "confidence": 0.6
     }
   ]
 }
