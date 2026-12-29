@@ -1,27 +1,28 @@
 {
-  "generated_at": "2026-12-29T17:21:59.774707+00:00",
+  "generated_at": "2026-12-29T23:44:58.981802+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 73,
+  "event_count_window": 91,
   "totals": {
-    "usa": 10,
-    "iran": 2,
-    "lead": 8,
+    "usa": 12,
+    "iran": 7,
+    "lead": 5,
     "lead_side": "USA"
   },
   "momentum": {
-    "usa": 10,
-    "iran": 2,
-    "delta": 8
+    "usa": 8,
+    "iran": 1,
+    "delta": 7
   },
   "confidence": {
-    "score": 64.0,
+    "score": 62.7,
     "label": "Medium"
   },
   "event_types": {
-    "other": 36,
-    "attack": 34,
-    "diplomatic": 3
+    "attack": 38,
+    "other": 46,
+    "diplomatic": 6,
+    "material_loss": 1
   },
   "history": [
     {
@@ -66,7 +67,7 @@
     },
     {
       "date": "2026-12-24",
-      "usa": 0,
+      "usa": 4,
       "iran": 0
     },
     {
@@ -87,21 +88,51 @@
     {
       "date": "2026-12-28",
       "usa": 0,
-      "iran": 2
+      "iran": 1
     },
     {
       "date": "2026-12-29",
-      "usa": 7,
+      "usa": 4,
       "iran": 0
     }
   ],
   "latest_events": [
     {
-      "id": "1abb8ad800966bc3",
-      "published_at": "2026-12-29T17:03:00+00:00",
-      "title": "Why an Air Force officer left the military over the Iran war - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzllVlhvOTk3SXFtajdOYVBDN1ZhUGxrTGExS2J4cm80d2dsNFlwMk5FNHlLNjFlWVBjMWZ0TW5ZRy1PTFlsLVRBeWdhNjFrdll5aWt0NWRSa2lYU2NGTTcwcGNwdlhCbW1TVVY2UE16ZF94TzJlNlhNWkV3ME1OOXVtNVgtbUxJMXM0cHV2V2tIcHlEX3JjNnVZX1VhWnRWYklzNw?oc=5",
-      "source_name": "The Washington Post",
+      "id": "094b091cad96a4d1",
+      "published_at": "2026-12-29T23:28:00+00:00",
+      "title": "Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDdXdGdMaXNHTVRBbFdUcUJxbEFWZkJTZDBhWEFoRGxPa0l3aHM1SkVFNVR5SEZYOG55SDZvV3ZsRmVPR1p5Rjh4dlRKSkZnTDFSMGhuaVpEUm40NDRCdlZuSm5mekdvdE9UT0Q1dVo2MlJQbFQxMnRxbkhLeDdaNkJ2VG9PbjkwM2dmNWtocW5VOEROS25IRGR5WHNqYjJXOF94MExzbFRMTHZyVTNSVk5iMA?oc=5",
+      "source_name": "USA Today",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "dafa1273a6da2a5b",
+      "published_at": "2026-12-29T22:24:42+00:00",
+      "title": "Trump\u2019s Cuba strike threatens to stretch an already strained military even thinner - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnhJeWRvYkpnMnZVMjJ0WDBJbzduMHFPUUQ5VUNWeE1SbzkxdWxxS3VEcldUR0h3LUl0TkF3dW9IcWw0M3FINXZlclNXRU1yQnJYRnZ1TzRvTk1xM25hLUhCMkpKWElmVDNGWXBWNkZQQ3hmZVVIRzR2QXBIMngyblE1VzFlQnBlRHMySVJkTTlFNWQ5MVRUWHh4cXoyQXNtSmJsS0U5dWo2MmRKT3Rz0gG0AUFVX3lxTE5HNlEteHIxMjZkMW1yNmNESTF4VHc2SzFRQWxoWjMzY1RfQ3lSclFqNHY3OFFzYUoxSGdMSVVEN05CUjctbDR3M1VEMmpSYXdFV3dQNzZxcXZ3Qmw3ZEt3Z3BwMjVmYUk0YjlOZ2JvbXpHR2w5Z1dwT0s3aDJ3RE5Ra1BqdWtwOFV5YmtHSl9sQ1lGWVJwMVRFM0d2X0NwTm1QMklBSXRMWFBleXFTLWpIc2ZXQQ?oc=5",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "78d2fd5b44d9a7c2",
+      "published_at": "2026-12-29T21:54:00+00:00",
+      "title": "Trump Was Briefed on Israeli Intel About Iranian Drones in Cuba, Sources Say - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLU84OFFWNzVlbDVJSEhuY0syZ0s5UzFxaXB1VW4tNlZrbm50WndqWS1qczllaEVjOWJRQmllRGgzYjlKZUpHWHNHa1g2eGdabFhGbmtIVjlPeVRDekIyakFmZUZZSzV1QUZPVGh2bTFIUVhUN190OWhhR0duaTFFMm5CU3JwNmVmWThGdVJ6eVo3NFFoR2oteFhnUkhaS0J1dmhCM2FHbThuU1I5MU8yVTRvbmVhNndzdy0xNXZNWkdTaXRJSjUySmEzN2s2TGtfQUFIVlhXZnpXMGFtcmxBWFBtSW1HODQ0V2pIZG5xaTJiN09IQlJFeUtn?oc=5",
+      "source_name": "Haaretz",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -109,14 +140,134 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.7
+      "confidence": 0.55
+    },
+    {
+      "id": "8d1b4fb6c4029ffc",
+      "published_at": "2026-12-29T21:43:43+00:00",
+      "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+      "source_name": "Reuters",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "ae40ecee72ba0dc1",
+      "published_at": "2026-12-29T20:59:33+00:00",
+      "title": "As Russia, China, Iran Back Cuba, US Congressman Warns Of Wider Security Threat - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaDlKS3RRNkUwcVhjQUxxdnZVbUVJcXptT19ObVdMR3VlQkluZi1ZRXdhNFIxM0JOblJ1TXdsZEhOb1VGWkJHRzVYaWFvSzRibEQ1NURGbzdzc2hIVi1hbjdwMndJRDY5dDFPWFdXQnlKdExRMkwzYi1FMldJaTkyVDln0gGEAUFVX3lxTE5zaDJfTi01cWVfRlJxS1MwUktOUUpJaDhmYktLYnpjSlcwd3ZOYndXRGFCUGd3SnNpa3JhZnE3WjA0Nmdoam1jNVZuU0FFTEZmVkRFU2hpSVVaVTBOMGJ1MmI4YlNYcmdWbGQ3bXA4b3pRWUJGNmh1TmlVMXNMcHQwMEdwZw?oc=5",
+      "source_name": "Radio Free Europe/Radio Liberty",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "a23f94a05383e9a9",
+      "published_at": "2026-12-29T20:41:53+00:00",
+      "title": "Renewed US strikes on Iran remain on the table as Gulf fears grow - Israel Hayom",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajJtdTRkZ1Q2VjVPdjNCWFFoX29iU3Z4cW41N0MyZlVka19WVDh6a2xyck9fSWRMb1R3dkxYZm9JN2xJSFJNRTlVTDl3bkVMaUxiSFVGbVU0b1RLaVZ1aTVPZ2JMOHRlT3Q1cXRaVkg1T25pcTdDV0lrdVMyNHNHSk9xYS1rOEtIcTluRFFRZ2tLY2Y3WjV6dkxBTDlxY2xfcUZibU5za1c?oc=5",
+      "source_name": "Israel Hayom",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "ed8d4521dae04b18",
+      "published_at": "2026-12-29T20:33:17+00:00",
+      "title": "Cuba weighs \u2018military strike against US\u2019 with Iran backing after Trump attack on Havana - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGc3RzdUR25ZekZ5RmJkQWpkUkd1Tl9TY2hOb2hzdWk5VkhWaGtVTHJ6UzUxREVZcllram15azlYLUkyMEdpSWkzQ2ZHR0JBdkdUNzZZMWZwZVp5amNHd0ZkbGNYTXQ0RUc5Y0R4QmpFYjZiR0xwYS1zVk4zNUZkQzRwbFpNbjFEbkN1RDNIRU1FdXozQ05uSGNB0gGfAUFVX3lxTE1uV0ZEcW5rS1ozaXAxaVo1TDZKN2t4X0M1ZjU2SWJldzVQbm45RGt4MmI5OFp2eHlucmZJRnBNdUg2a2lFdFdkWUJDZ3BZLXp1VzREVVBBSlNMamVaazdfX1hWNUFkR0d5MVlqTXhhZ3hTZ3JGSTRsd3lldV92UEotTnlQcGlzMHlrSUM3ejNQa1RlbEZHNVVxa3RGODBNUQ?oc=5",
+      "source_name": "Fox News",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "4d64980612bf3f2c",
+      "published_at": "2026-12-29T20:30:02+00:00",
+      "title": "Israel and the Axis of Resistance: Regional Military Overreach as Policy - Arab Center Washington DC",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOW5POTJGM1ZNSUpwcmhUUk9sWjFNcE54bU5ycXRpTGZncGxOY0ZMSFF4LUNldHNiWjFzRnFIX3Mtd0lkdkgwbktEa1otM0tGTjJINFJ5Q3M1MHo5NTAzaVdxenNhdmsyd2pFeVZuSElqeFAxMWhOdGtXNXR5RW42OC1ud1ZDQVNFX1JILUhyeEZSTGJEUEFpUEpLOXRDYlowLXJqenZVMXJnQQ?oc=5",
+      "source_name": "Arab Center Washington DC",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "a07fce311952b930",
+      "published_at": "2026-12-29T20:16:17+00:00",
+      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVVPaDFGNjM4c2lQVnVNQlFtZ1Y3WVJMTnNTTWxMZEhPaUg1NHAyeERZREFiUmJtQzYxSWgtWjZDMXpTeVRGZmZNWUpSRWVDcGoxYk1Zb0dqRnV1RlM4MmhQZGROWmpuVW1mMkVXQjl1R2xhY1YwVEVKR0NBeEo3UGs3NGJYWWtIV2pWQ3VfUDZibkR0aVJFS2w3UDVnay1jbTlFRGVlS09GMEZpQ0hrRGRXbjZZTWtCckt4YdIBwgFBVV95cUxOX1QtR3NKY2JmMjRna0lMTUhYLUVlN2h6WVdKSEJZR3Q3Z1JoN3NCamxqZVNqSlpxS3VJeG1pcTVTZHBZWklWb2pmNDE1UzNnU0oxeXBmYVlpdE5yMVgwUnJCRGkzcTZVOXBkbHBVR1B5cUdtYXhOMmFFQndvODZrTE1uV0RDMFlTZWVsa0pQc0VLNTd0M1NBMTRkYjd5ZXVWX2h1VjkyUkpUQmZEak1pZ0hZd2c2aXVKYjBMVnF0b2tKUQ?oc=5",
+      "source_name": "Al Jazeera",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "695aade6e04b48f9",
+      "published_at": "2026-12-29T19:57:48+00:00",
+      "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful - Just Security",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRZi1Xelp5QnBxUlhpMkFNQm9MVlU1ZVdPZU1FbERmQUNybGY1WWxnaW5oRGxRZG41TG5aazJxLVhaVkI1NHJ0MDFVVEI3LVRRMVBGWEUyLTM0QWoyYWlPdGg3SVBOV0NHN05xdFRGZzlfR1dkbUdJNk9n?oc=5",
+      "source_name": "Just Security",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
     },
     {
       "id": "79a350dc931ab9e0",
-      "published_at": "2026-12-29T17:02:10+00:00",
+      "published_at": "2026-12-29T18:00:00+00:00",
       "title": "We texted 1,000 Americans about U.S. strikes in Cuba. Here\u2019s what they said. - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN19pcUZwLVZYUjVKVW43ZjJHQVJiQldUN2JJdGQwRWg5M2kzd3QyT0xCY0JLd2l5Mjh2bkE0eTdZQVppc1BTeEZJd1o3Mzh6WkYwWGpLeE5pNUdvbTlRZDRLZ2U3V2xCY0NfNFQ0MHJnMnhHZ2pCelM0bjg4dFJKZVZsZEFQT3hlNUUxMmRuYnFYUFVsb09vQmZEc1hhWkdMazRoYXowQzBLMVBUNTBtUW53c1ZMbGJhT2xKR2tpTXpXcXh2RmNn?oc=5",
       "source_name": "The Washington Post",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "3cbc185ffe0f13bb",
+      "published_at": "2026-12-29T17:00:41+00:00",
+      "title": "The latest on U.S. strikes on Cuba - PBS",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VZjdYeS1vN0FFaThfN2NYQkRDalotcUZ5eU5MMHc0cWF3UHNtbml2ekJZX0xEMWo0eTE2X3lPdjNLeTBtUWRoVmxSeDBvVHVQYnhxbTdtdUV2WFJ5NWtHa1lxYWl1OUZHNUpyMEtVN2VUZkFncTZZ?oc=5",
+      "source_name": "PBS",
       "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
@@ -142,6 +293,21 @@
       "confidence": 0.55
     },
     {
+      "id": "e2e8a787a4dbcccf",
+      "published_at": "2026-12-29T16:47:55+00:00",
+      "title": "Trump\u2019s Strike on Cuba Could Embolden China on Taiwan - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
+      "source_name": "The New York Times",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
       "id": "e758a987f176e9c9",
       "published_at": "2026-12-29T16:22:40+00:00",
       "title": "World News Live Updates: UK says it \u2018can\u2019t support\u2019 US strikes on Cuba, cites lack of evidence to justify action - The Indian Express",
@@ -157,11 +323,11 @@
       "confidence": 0.65
     },
     {
-      "id": "9274477f48a1d5ac",
-      "published_at": "2026-12-29T16:20:12+00:00",
-      "title": "Rezaei Says Cuba Strike Reveals US 'Despair' Over Iran War - Kurdistan24",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMldnUW1QekYxR21SN1dWWXFtdnVPdVZNamd0Wm5IeUdaMFZQYjF3M09fcUcxamkyeXFhZU9HQVc4eHprOHQ4Z2lwbVBiend6alRET29DTUJsWHVTN2tqWWRFY0pYZ0VhRVY0RFYxd182ZW5xM0F4WktxdXl5NEhJakFIaFprdHBLM1FfZUhBLVFWUXBfZUFDbW9RRFZNWTFkRFE?oc=5",
-      "source_name": "Kurdistan24",
+      "id": "05db003630c2edf2",
+      "published_at": "2026-12-29T16:22:00+00:00",
+      "title": "Trump blames Democratic attacks for failure to reach Iran deal - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzBJaGJtemFjakZCd3ZEX3MzdFd1a2J3YTB5bXBWQXYtVjZWMVphMW5fR1pzV2NjSjJuazZ3YkR0Umt1VVgyWkZjdVI0SXgtZHFQUFlSVkpaWnF1UXEwOVg5NWlKM2VtLThGXzRoVVNvRnoyVHYtUnltanpnc1laSV9RVlA5a3lEYVZ1Nm1aSFViM1J3emNYUDZn0gGfAUFVX3lxTE1JZXlBdUJwSER4RDZaWG40SHBIUEl4TkRhN0VBelMyV1dZc3ZsdTZBbUhoNmtDUjltVy15SVVVeFF5Z3B3MzJySU82bHBqaGJEWkVUTXZnbGdRUEdyUDlIcUp4OEVVRzVIR0lROXZQZzl6RjVyOG1rUW1tS29jcE9rMjNVdWNxbjdpSFU3S19QcTcyZlRGd3NxcTZwWmhFbw?oc=5",
+      "source_name": "The Hill",
       "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
@@ -172,11 +338,11 @@
       "confidence": 0.65
     },
     {
-      "id": "094b091cad96a4d1",
-      "published_at": "2026-12-29T16:07:00+00:00",
-      "title": "Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDdXdGdMaXNHTVRBbFdUcUJxbEFWZkJTZDBhWEFoRGxPa0l3aHM1SkVFNVR5SEZYOG55SDZvV3ZsRmVPR1p5Rjh4dlRKSkZnTDFSMGhuaVpEUm40NDRCdlZuSm5mekdvdE9UT0Q1dVo2MlJQbFQxMnRxbkhLeDdaNkJ2VG9PbjkwM2dmNWtocW5VOEROS25IRGR5WHNqYjJXOF94MExzbFRMTHZyVTNSVk5iMA?oc=5",
-      "source_name": "USA Today",
+      "id": "789b3ad7f9656045",
+      "published_at": "2026-12-29T16:04:00+00:00",
+      "title": "Iran live updates: Hezbollah confirms death of its chief of staff in Israeli strike - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFONIBuAFBVV95cUxOVVV6ZFJOS3kzdEZkc245Z2xWa0lrNXEtclNOWF9oeXU3S3VtSXZrbml5SjU5S0ZPaTZmWVljWkJoSWhBR2tpa1k1MW1xUW5QYmg4SjRlNy1FTjlRYmFjZ2JTd1d5UFNjRDFQUHBqaldZdDY4TEFENGVzWWNzZTVVYkxjYkZEaVl6TXl0VUhqbUpkNlNZMnZlOGZNRVZfeFVrVFI1YmVYUnBreWh0NzdrZ3BFVnFGOW13?oc=5",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
       "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
@@ -187,26 +353,11 @@
       "confidence": 0.65
     },
     {
-      "id": "9a2609feb3db764a",
-      "published_at": "2026-12-29T15:59:38+00:00",
-      "title": "Vance to meet Israeli security chief as Trump weighs Iran strikes \u2013 report - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xOVNGMXFkSHppVGdFR1FseXA3MnhRUU1hRk55NGJDbjdaQk1vTXRxNHFVUjBqRHd5czdEcmJLOUZuUXRDQU9CTDNvRVA?oc=5",
-      "source_name": "Iran International",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "26af4ba811f9da1e",
-      "published_at": "2026-12-29T15:59:31+00:00",
-      "title": "Republican-Democrat \u2018disunity\u2019 makes Iran deal \u2018impossible\u2019: Trump - The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpczhhU3V1VkxXVUtzYmtuSC0tOHJ5Y3I4c1YyZHFUanZ6OWUtSkYwbzRXR2RQYllNV1ZWTU5wRDU2cjRwUjhzdVdGUQ?oc=5",
-      "source_name": "The New Region",
+      "id": "5a540d60a66545d9",
+      "published_at": "2026-12-29T16:03:13+00:00",
+      "title": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5",
+      "source_name": "PBS",
       "event_type": "other",
       "actor": "unknown",
       "target": "unknown",
@@ -229,37 +380,7 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.75
-    },
-    {
-      "id": "64d1c9f1a628b707",
-      "published_at": "2026-12-29T15:45:51+00:00",
-      "title": "Trump Blames US Political Divisions For Stalling Iran Deal - Kurdistan24",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdG9GSGRQb2lHVDdqY3I1QWpiZW90QTFRRzYyMGg5VUpza2tKUTJlNjhOUkRQMzVTX3RuWDgxOHBPbGRBbG9kOGZwWGRXN0F0amtDVEdB?oc=5",
-      "source_name": "Kurdistan24",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "da40788d12aff9a7",
-      "published_at": "2026-12-29T15:25:37+00:00",
-      "title": "Trump says Iran war would end 'immediately' with bipartisan unity in US - Anadolu Ajans\u0131",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTG9fVm1XZjB4VGsxN1FTUXgyYmFFbTJtU0RfeGU3ckZtcmJua0dmV2E4RVgtOGp3V205NXY1QzJ1WEt6bTl0VVJEWF9KM3k0bkFzNkkyWnZMUWs5ZXM3S0MwaUZVSGtobURRcVYyNlNBLWxEZG5uSGwwUUVhR0FpcUlLb0hoTkx0bUVVVFliZUJ4eHYzOHpkV2NwWDRzNlpPbFNyTndnYUI2NkJ4?oc=5",
-      "source_name": "Anadolu Ajans\u0131",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
+      "confidence": 0.7
     },
     {
       "id": "bac8e6f68d99222e",
@@ -275,126 +396,6 @@
         "iran": 0
       },
       "confidence": 0.65
-    },
-    {
-      "id": "734d883db39d954f",
-      "published_at": "2026-12-29T15:03:20+00:00",
-      "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OdU95NnltVXg4c1dUWE9Zekx5WkJkNk5wYVFiVmNGODFlQ1c2dWVEU2tVa1l1MllSNEF1SFd1dGxOcnZKOGJxXzgyWUVoTEhUMDU2MGh4d29vbGs?oc=5",
-      "source_name": "BBC",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.7
-    },
-    {
-      "id": "2b56e5e4d3ab64a0",
-      "published_at": "2026-12-29T13:56:00+00:00",
-      "title": "Secret study finds major US military lapses in Iran war: Report | Daily Sabah - Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObHFseE5Ta3owTHBJaWdfcWhoNHdUMV9EMlh4YXJzdXYwQjlJRVZiYTBnVGx2d0VyNHFocnp3SWEtTW81TW1waVV1cTd2LTl2TXNuNFktdkVPQy1PNGZUcWpFV2c1YWtlNE9sS2tBbEFBTENRa0JjZ3EwQU1CeHBYRklpd2diOHJ2V2Zvcl9zV3hhMmNsbFpCdHBSWW1NU2N0djRTZi1tNNIBrAFBVV95cUxNV01RTlh0Ym1uLXktdWRsQnBSMW55dFFIWkdVXzM4aHJ2OWUyTWVXc2p6NGs0d2ZlWkpPVFVmVVFQZ3VLOGthSDE0ZlJEOHpaM0pmVnZfaFoxc3lDLVd1TVNuM0JfVTQyMzczdG5aazI5bXhZcWJZeTJid2RkLUhzUk1HM2xJZHA2Qm04bG9ncjZST203RktvVUFaSDJOZXJuczltNUhNMDZfUzJ3?oc=5",
-      "source_name": "Daily Sabah",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.7
-    },
-    {
-      "id": "23f02fd5e52835b4",
-      "published_at": "2026-12-29T13:48:00+00:00",
-      "title": "Do not fear America, Iran tells Cuba - The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0Q1N2dZOHFaM1ZHaF9Ha1FPM1FReWhibjVRcExlRkFUT2lWWG1YV0w5eVlGb2k4aVdCNGtBSmlIbUozVWpRU2FBaldzVzY0WTkxT1p0N3laUGVLcGpVaWVwbjJ3OEdkSlV6RnNhSkZ5a2NJY1lnWE03ZVlqd0FQVUpmSDlyZ0J6cncyZnJ4SQ?oc=5",
-      "source_name": "The Telegraph",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "c93eb255671da8e1",
-      "published_at": "2026-12-29T13:33:30+00:00",
-      "title": "Muted Gulf, Iran condemns: How MENA reacted to US attack on Cuba - The New Arab",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYU5seDRGOF8zeVFnYmZHbVpjMnZvVTFrUzFqaHJnZTJGRHZQQUdkcGppN1dKZ2xyUUplRldNdkh6VWhIeWdyR2lkQ05oZUlGdWZiYlU1ajlGS2MwVm9MRXU2X25YcE9oVWJ0S1paMzhybUtEcXg1SlVYRVN0U1JaTXRaZmk1d29Fb1FEbndHb2RkWHPSAZgBQVVfeXFMUGN5R3NsSnpnVEVSa1JVS1IzcVpTOGppU1VlakNxcmVtR0ZtdWZsM2xaRXE5UXRoN1RGcGtYZXU3NVBjOFVVRlVBdTl2dnpDdkVvN3lLeVBNeGZtMDYxelB4S1VNNkZ3d1Jldl9Hb2JxdGREdTNhblhacnFselVFSy1CWmx1MFF2eVdFcV9rRWpjS2RNQjlPb3o?oc=5",
-      "source_name": "The New Arab",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "695aade6e04b48f9",
-      "published_at": "2026-12-29T13:30:22+00:00",
-      "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful - Just Security",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRZi1Xelp5QnBxUlhpMkFNQm9MVlU1ZVdPZU1FbERmQUNybGY1WWxnaW5oRGxRZG41TG5aazJxLVhaVkI1NHJ0MDFVVEI3LVRRMVBGWEUyLTM0QWoyYWlPdGg3SVBOV0NHN05xdFRGZzlfR1dkbUdJNk9n?oc=5",
-      "source_name": "Just Security",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "6fa2456fd73e176e",
-      "published_at": "2026-12-29T11:56:37+00:00",
-      "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
-      "source_name": "Reuters",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "e26ed8e809f56e40",
-      "published_at": "2026-12-29T11:44:12+00:00",
-      "title": "How the Iran War Upended the World - Foreign Policy",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVRYWjgxMVJsaEpQVkZBX0RCSl9ndXJTNTNsRlE5Qm9JN3M1VmpGSUQwOFczaWVoNDFtU3l3NEZBelRSWXdUWl9wNlY2QXV1U1VrdHV5TktVXzVXTDNsWl81R2hfeEFZZ0V6azBwTkxvUDdjYmFpQjk3dGtPMkRPQXN6YkNBOTU5T1ZsaXd3?oc=5",
-      "source_name": "Foreign Policy",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "5b40f3f21563fce0",
-      "published_at": "2026-12-29T11:31:00+00:00",
-      "title": "Cuba shows war is lame duck Trump\u2019s hallmark \u2013 despite what US voters want - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRGtWVl9zVUllWWhqQXByXzZKMlQwR1pjbTdoSENYSG9pTGlMVHY4YjVBb25yWXpHbU1ja0h1VUNyaHRWV0pMVThodGRVVkY0Y0RtM25UU3oydk5lLTR3QWdBVEYyUFZpNEJzSndqdw?oc=5",
-      "source_name": "The Guardian",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
     }
   ]
 }
