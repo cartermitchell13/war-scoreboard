@@ -1,33 +1,30 @@
 {
-  "generated_at": "2026-12-31T23:41:41.323059+00:00",
+  "generated_at": "2027-01-01T07:09:09.482725+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 82,
+  "event_count_window": 96,
   "totals": {
     "usa": 12,
-    "iran": 12,
-    "lead": 0,
-    "lead_side": "Tied"
+    "iran": 8,
+    "lead": 4,
+    "lead_side": "USA"
   },
   "momentum": {
     "usa": 12,
-    "iran": 12,
-    "delta": 0
+    "iran": 8,
+    "delta": 4
   },
   "confidence": {
-    "score": 64.3,
+    "score": 64.0,
     "label": "Medium"
   },
   "event_types": {
-    "attack": 51,
-    "other": 31
+    "attack": 58,
+    "other": 36,
+    "material_loss": 1,
+    "diplomatic": 1
   },
   "history": [
-    {
-      "date": "2026-12-18",
-      "usa": 0,
-      "iran": 0
-    },
     {
       "date": "2026-12-19",
       "usa": 0,
@@ -90,14 +87,274 @@
     },
     {
       "date": "2026-12-31",
-      "usa": 12,
-      "iran": 12
+      "usa": 6,
+      "iran": 3
+    },
+    {
+      "date": "2027-01-01",
+      "usa": 6,
+      "iran": 5
     }
   ],
   "latest_events": [
     {
-      "id": "e803b7a24902274c",
-      "published_at": "2026-12-31T23:04:17+00:00",
+      "id": "35d308556921b1bd",
+      "published_at": "2027-01-01T06:56:15+00:00",
+      "title": "Iran war live: Tehran to host talks as Trump says no attack \u2018imminent\u2019 - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVJpMHUzMFkwT0xWYVN0SGx4bkFiaDY2MDdfMFFUdGRkWGpUMF85MDdJRWhZMmhmT0FNR3ZYcV9PejlIR2xaX3ZNd0ZreFJKRHQyYjl6X24taFZvZWFTUXdST3V4MlM0Q3ItWGpfN2VXUE5KZnd0OEg3TU9VUHFpSXo1TlU1ZUtyQXNfMlR1TG9Td3diWkpzNE5EX19kWUN2UElHcmUtRDNIRXNrdDEtbWY0dU95QjYxZXpUUNIBwgFBVV95cUxQc2duS09aRFY0dDR0VnRiVjhOMDRPX09zVWV5SmVnUnJrbjhTNHJzcnp5TkxrQzJoQkQxVS1HYWJlOGg3YmFyOFJ0NHBCdGZuZzcxdENtRmJfejZReXFMNVh1Ty1ycGd3YzRfd3V4WGtPb3NRRG56NHZGaDdHTmFkOFJocjB6b3Job2tzV0RNRklFMHZKMU1nX0Jlc2VZb09XRFlXeHFsQWc3RU4zeW1oLWtOT2lpNUxtWWg5RXFITW5rZw?oc=5",
+      "source_name": "Al Jazeera",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "c5ba73abcec6844f",
+      "published_at": "2027-01-01T06:33:21+00:00",
+      "title": "Army Warns US against Limited War on Iran - Tasnim",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHNKY0d1NG5Vd1FiZVZLcDFRNlB3Z1NzeEtaV2FUQjlSeVBodDc0VXVTVWUzWUhLMWU5YmV0dmt3cmxtZm1wR0RQUE1ram1WbFBtb3lqR3RBSnRhdGprVE5wSHd0SE9sSFpUQ0NJT25Vc0Rrc2U0RWQ2SnNSMkgyMkhEVjlFYjNyRzFaVS1IY0VIRlZXSUFHVVdn0gGfAUFVX3lxTE9aaWNtWGVjTTh3NlpaWHFxcnpfXzVwSWdZRDRHWWY3aktnVjY5Q3hGUmItQ0t1Z0hLemJlTEFaa1dRNUhVZXc0Z21iM2h0OFVKS19KWHBsSWt0VkwtU0NZRlhVODFPSUNicHlEancyaWxJTWRlaDg5b0RWRWh1S2pJR0Q2LXNTcmhLblF4U0RDWGhSejd1TDBmNmJrbnJ4TQ?oc=5",
+      "source_name": "Tasnim",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "83fb25b6956f5c6f",
+      "published_at": "2027-01-01T06:16:23+00:00",
+      "title": "Qatari Emir stresses de-escalation in call with Trump - The New Region",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TZTdxVG9Ub1Q2a2p6ZHZPdzBZTmlsVnRmT3lTNUlWM2ZmOGZabFZUQ0o1YVcydS1OTThwbkcxSDlnSXZLVXNINk1Taw?oc=5",
+      "source_name": "The New Region",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "4c9951439b67edce",
+      "published_at": "2027-01-01T06:08:57+00:00",
+      "title": "Shafaq News..Trump: No imminent US strikes on Iran - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQnNqRS1xNEw2eGoxRG5HaEZpWkVUVmxleXJEdk1UMTdEeFNBZXdxSkQ1Ni1qYWpsaWE5SU5QQlRveVR6T2hCNDlDYUNfQ1pNT3Z2X2s0UjZIYWkwdW5jTVNGRjAxZHQ3UEphN2xvQ1NWQQ?oc=5",
+      "source_name": "\u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "e9ca26bb63c7e131",
+      "published_at": "2027-01-01T06:05:13+00:00",
+      "title": "Iran Warns U.S. of a Painful Response in the Event of New Strikes \u2013 CNN - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3g4UXN0cFo5WFl1b0RSR2pSY1lDNDMxTjdNWDR2bm5WME1HTHA5SDBpanpmQm5qdVFTbGpJTk1ld2RuX09mdVVBV2d4cm1OMjVTX0RNMzJBNi1DZzJSSGY0WERxckt3N2RwbTJLVE9KbEppTzFLdEtCLWRjbE9QSF9sMFktd3QxVlNmRS00cU85MFF0?oc=5",
+      "source_name": "UA.NEWS",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "62bcd788feba14d4",
+      "published_at": "2027-01-01T05:53:13+00:00",
+      "title": "Iran Warns US Against Military Aggression, Says Any Attack Will Threaten Entire Region - Voice of Ladakh",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX0Jtejd1Nzl1OTJ2a1U3WVVpU2xoZkJyTEtieWFFZWlsWTZ0dkd3QkZ1Wk01QjJaLUVsdW4tdEJ4XzRXUXk5ejVfQ3RoNXYyWDdSR0p0YldMc1kzeWZFRFVobVFyRno2T09jQnVSemlqMkJnZ25JSVVZckFvenhkT2tqNTJFdWRjMTl4ZHpnc29YVEM2Vm9RWTRrSzVGVmhxY1B4R0Y2T0tzNG5tWkk0blNhS1RIUzd0SHBJ?oc=5",
+      "source_name": "Voice of Ladakh",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "6f1cd1beb2044430",
+      "published_at": "2027-01-01T05:43:49+00:00",
+      "title": "Israel is preparing for a possible resumption of war with Iran in the coming hours, despite Trump's statements \u2013 media - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVMxM1B0eTh2WkRLb2tSUklSUXFUQzVWZ3hPQjNGNEQzMnJ1UlRlQkR0eE9OTHJGcHJCUTZrMUFTdUhhNkMxa29BOGNoUmJzS0I2TF91b05IOG1obkhUTXgtSGNrNnVWVTllb0U2Y0RVSVB1RTdHM1cwQzlhZE5NRFhPcWdULXpWTVJoZ3FZN29rMEx3cEFiZHJZeTlPSnJYSGFqQ0FnWkE3S3dnVTBTbVVaVlFic2dXaHNleHRKa0Z6U2xoTGRmRFg2OC1Sdzc1R3Jj0gHSAUFVX3lxTE1OdG5sVTk2R2s0M1RaS2RPOTM5akxCX0dJUHNweHN0YjV1c2hOODR4aFdGRko4VjBZRTNxZDNPbUQtRU5hTDNYcDNvZk5peGhfYk9hNDJjZkJtUlFiMFRKbGtKNnl4NUVmWlJsVEFCd3ROZHhvTG1XNHJtMTE2T0h1UkJJZVgxVDRFeF9rWHV4alBVVVRMRUtyUF90aEotWHd0QzJUaWh6RjVSQXNCTi1mWUhxb0xQU3QxSmVJNEpZUHhRWm5lRUdhLTd5Um5kUW9qUQ?oc=5",
+      "source_name": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "5c931a3cf5d3af2c",
+      "published_at": "2027-01-01T05:24:29+00:00",
+      "title": "The US and Iran deny reports of overnight airstrikes; Trump commented on the possibility of a new attack - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNEQ0RDFVaGJ2YzVEbW9aVjVTV2d5SFhCNnlucjRTYTZ4eEtlUW9OZnJ4dU1UVldIUVZUakdqdnZaM3FFa0FjZlNzUEZmSW9wR1dNR3piT2JYd2ticVBVcjlUOW1CTWRtaUMxOFhOVU01MFhRVjRBR3ZwNkNzMktteldpMU5YbVhwM25hd3QtZ3JUNWc4ZHc2SmNIaW82TFI5WklKbW84N0xtQ0dialJ0WDRxZjB0UGJxdjdORWpfWWRYR1NT0gHDAUFVX3lxTE9KV01oSHQwRzlDSHJEUUpvUlZNdHBnMGU5TmFVY0YyTmdmcm04U28zeDB6N19hLVQ5aVdTZXpjTjREVVk5QVhmNXZ5cnpQREwwVGFHZlF1MUYyM1lnbXUxUUdkOHBsM1pYa0tmRlA3RUs4U3BydVY2aHZ2R1NRSzlMMHdTN0VTSldRbnByZ2I0RERIMUJ0bFM4RVgzcmRUMzVTbUJNWHVzS2prdVpjNXNPQk5YWVNJNXA2TWxWaTdEYzlOQQ?oc=5",
+      "source_name": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "2cd10cd0aff5ac78",
+      "published_at": "2027-01-01T05:01:01+00:00",
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTjNJdUktRHVYc2Frel9EZjMyby1fdTNubDRVb0taQndlQjdFdmVYM09ZQTdtNVFGcnBnRkVyVXA5VVFsa2VadXljVzUwVF9KMlItSE1seWxsMFJ2WmRLakppYXpQWTE3RDBpM1BNdTF2bU1K0gF6QVVfeXFMUENpa21PdDNrVzBzdF9PdmxCNWJkVXhOXzVEOWZoY29uVW53SDJ5Z0ZYNXM3UC1fRHJPN2lxVzlSWlFkVnZNOEtMLWUzWXc0dDZTWkpBMU1ldWphWEVJY3pXTWRjOTJaVzdidEVUSDFBQzR6dlQ5U25sM3c?oc=5",
+      "source_name": "CNBC",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "35ce02901e85230e",
+      "published_at": "2027-01-01T04:51:05+00:00",
+      "title": "Source Warns of Iran\u2019s Painful Response to US Aggression - Tasnim",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUYzOGxJaTk4aTV0cTN0cERZbGMxQ19jRU85Ukt3YUxjUEtZZnlaUTN2TnF6S3VGeGxMZnBnVjg3YnZFVVVycXlBVzZwM2tPcTBRcWhmclVjUEZUa0hBQVlrSHpZUEc3a2c4LXU5SE5HcVVhWWlzb3lCTnBobHU4cW5xS1NZMnBhb1Z0RTBEMVlHbnZJLW5WZTVyR2xxQW9HTVNKSjk4VE56LUg5bmfSAbMBQVVfeXFMTllTeGZjU1hvSjhjQlZDdndqZGlzMy1RTlJJMUtMYmxqWTlBWURsZzZVYmNoa1JfQ29Oc2tmbjItTHdjTWhENWFGeWM4U0JJSXNoWjhPMnRITENMWjZDa3AzcnE4aUl1RTFhU2xMWlpOdGh0M0JXTGV4RFJvYnFVenBvcW91U205b18yajc2Nk9udmpsQlZ6QTdHX2VGZEVpZHhkMExyVlFLbFdDX3V5dmItVmc?oc=5",
+      "source_name": "Tasnim",
+      "event_type": "other",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "3ec5fa047bb54e0d",
+      "published_at": "2027-01-01T04:14:20+00:00",
+      "title": "Trump Says No Further Airstrikes on Iran Are Imminent, But Leaves Door Open to Military Action - \ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2cU1tUDJuLTdrOEx1dVI5NzIyN0JQX1Q2NGo2NHBCc2s1aFZQdUFtMllkWUJwVHl5cFpDOXllNm9uY29VZ2pwbVd4SzJERzVXcXJKSzFLWU4?oc=5",
+      "source_name": "\ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "d11640e55b2f12bc",
+      "published_at": "2027-01-01T04:14:02+00:00",
+      "title": "Trump Says No New Iran Strike Is \u2018Imminent\u2019 - The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeXVLa1pGN19ad01lR1d2dXFRZHcwelBpcEFrYjk0YS1IbGpEY0JPc256RFlpRlEtVm54STRDLTZqRWUwUDBhTDNmSTRjS0hvZHBUbC1aVjRTb3RZQTd2cHhHNWd0SVJERXRWOWQ5UERCdW5mQlpwaWdORGg2MWw3SHlvaWxvSWM?oc=5",
+      "source_name": "The Defense Post",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "adddad7e2cb60b4d",
+      "published_at": "2027-01-01T04:00:00+00:00",
+      "title": "Analysis \u2022 Trump weighs new strikes on Iran, leaving Eisenkot with few options - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWHRnbmtlUjgzNGJTRUs1X1poWU4wWjhZazRacmNiM0RWWHU2TXF1RElkWkNkVVJvZkY3MDdVYTI2bnpTS2lzNmg5U2tBRVV6TUNQaWlCQ1NyTnU3a0JtaXFmYXpjREo0aTYxS2w2bVlYYkRfOFVseXVXbk9pVWZScHJreUZ6d3otTDQ0aXcxNHhkZXZkd09XdmdQaE1PQXp4VnlKNUF2YTMza1dBOWRsaFY0aUhLVUZaRzR5M2VNYUVvVGI2S2h5Vm5GUENqOTNjbkI5b1VNSkI5dHRua2lGelg5a2VkaDN1R29DX1hCUmktMm5aZEszZldB?oc=5",
+      "source_name": "Haaretz",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "210bf04da9891caf",
+      "published_at": "2027-01-01T03:53:00+00:00",
+      "title": "Israel sees closing window for US strikes on Iran, fears Tehran could strike first - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mT19vOWFkUE9tTjJxRDhNMEJnWm9fSEpiQlZFQWpfWUMzT3M1ZWRzdWtwd2U4RE0zYzBGTGVkdzBXTy1kUzZRN3A4QlI4Z0R4T1VSQ3Zn?oc=5",
+      "source_name": "Ynetnews",
+      "event_type": "attack",
+      "actor": "usa",
+      "target": "iran",
+      "points": {
+        "usa": 3,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "9c995cfc8276a001",
+      "published_at": "2027-01-01T03:49:22+00:00",
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Al-Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHBvZ2xTQ0RmRUdwTE41cW1jUmJSTDlxaXQtbVlPQVBfN05tRTFFTnYxaUw1T09HR3lmV1Z2UnR3ckx1SldkdldGdmpicVpid3E1aUdhNE50dmhCWkptMGRUckozckYyb09DTUxLS0tuSDJiYVZnNzg5Zlg1a2dKcC1iRWlUZXYwcmpjS3NLcjJXeFZtVmIwSkxJQU5YbHhWSDR2MDhXOTI?oc=5",
+      "source_name": "Al-Monitor",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "e833385744168b2d",
+      "published_at": "2027-01-01T03:32:56+00:00",
+      "title": "Trump signals no imminent Iran strikes as Tehran says it is \u2018ready for war\u2019 - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5",
+      "source_name": "Al Jazeera",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "736c9656359d0167",
+      "published_at": "2027-01-01T03:32:22+00:00",
+      "title": "US strikes may not permanently destroy Iran\u2019s Pickaxe Mountain nuclear site \u2013 WP - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TNlVvdmVvTGs5eE8xaVEwV045RTRZVjE0VmxzMnd3LWExNnM2YjBTSXdMbmtjZnlvc3NsOTVFajB0YWp6X3duLWVoMWVmVExETHc?oc=5",
+      "source_name": "Iran International",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "0be8c77e7ca697c5",
+      "published_at": "2027-01-01T03:24:49+00:00",
       "title": "Markets volatile at year\u2019s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
       "source_name": "The Washington Post",
@@ -111,115 +368,25 @@
       "confidence": 0.8
     },
     {
-      "id": "1aa45e5005b928fb",
-      "published_at": "2026-12-31T21:16:30+00:00",
-      "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
-      "source_name": "CBC",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
+      "id": "fefe792f0a9ea514",
+      "published_at": "2027-01-01T03:00:00+00:00",
+      "title": "Twice as many U.S. troops killed in action in 2026 as previous four years combined - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkhUOGFSRUhiR1RkZ1ZHRmJTOXhMdTU2TVJsQWkwWWdrNUpQS1pPQURrOVE0b3ZuTzdhOFUxQ2hNbHUyODdpZDNSVVVCSnVxY1ZZWEJ1Y2dpbmd1MG1iak5wT2xEdDg1d25uOHI0UXZEQi01ZDVyMUpsamtnN3ZqMV9yeEt3ZFZjeEFQZkZDemFubGRZUHpaUXJuYzdQUlM5UzdZTThlaWw5WUlRaXk2MklROEQwQ0VWVjUyZ19HM0dfQQ?oc=5",
+      "source_name": "The Washington Post",
+      "event_type": "material_loss",
+      "actor": "iran",
+      "target": "usa",
       "points": {
         "usa": 0,
-        "iran": 0
+        "iran": 4
       },
       "confidence": 0.65
     },
     {
-      "id": "5ecc01398227fbd2",
-      "published_at": "2026-12-31T20:51:03+00:00",
-      "title": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
-      "source_name": "The New York Times",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.6
-    },
-    {
-      "id": "6fb33b559871cc07",
-      "published_at": "2026-12-31T20:42:00+00:00",
-      "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
-      "source_name": "WSJ",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "0405f6cca9757b59",
-      "published_at": "2026-12-31T20:41:26+00:00",
-      "title": "Oil Prices Jump As Trump Says He Hasn\u2019t Made Decision On Further Strikes In Iran - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZU16RnhVSDh6Z1Ric203eXJIM3ZWRVVMcjlmWmo1Y3VESmo5MklSOEpXMTlYblpuMjJlSDVjWmtNMUw3d1Uyc0d5UEdXVWdGVHR2Vk0wMENsV1RCNTF5dS1naW1aYjFBYmhQVTVSalF0cUR1RnVYSXR6ZHNSb2U5Q3g4S2tuMjV2T1M2VF9oajBkbnpBNF9ST29MV19CcUpLam1pcTBKeVV6UXRtQXFLV1d1Z1lzY2kxVUJyZDkzcG14dE5SLWI4Q3Q5R2E?oc=5",
-      "source_name": "Forbes",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "8e5909194a25dfbe",
-      "published_at": "2026-12-31T20:33:00+00:00",
-      "title": "Israeli Deputy FM: Mistake to Assume Military Strikes Will Make Iran Surrender - Haaretz",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMlByVFNQekgwQjlTWVdXVHMyUmJGNExBMWRKa1BaNEVzclp3MGVQT3Z0YmlDR1RIUmpYZ0dLSEhSVzlYUGVHc1poT3FSeElMdVJ2elZMRFg5ZUFCZUFycUtZWXNGRFNESlNZeFJmdDJENFJ6b3VEY0hFd2xWbEIxcTQtUmR5ZmtHTW9UOXJuX1BJMDBrdkZlN25pRXo4RVZJNFZHUUdENVJxQUtOQ01jUTJ5cWlyVDMwNjFMVWVXWXFrVUhqdV9rXzl0MmRUX1pUWGZDajhNUVRBYUctbklkUlhnWXRIcGFMSDMwNHZqQjJuenN2ZmZvN3hDbDA2bWZEcElhZXloOTk1b2VDTWc?oc=5",
-      "source_name": "Haaretz",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "59c952ae219eb711",
-      "published_at": "2026-12-31T20:14:00+00:00",
-      "title": "\u201851 years\u2019 of US-Iran tension: why Trump\u2019s timeline has shifted - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUlaa3Fuem9tYmFjVGpPdjdMeHpoSWwxbGV2NVYzOHJvS0FCV0xsdHF1Y0hhRjV6WnhaelZNV05LaWpMcjN4VGJtUE5fTWllV3VROXlXVERZcmpXdTY3TXFzQ1N5cDl3TDNyUEhtZk9pZEpfZEN4bFVzVF9VQktZSVF3c28?oc=5",
-      "source_name": "The Guardian",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "072ade0328092685",
-      "published_at": "2026-12-31T20:09:00+00:00",
-      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-      "source_name": "WSJ",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "7701b22219e073a6",
-      "published_at": "2026-12-31T20:03:15+00:00",
-      "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "id": "e8744ea09cb577e9",
+      "published_at": "2027-01-01T02:59:49+00:00",
+      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
       "source_name": "Reuters",
       "event_type": "attack",
       "actor": "unknown",
@@ -228,172 +395,7 @@
         "usa": 0,
         "iran": 0
       },
-      "confidence": 0.7
-    },
-    {
-      "id": "650cf576ee91935c",
-      "published_at": "2026-12-31T19:58:00+00:00",
-      "title": "Israel's cabinet meets as Iran vows 'unlimited' response to any strike - Haaretz",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5",
-      "source_name": "Haaretz",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.7
-    },
-    {
-      "id": "40af6a513be24d9f",
-      "published_at": "2026-12-31T19:42:00+00:00",
-      "title": "Iran warns it is 'locked and loaded' as US weighs renewed attacks - Middle East Eye",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVBBdksyWUZUampjdFNxcDBSY09ZVXJscGdjTnAzc3gyQUZWbGdfbGxFLVA2UlByU2cxWjQ2aG40b1htX0lqS2QtMjFNdlJYaUJSSEFPV2lCRXhBVjY4SEVVVm45Vm5ZWDV3WDhvYVFOZmN2SVZBUGFiUld1QTBCQnNoTFBuRTVDNjl2emVpenNBb25jRU1Z?oc=5",
-      "source_name": "Middle East Eye",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
       "confidence": 0.65
-    },
-    {
-      "id": "683c495fdbfb038c",
-      "published_at": "2026-12-31T19:41:31+00:00",
-      "title": "\u2018We are ready for war\u2019: Iran warns of Middle East-wide conflict as Trump mulls new strikes - SMH.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV1N4ZlpzSmZKaUhMdVFNa2lsZS0tWVdubHh6bkQ1RGU3c3JPSVF3ZWtpOHJFODhVaVl2aVkxWWFUdmJ4YlkwTTctbkRmV1BGeGxubzdockM5XzFjWTR5cDhIUmZwRnc3Yk0zSFJ5T2c2eWV3OWhtLWxVUlJWdTR5M1lmdkNGMElfNzZKNGJOSnlSVG1OX1BxcTBQY0d1cWhrTWxNcHlzM1hRbkU3Z1d3VF9VQktfb3BSOTF4QWNwbmxlNWdjMW1TR1RxZ2VZSjVhWUZmcjk4SkNuZ0I3V0ZQVHJYZTNYQQ?oc=5",
-      "source_name": "SMH.com.au",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "822f502534766246",
-      "published_at": "2026-12-31T19:21:37+00:00",
-      "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran - CNN",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw?oc=5",
-      "source_name": "CNN",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "743784f357befff2",
-      "published_at": "2026-12-31T18:42:55+00:00",
-      "title": "Trump says no decision yet on potential resumption of Iran strikes - Anadolu Ajans\u0131",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOclJ0ZWZmOV91Um02U1RiUDZiUmdQajM0d01kUndLdHQxYTJCeWlkMXlpWTdwOTdLcXRLTTFUbGdiazF5Z3FTYkZCTnZaNWNIazdsVmhkRU9OV2VBOUw3YWZMd09wYm1TOWdjTC1LQ0RVdlByWDU5NEd4S20wZnh6Mmp5MWt1ai0wS3QyaHl4RHYxMmVHZXMtSDBoS2h3M0ZsTGRLT1FmZzhTbmdJ?oc=5",
-      "source_name": "Anadolu Ajans\u0131",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "0c47671a7b7fbbf4",
-      "published_at": "2026-12-31T18:42:26+00:00",
-      "title": "Are the US and Israel imminently returning to all out war with Iran? - analysis - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FQkx5QldOX09GUk9hVlA2TVdiUFdkMzVibWU5R1d5S2hpYVJ4RlNZcXM1Y0Y3MEJVRFMyRDdhdThoaDNjRkNJLW11Y3Nldzc1Wkw4Yzk3WUI3SExC?oc=5",
-      "source_name": "The Jerusalem Post",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "1813ac483b63734c",
-      "published_at": "2026-12-31T18:41:38+00:00",
-      "title": "Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMEY1dzlNR3FTZTFhbDh5cjhhdkdDSVZ3c04yN1lPN1FSQVhnOHkyeWdleC05TDRSUVluNTdSd09kSXRmaEpsWEdQeDBBRENjaWJFUVNoZUNKS2hRZzBSX0NlY0wwNjY5T0E?oc=5",
-      "source_name": "The Jerusalem Post",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "c26567e75616c6b4",
-      "published_at": "2026-12-31T18:35:02+00:00",
-      "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026 - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5",
-      "source_name": "NBC News",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.75
-    },
-    {
-      "id": "321b88a2f0c951fa",
-      "published_at": "2026-12-31T18:35:00+00:00",
-      "title": "International Oil Prices Surge Nearly 6% on Fears of Renewed US-Iran Conflict\u2026Trump Says \"No Decision Yet\" - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54bjNJVEtFZEVxRW5jckJHdTdBcUdtRDNrbWk0cTNTNWNpTnFsRGpSdWdtRFQ5c0xGX2NkY1hFOXJ5Q0lZbGtjc0RKeEhCQTU4cDg5QXpPLUp3UzJRVDJYaWMydE51UTF6a3VvOERnaEVTTDhxVXc?oc=5",
-      "source_name": "BigGo Finance",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "80d1a41710196601",
-      "published_at": "2026-12-31T17:45:15+00:00",
-      "title": "Araghchi says Iran's Armed Forces 'locked and loaded', vows immediate response to any aggression - PressTV",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVN4OGJoQnZkSG9FaEJLdmlYRkd2QUdOamJOQmlKbnFBbHZYeWRoMEttUXk0eXl5eEFnY0JoOHd2akt6WjdaelY3Z1BvWmlOeWJPNGNPZDZvR0ZteHd4NThpcDRlbFZtdXVydEROUE9Kb2NZREt3eVlzX2t4bGVOcmN4Mktsd2gzMnlHNXBEazNfYktGWFVaTWJZdmFLVFF6d2I3aUZObkQ?oc=5",
-      "source_name": "PressTV",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "8adcbd457ae8e480",
-      "published_at": "2026-12-31T17:38:40+00:00",
-      "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes - Axios",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
-      "source_name": "Axios",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.7
     }
   ]
 }
