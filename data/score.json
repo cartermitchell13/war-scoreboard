@@ -1,34 +1,30 @@
 {
-  "generated_at": "2027-01-01T23:49:10.311519+00:00",
+  "generated_at": "2027-01-02T06:40:35.729674+00:00",
   "window_days": 30,
   "momentum_days": 7,
-  "event_count_window": 92,
+  "event_count_window": 95,
   "totals": {
-    "usa": 52,
-    "iran": 10,
-    "lead": 42,
+    "usa": 135,
+    "iran": 6,
+    "lead": 129,
     "lead_side": "USA"
   },
   "momentum": {
-    "usa": 52,
-    "iran": 9,
-    "delta": 43
+    "usa": 135,
+    "iran": 6,
+    "delta": 129
   },
   "confidence": {
-    "score": 65.4,
+    "score": 68.0,
     "label": "Medium"
   },
   "event_types": {
-    "attack": 55,
-    "other": 35,
-    "diplomatic": 2
+    "attack": 75,
+    "material_loss": 1,
+    "other": 18,
+    "intercept": 1
   },
   "history": [
-    {
-      "date": "2026-12-19",
-      "usa": 0,
-      "iran": 0
-    },
     {
       "date": "2026-12-20",
       "usa": 0,
@@ -76,12 +72,12 @@
     },
     {
       "date": "2026-12-29",
-      "usa": 0,
+      "usa": 3,
       "iran": 0
     },
     {
       "date": "2026-12-30",
-      "usa": 1,
+      "usa": 0,
       "iran": 0
     },
     {
@@ -91,92 +87,22 @@
     },
     {
       "date": "2027-01-01",
-      "usa": 51,
-      "iran": 9
+      "usa": 42,
+      "iran": 0
+    },
+    {
+      "date": "2027-01-02",
+      "usa": 90,
+      "iran": 6
     }
   ],
   "latest_events": [
     {
-      "id": "2858d79ff98d4113",
-      "published_at": "2027-01-01T23:44:25+00:00",
-      "title": "Flash Brief: U.S. and Israeli Strikes on Iran, January 1, 2027 - Middle East Forum",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEUyNHZ5ZXJEQWxBVmZnbldLbW1vbnZoZUpGbnhkdDdrdmdVZWJlaTQ2aDBHbHNhRjRIT2RxQ29YMWE3djBuZkFjYnJsUlNRZWE1Q2c2TXhENGpueHhhRDhWVFQ2WDEtR3V3TTA5UGt6N0lzV0pPMzNCUnc3aUJXa2NsSnl0c3RxbDdocjJab0xhZnV3V2xXS19n?oc=5",
-      "source_name": "Middle East Forum",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "62b6489163dce894",
-      "published_at": "2027-01-01T23:37:30+00:00",
-      "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
-      "source_name": "New York Post",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "b5a49ed5103d7962",
-      "published_at": "2027-01-01T23:35:57+00:00",
-      "title": "US strikes Iran: President Donald Trump says United States, Israel have launched joint campaign against Iran on New Year's Day - ABC7 Chicago",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWW9xTnh3VFBrSE9pOS1uanh6aVk5VWZCejZSX29NNW54ZFlONzJzU2lfZUtpczV4SURNYnhQU0hUTjJZSlBVSjlDNkJxX1QtVWU4ZWlvRVQ5U3F3ZXpMSV9SNnViWmdDa000cmZMVEItTVYxTzdHNHlUb2x1Zk15M0xqeTdDRmRSNUdFTENrWWNIZ1F2QUI2eGozWkJWQkJXcHdiYlpfZFFlVW1RY3hVLU9aM3NUSGhVb0VsYTRKNm96NmhyYXNFVk5tYkfSAdIBQVVfeXFMTm9uLVJnLUpCeUI3MmlsUmZHcEozSXo5RDNXWldFZ0c0N0hGZHE2dHNqdFhuTUN5R2FiY0ptYkF1RGI1OEp0REtaYXZwVlBYdTRFazhfUHpWV3kyU25GaHN3YUgtM3Y5VnYtMk1VVjZuazB5ZkNwWXBScGI5cEtDWWVEVnZYOFV2Sktmb0pTNlJWNDZlSkRVXzFxZ0pBZnBtZFBiUF9vN2ZlNGFldTF2YmlHeTAyd1c4aEo3M25DWVJvaHdQeGdtTmktY0tUQl9XMEln?oc=5",
-      "source_name": "ABC7 Chicago",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "05a3f02457f8f7cf",
-      "published_at": "2027-01-01T23:35:07+00:00",
-      "title": "JUST IN: US President Donald Trump on Friday (US time) said the US struck Iran in a missile, aerial, and drone attack, warning that if Iran attacks regional energy, they will be \"simultaneously obliterated.\" \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" Trump said in a post on Truth Social. | via Reuters Visit gmanetwork.com/news for more updates. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVnd6c0pxdjNsOEQwOEdPbkhPNFVNcWxfVm5aMEJuNVBzemE3eVBnYU9Bb3F6Vi0xdTZQV0d5Y3FJSm9QUDZwOEdIUnJSS3AwTmo4WkpyODJycldxc2lhZ19JOUNfOWNMZlJMcGphTzhWRTkwbFVZNGZnX1hERWRsWU5LOVlweDhZRTByZWticS1WRjNNNTVDd1pYWTB3YzR3TWx1NE5XeTFFckhnNUR3ZzA2VUVqWE4tMUVVekcxWVBHdlFtLWs4UFRsdlRhdXAyNUJHNg?oc=5",
-      "source_name": "Facebook",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "136dca4de0cec513",
-      "published_at": "2027-01-01T23:29:31+00:00",
-      "title": "Trump threatens Iran obliteration as war reignites - Axios",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcVhES05HN3lHeFBfZWJoQ2UtbHlrS3pOaTI2Qmd3TXpCMVVBRGo0SkNJR3k0ejViY1Y3U2ZTbWxvWXAxbFFKZ21jb2xWd1VkbmlpdTB2cEo1cmNXUE9faHpLdno5SDN1ajdJ?oc=5",
-      "source_name": "Axios",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.55
-    },
-    {
-      "id": "b91fcc71dc45fb2c",
-      "published_at": "2027-01-01T23:28:00+00:00",
-      "title": "Trump launches new strikes on Iran - Politico",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZk5aNUZ1ZmFtSlBQOVdES3FoMnpIM3lMWnk4ZVJPTGc0VHVwczRaS2xEbURWX29sVFVoT3luN1J1UDJqUGlZdG4tV0tSZDgtazNjUEM1dnZPS04xeEYyVWk0Q2NFcnQzM1hHM293R3djN0FhMzBld1hzWFBucFRJOEZheTNIcE0?oc=5",
-      "source_name": "Politico",
+      "id": "a8ff7f7a053861d2",
+      "published_at": "2027-01-02T06:38:07+00:00",
+      "title": "Middle East conflict: Iran war escalates as US and Israel launch new strikes - thenationalnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGNfcGNmdkx3SzAzU0NQMVJsU0RjSjZfLUlEQVdhbF80MUJlcGRzZExITEIxQThkRGVqUmg4N29zdHppNF9UWTVIbG9KU3Vkc25IbHVUeGtHVlNzWTB5amI4S0Z3S1pYbkhBbjZNME82VnVxd3o5LXNHbDNRMmdRSGhBU1FkZnZUcnN0OTBXMFJPV0FfZmJzakgzZGhVQ05veVE?oc=5",
+      "source_name": "thenationalnews.com",
       "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
@@ -187,27 +113,27 @@
       "confidence": 0.65
     },
     {
-      "id": "c656d5027af1f709",
-      "published_at": "2027-01-01T23:26:13+00:00",
-      "title": "Blasts hit across Iran in apparent resumption of US strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "source_name": "Reuters",
+      "id": "36e2d1d04c728b8d",
+      "published_at": "2027-01-02T06:37:14+00:00",
+      "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5",
+      "source_name": "The New York Times",
       "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
+      "actor": "usa",
+      "target": "iran",
       "points": {
-        "usa": 0,
+        "usa": 3,
         "iran": 0
       },
-      "confidence": 0.7
+      "confidence": 0.85
     },
     {
-      "id": "6541d7bb71a90049",
-      "published_at": "2027-01-01T23:24:00+00:00",
-      "title": "US launches strikes on Iran, reigniting war: Live updates - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGJXSWt4OTJucllHaXhpMXBxbWpfak5xUDhKMi1PTWU3dHFlNGRkbC1xRHpkel9KbkdVTV9adnBlTmw1TjFxVTY4bjJ4R2xXdGluWGp1UTV3OWlwNlF2eWZJQjlhbTd3U1g4SzFKOWl5ZTFzM3Q4WjZoZ2YxMjNGM2hNSld4dy02UTY0NHpMX0V1NGdHOHJHUzZmdHlLclpu?oc=5",
-      "source_name": "USA Today",
-      "event_type": "attack",
+      "id": "5e5c5dac65613832",
+      "published_at": "2027-01-02T06:34:13+00:00",
+      "title": "US-Iran war LIVE: PM Modi to chair meeting on West Asia situation today; Indian national killed in Dubai by debris | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZk9nYzM2VndJa2xBS0MxZ3ZWbDJDWTE2RmFGbUY2enRZVGdYRDJjcEtWRW5JOXJ5cmZVNFE2RWRmU1VSZlNuTVJ0NHZnTXdjbExaWi1JYlRUUTBoNS1LVlQzaUpuak0yUDFoS1lyVm5RSWRNdXk2MWt6WnQ0MmJGWWhzVkxyUjIyazNENTlZdkpKVHNBUGpZTFhkaUFWNmJDeEw1M21xSFhVNEgwY2dqRF9jVTlIa2FBU2JCejRSdW1xdF9kRGVCcFdqZHNzRTMxRnh5dG8yQ3dkUld5RlFmZFc4SjNlWFM2RjlBMDVFS0t4a0hmQXpXbEQwNHA1d3RDTHhyblJmV2pIaVBBMFJz0gGUAkFVX3lxTE5MbjlnNnJLb0lhWFIxUlRsZGMwRkJPd3ljZWh4cDRkbjlESmZhZHI1MUlGOTlHWktDNGlDalVQR2tjV2VORHBNcUJrNU9PbG9LT05LZENBcjM0Smg4ODhrVXFkQmNua3VvclAtVEtCX3FjdFRWeFRlZ2wxa21kdGZsUGx4dEpheEhxbldZY3VOQlNPaXZKVS1pQ0hocE1QdHI0NmluMnl0QjZhbGV3d0VwZmVjQk84bmlpMzk3QVhOdWlzRnhWY0ZYajJadmRIMGRTaW1kVzI2NEJDRndhaVpmQmRFLWlaZ2dpMUZBRk9RZlJfR21LZHF5Y1VadVp3UVpXUzNEekdKWW5pdWo1VGYyR1BsUw?oc=5",
+      "source_name": "Hindustan Times",
+      "event_type": "material_loss",
       "actor": "unknown",
       "target": "unknown",
       "points": {
@@ -217,23 +143,8 @@
       "confidence": 0.65
     },
     {
-      "id": "af05bb23230c2130",
-      "published_at": "2027-01-01T23:23:20+00:00",
-      "title": "U.S. and Israel Launch Strikes on Iran: What We Know So Far - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ19kRlo2WmYteXA0SkppVjEzeklUaWxweVBraS1TaDNnZGk3YlFRMHRFQW90eHIwa1BydS1vb0FONHplUDdDbWJEU1d3NHlzTkpuN01nVDJjanUxOGpGeUFrYW1heFl6OG1NOTJwdGp3djVxazZoZ0xReFI4ZDJfeENpT3J1Y2NCcWtuVW5wTTY1YWtveUtN?oc=5",
-      "source_name": "Around Prague",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "a611b6b25373ac7a",
-      "published_at": "2027-01-01T23:22:20+00:00",
+      "id": "51d69f5da6cba1f8",
+      "published_at": "2027-01-02T06:12:48+00:00",
       "title": "U.S. and Israel launch major strikes against Iran - Axios",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
       "source_name": "Axios",
@@ -247,87 +158,147 @@
       "confidence": 0.8
     },
     {
-      "id": "945aac8847348493",
-      "published_at": "2027-01-01T23:18:00+00:00",
-      "title": "U.S., Israel Launch New Strikes on Iran - WSJ",
+      "id": "167b65b8d23229bb",
+      "published_at": "2027-01-02T06:05:34+00:00",
+      "title": "Trump announces joint US-Israel strikes on Iran, explosions reported across the country - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NNEpDc3B2TGRXcjhVOVVrRENMUm14VjBKQnd4YS1YdGhEMm42RlhSdWQ1U3hvOXVFamlQUU1jOTlPZnJFLXpRbW50SmFaSmxfMXBMMmJZN0drWjdwZTJpTzhLb2haUEZKZVFXM0R5Z3dwcjJGTUZva1didkE?oc=5",
+      "source_name": "DW.com",
+      "event_type": "attack",
+      "actor": "usa",
+      "target": "iran",
+      "points": {
+        "usa": 3,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "ca811c666ba8d65b",
+      "published_at": "2027-01-02T06:03:02+00:00",
+      "title": "US\u2013Israel War Against Iran: Renewed Strikes, Regional Retaliation and International Response - EU Today",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaZmM1aWtwa3o5S1hjdWFtNV90a3pXWDk2aHd4cUhveW9JaG1yY05aX0NzSkczMF9BUHhseG5rbmNNRm1nSlBxcVp2cUpRRFR3Qi1CZTk1cExMQlg3eFhiUElR?oc=5",
+      "source_name": "EU Today",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "787f9b9a11bf6461",
+      "published_at": "2027-01-02T05:58:26+00:00",
+      "title": "\"World War III,\" strike by the most powerful bomb and the possible elimination of Khamenei \u2014 what is known about the resumption of the war in Iran as of now - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQLUJSenN5bk9SMl9VWWR2ZHpyLTg5d1pYRGprTnhMSU1ERTlaY1lTRHRfM1JVXzhFQktwaFV6c0tTaWtHanRXOHhMbURRT0Z1ZXM2bGRzdmx6Mko2TTFCVkQ1YkpsOTNVR0s3Um1GS0k5LUNRcDdsalE1bGY3QWRldVdOWVpTVXRDWmpHWWpSNnE0QTRyV2VLTXB4M2x5MG5HZmNCZGtNdlZJM0d1T2pzMnYxZmVGUk16MWNJMURTQVNvNEd0TW15d1VTajlxN3J2bU5EYVVQZXYzNkdyOUNvTFJsODJJb2VOcmpxbERLdlpYdUpZYndlcWZDeW9nUzQ0dy14dtIBgwJBVV95cUxPWWdTc21obFdOcjNoNFloOHhNWnEyZGJhNmNOZWZiVnEwVFR2NE1RdGs3cXlVZENlenc4LVhXeDU2OGNiUnB3N0hlcXJEdEF6Vi1IeUhkRXBFbXg1dEcyTS1GcDVjbkZjNlFJUE1Yc21NRGFtZlZLNWxQWV9PNnl0LVNvTzNCYmFxakZMbDRqcEFnbE1ILVZDcHJGUVVIX3JBUmJ5OUxwQk5qdHVjQklkNG9KdWlnZENYbVVsb28zY0JNZmdONS1mRENpdkZIUTBDc3kyUjNNX1lvTlpNYWstSXVKU3lHOUl6MWVYN0Jrdmp0aDBoUjBTcVlLTkVMSHlQQzlj?oc=5",
+      "source_name": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "0c2e87a49c8c52eb",
+      "published_at": "2027-01-02T05:54:38+00:00",
+      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "source_name": "Reuters",
+      "event_type": "attack",
+      "actor": "usa",
+      "target": "iran",
+      "points": {
+        "usa": 3,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "226f2c199e50d725",
+      "published_at": "2027-01-02T05:52:24+00:00",
+      "title": "Amid new Iran strikes, White House releases report alleging Iran \"expanding its efforts to target US officials\" - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkw1b2pVd3lUWnlFZWdOeUNMV2xLM2REbjIwcjNMMm91ZElBVjZINzljYm8tcjloc0lzME1XLVY0akYzRHFzNFFMc29SMFhJMy11NVR0WjRRWmd6ZzVrQlpFRlFQZDJGSVgzeVBuU1QzVmY2VXRQWEFnUktHR3JrLTJxNjRkWlFkOW50Yw?oc=5",
+      "source_name": "CBS News",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "9fdc318d9ac3603e",
+      "published_at": "2027-01-02T05:51:00+00:00",
+      "title": "2027 Israel-U.S.-Iran war \u2022 U.S.-Israeli strikes target Iran's leaders; Iran fires back at Israel - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYnp4cDVUeUUzaExOelRXTThqLUliblBrRm5vNUlnaG5fS2JfTnBDTk1GOS01UjNQc0xJV1JkNldaYW1sYjhSaE5QRDZ5ZnBzZFBxMFhGNGV5Z1BEYldIa0ZVN1d3TFJxUFNkekpWelpselltWjFJSFJfRGljekJ6azFIemdWUXpJdTZMcmc4Nm5SMGRIdURxeHRrRVo3Vjk1OW1LbUl5VVAwaWZ2SGVBT18zZHhxZHVFUnJ5ellmSGVveWJxNl9FQnF3Qko0eWdmM2JFekRRb0pKVC0zTFVWZmFjU3ltZ0IzbkJQRE1mUjE2dks4OTBWNGhTeS01SDlTd3U0M21tOTZLQjd6bFVHbTFoTFJpbnNEWThzcFFB?oc=5",
+      "source_name": "Haaretz",
+      "event_type": "attack",
+      "actor": "usa",
+      "target": "iran",
+      "points": {
+        "usa": 3,
+        "iran": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "30355772e1f89dad",
+      "published_at": "2027-01-02T05:42:46+00:00",
+      "title": "LIVE UPDATES: \u2018Mother of all bombs\u2019 used in new Iran strikes - NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX1o1UDJ6b0ZiTFJaZm9zeUlXOFFES0pITU1JeEVQWW11dFplazFOMXd0VncwN2JZdUFwRUhSSVVrajZrSGRGUTduVThGY0IzWUhsSkFUbGVPYjFlTmJ5ZlQtRE5HcHJLTnNCS1ZXc2REZ3RaVU5fbmY1VFZzLXRnZWZhM3IyWV9tTnNHSlR0WGFod3ZjQ3ZVSngwQTRZZ9IBowFBVV95cUxNdEJKeEh0eFZLNm1NYzRRa3plN1VvSjUtd2RGdEw1RktSTnAwc1piaUFYNGNQUTZLUFQtalpzeHNCQ2pZUFBEUTJUMllheWJDNzE2eVRIYU9fLUNaZnY3Y3JUYTJTYWlQQ00tYy1wTDBCUF94QUd6ZVZFV3JRRTZNVTh6TE5qUDZxRlprUFlVT1dIR2JaelFKX0xVcW9vZDEyMFhj?oc=5",
+      "source_name": "NewsNation",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "06299d5ee7fb9ac1",
+      "published_at": "2027-01-02T05:38:00+00:00",
+      "title": "U.S. and Israel launch new strikes on Iran as regional tensions surge in the Middle East - Gulf Coast News and Weather",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWXBDcmtMVl9GYlh6VDJDd2NodXhteE90Tk9rakRYMDBDNFltblpZUXlfOXhBMVNMRjJIWjRHYW92VEdMVGtvNnVNVTRzVllHcktCampKN0VlUnBwbV9ubFl4SXp3b2JvMkJhb2NfM0ZmalZJS1NyWmotUkpIQk5tRDM3UkRRZGowQmhaaXdIVllXbDh1aEZfRVhUZ1ZmdmJhaUFXci1yTld1QmtuTEY4eHRDRVBEOVNPSXBjcktuSXZFQ3lKd2RKd1BRV1BkLU5PakJ2b2I2bi0?oc=5",
+      "source_name": "Gulf Coast News and Weather",
+      "event_type": "attack",
+      "actor": "usa",
+      "target": "iran",
+      "points": {
+        "usa": 3,
+        "iran": 0
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "eecd215fc270cb4e",
+      "published_at": "2027-01-02T05:19:00+00:00",
+      "title": "US Launches Missile and Drone Strikes in Iran, Trump Says - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5",
+      "source_name": "Bloomberg.com",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "85bab71bdd18cbed",
+      "published_at": "2027-01-02T05:17:00+00:00",
+      "title": "U.S. and Israel Reignite Iran War With Wave of New Strikes - WSJ",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iLVV1UGlDblRuM1drZjRlU0hzOFYtb1BoaTc1VW1RaU0ySWI1TU1pNkxkck5wU2w1cXREWlZzZE1TVUVDVy1zOUNJNmtmT25uTHBTYkZfTXZINVRlRVBhaG5OeHdWVE0?oc=5",
       "source_name": "WSJ",
       "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "f36521eac47efe81",
-      "published_at": "2027-01-01T23:16:39+00:00",
-      "title": "Report: US and Israeli attacks are targeting Iranian leaders, nuclear facilities and other targets - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZWUyU19FdFlqY1NBWDJ1Snd0Z0Nud05ncU5MSlFpZ2pjYWVDZldYakVLU2x5R0xNeXd6S2VnVE42bTY1eElGUU0yTUhoLXBwRFBZZW52a042cFEwb2pTOVZoV2xxbmZzX0hIazBjMnBrTG9RNE5OOEVJMjkxLWxCTjItRjRSQ2VYM0lRNUdvNDJTR2w3ZFotY1Jad2x6N3Rud0syaFhwcVZINnp0WGlsWmF6enJiSnNDeVlJZnVhQXZNLTFRVlFpTXI3T3VUeW5kVlFiRUJsdmF1QQ?oc=5",
-      "source_name": "The Times of Israel",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "1532ab367df4cd01",
-      "published_at": "2027-01-01T23:16:01+00:00",
-      "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated' - PBS",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2VCSUtXQ2ZuTHRZV2tCWDB1N0NyRHR4d29qSzZYTV9RdUcxY0F6RkY2YW16T0R3YzlXT1FXVXF0VXY2c21DaXZyMGp3Z1l3YjQ5dldYdVNPaEtVMThUYUZERnRhR3dXS3RhLXJPaWo5emtBdW1xckJ3SDR0eU9PSzlQNzl6V05XRWtXWE9BeEFnVXZKLUN1amJnbVdnaEk2ams3dml1ZFVhd2JWWV9aTkt2QzlvZWlVMy1rVWpjaHI2eVdLRF9Uc1V1WEbSAdIBQVVfeXFMUHgtQlhjU2RZc2xlTGNCLXNRRFg5Um94Y1ZOYm1KckxpTFZNT2dxWU1QbU40TV9kZVNPUXFveXpqNUw5RWJDNnNUcGthNk54S1FXZUV4cEVuMS1TUjJPalJwSWxRbXp5bFprVVhzLTBSaVpLckZLTHcydWZSQkwwQ09IcHd0WEVFS1A4MWZmeFotbnlZWVJfMnM4YXotMkRhR0V5dmd5M1IzODFvNmUzNXU4eXpwQ09MX3ZUXzJJTFVKS3Rfcm5rdVl1dEJqbnFQT2xn?oc=5",
-      "source_name": "PBS",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.8
-    },
-    {
-      "id": "5d5caab588e2da00",
-      "published_at": "2027-01-01T23:16:00+00:00",
-      "title": "Here\u2019s where things stand as Iran reports new strikes there - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
-      "source_name": "AP News",
-      "event_type": "attack",
-      "actor": "unknown",
-      "target": "unknown",
-      "points": {
-        "usa": 0,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "ed14351d94b4e67b",
-      "published_at": "2027-01-01T23:15:56+00:00",
-      "title": "Source: US and Israel launch major strikes against Iran - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5",
-      "source_name": "CNN",
-      "event_type": "attack",
-      "actor": "usa",
-      "target": "iran",
-      "points": {
-        "usa": 3,
-        "iran": 0
-      },
-      "confidence": 0.65
-    },
-    {
-      "id": "31edcea245186a78",
-      "published_at": "2027-01-01T23:15:00+00:00",
-      "title": "Live updates: Explosions reported across Iran after Trump signaled U.S. and Israel could launch major new attack - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHJBRHlOTGhmZTN5LUhpRVpORk9IZzVZeWZXUTFxRjVMMXBubThCTWhEUG5kVUl3Sk5tVWh5aElaeHpGOFBJekFTRkdmNEVoV3RSNm5FU3g1YUY5cXVoNm5ZX20tNG1rN3htRWlZVDZsa0w4S2YxV0l5WGFPZG40OFpheWdPVDJvZUxiVV81dEUyUkgwMDZDcVdhdG1oUEVVYkcwNUZMR3VORmRxLTlZTVpoRGpCOTRsR1ByNktVSDBZRldtZkE?oc=5",
-      "source_name": "NBC News",
-      "event_type": "attack",
       "actor": "unknown",
       "target": "unknown",
       "points": {
@@ -337,11 +308,11 @@
       "confidence": 0.8
     },
     {
-      "id": "f767c0f6dbafd81e",
-      "published_at": "2027-01-01T23:15:00+00:00",
-      "title": "Israel and US reportedly conducting joint strikes against multiple targets in Iran - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWlBkN09IVnJZSFhqbGZGajEwYzItUU5OSU9tSG1vNmIxLVBYSkp0VjBFT25hOHJQd0R1dGtpbEFUZ0V0Ukc0ZndhOV92VTBQV2FuS0t3cFhsZUxfajdmU25SZDJSTUVxMVRnMF9GQmdfcWNFRkhTdHllY3AzRTVvZnFYMWJQX29xTGZKdy1GNGFfaFBiUnRTckpEckhPS2pjaHY1Y0VLRm41STl5N0lENTNwRHM4eXJhQkoyOTdUU2d5MHJPVUxZ?oc=5",
-      "source_name": "The Times of Israel",
+      "id": "609ac46f01ea4ae7",
+      "published_at": "2027-01-02T05:14:35+00:00",
+      "title": "US, Israel renew strikes on Iran as Tehran threatens retaliation across Middle East - The Kathmandu Post",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObDhmUWo2MU9FUVdfM052LTVCeTVMTEJyWURJR08tRV8zS3NpNHZpZV92NS0zd3QxY21CZTNQaFZjWTNhTGxIamE0a09LemI2TnNfTU54X3J0Q3p0cUpZUFJKSk9BeTdJNzF5YV9fXzdzcFc3QmhWRmFwWHZmbmw1cW8yQ2JEMnQ5UXY4OTg2LVRGX2pLd0h6NHk1Q1oxaG1NYjJXZGxtM2pER25rVDA0RkJuNVQ3bzBwUkZpUGRKTjBGMGs?oc=5",
+      "source_name": "The Kathmandu Post",
       "event_type": "attack",
       "actor": "usa",
       "target": "iran",
@@ -352,11 +323,41 @@
       "confidence": 0.65
     },
     {
-      "id": "b457d793dcb4ec4d",
-      "published_at": "2027-01-01T23:14:00+00:00",
-      "title": "US and Israel launch major strikes on Iran, report says - Middle East Eye",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sMm9vV0VqWlhTQzVkVmpIZkRCSnZLcW0tX0E2S0pnVExURmpIeFZoRXBtVC1JSE1vYUNIbFdOZzBVMzl2a2c1RlRtVExrV0E4MWluWEVmOGRLSUtkV2ZjbzNGMVY4eE1Vb2pONUVXQnY3YUU?oc=5",
-      "source_name": "Middle East Eye",
+      "id": "152e566e30f7a9f0",
+      "published_at": "2027-01-02T05:14:00+00:00",
+      "title": "Iran says Fordow was hit as Khamenei's fate stays unknown after strikes - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDJsbTMwRGliV0VxREFPM0dXTi1GRjRwYUFzaFZhOE1pdDhGLVpkcGdrMkdSNlhmVTZvNEpDTzd3ci1ZMXRidkZZOUJieFZpOC1yOWFPVFVIRFlwZGt4ZDd0SjYwc0dLUG11TnUxcFZXekFMbWdheDhTMGJtVGM5X2VWSmtRaXlwRG1IMmxmOUFfRTJhSUhqSA?oc=5",
+      "source_name": "MLQ.ai",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "7c6bbcc58510c8ab",
+      "published_at": "2027-01-02T05:01:23+00:00",
+      "title": "Iran fires missiles after new joint US-Israeli attack - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
+      "source_name": "Al Jazeera",
+      "event_type": "attack",
+      "actor": "unknown",
+      "target": "unknown",
+      "points": {
+        "usa": 0,
+        "iran": 0
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fe273c204103c6ef",
+      "published_at": "2027-01-02T04:59:26+00:00",
+      "title": "US and Israel launch attacks across Iran, Trump and Israeli military say - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdi1BWlUwT05TLTY1aVlmcDNQUlVUOFZiai1EajhDT2tGQ3JIUTFfMUgwTkdtQ1YzMEI4azZYektmTW5KYVJ0bjA4R3BqTHV1S2dMa0dELXNHbkkzQ1MwVlI2RWNLOU8tVGd6bVJwdWl3Z1BzcG9UZVM5Mmo5bTRYTk1uNEhheEZHT1l4ZHN4Q2JFYmY4X0JiWTJuS2TSAZwBQVVfeXFMTWJmeGNMTU90ek9WSlZRT3YtSzREakNmSE1IUW9SVkhxOGJfOFM2YUFQWHJxZlBacEZRbmV3NnZzb0NtMEpvb0pVbmNjS2IxamZpamVweEVTb2NaeThfUWVXWmFDX0wxaUVwVFFoUkVJSTNTN2hWNFNFX1VNX1NSTXY0MXZfRlJjbjE1N2o0Ry1ELThaNjk4ZWdnTTBh?oc=5",
+      "source_name": "DW.com",
       "event_type": "attack",
       "actor": "usa",
       "target": "iran",
@@ -367,34 +368,34 @@
       "confidence": 0.65
     },
     {
-      "id": "a175a3f207916177",
-      "published_at": "2027-01-01T23:14:00+00:00",
-      "title": "Iran Warns of Stronger Military Response as US Tensions Rise - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIUGExWk5HZ0REbm93elZmMFJmSXFJallIWDlJUm9vNnE5SWNVVWhBaGlKdzVEUGRVamgtX0Y4ZGlibHFldHpiWWtvenRxeks2ZzBERmw4ZkhTOUxwVUE2dFdSMFpoQlloN1NHQw?oc=5",
-      "source_name": "cwibc.co.id",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
+      "id": "a738c9d9b0dd011e",
+      "published_at": "2027-01-02T04:53:07+00:00",
+      "title": "US, Israel launch new strikes on Iran - NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fUWtkTHJJUFN0NmVYczQtRS1FUlllWTlpYjZQS3Noc213aEppNkV4T2VOdkdqM2RaejNsOXljM2E5RWpGbDF5NGFEZ0UxTHZ6SDNUVmxzR3BVMWdRM0RGa3lTQ0JEa1FWdkNTZXNGZHpUNlpMdmFwUUlVSUlGYUXSAYQBQVVfeXFMTTVmbXc4SVNldTJJUEVBaXl1TjFEQnRLMmt5VjMyUDJVTkFYeTl5d3FZMF9xSHcwZWIxNEM1c1VWT3F2NzFPTnhfMDBGUWw3MzFSS25SaHh6OGpsQ2hVXzZZTW1DaURqQk5iNlN3WWRuZ2FHRHN5UGhZYnJZLV9fOS1qU1BX?oc=5",
+      "source_name": "NewsNation",
+      "event_type": "attack",
+      "actor": "usa",
+      "target": "iran",
       "points": {
-        "usa": 0,
+        "usa": 3,
         "iran": 0
       },
-      "confidence": 0.55
+      "confidence": 0.65
     },
     {
-      "id": "e59b34cc5170a56e",
-      "published_at": "2027-01-01T23:09:00+00:00",
-      "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up - AP News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
-      "source_name": "AP News",
-      "event_type": "other",
-      "actor": "unknown",
-      "target": "unknown",
+      "id": "caa290226bde4a7a",
+      "published_at": "2027-01-02T04:47:57+00:00",
+      "title": "US and Israel attack Iran again: What we know so far - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
+      "source_name": "Al Jazeera",
+      "event_type": "attack",
+      "actor": "usa",
+      "target": "iran",
       "points": {
-        "usa": 0,
+        "usa": 3,
         "iran": 0
       },
-      "confidence": 0.55
+      "confidence": 0.7
     }
   ]
 }
